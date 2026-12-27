@@ -117,6 +117,20 @@ test('leaves a doubtful name unticked and asks about it once added', async ({ pa
   await expect(items(page).getByRole('group', { name: 'Is this what you take?' })).toContainText('Combiflam')
 })
 
+for (const [kind, ink, paper] of [['clean', '#000', '#fff'], ['low contrast', '#777', '#ccc']]) {
+  test(`reads a small block of text on a large blank page, ${kind}`, async ({ page, browser }) => {
+    const shot = await browser.newPage({ deviceScaleFactor: 2, viewport: { width: 1280, height: 720 } })
+    await shot.setContent(`<body style="font:20px Arial;padding:40px;line-height:2;color:${ink};background:${paper}">Dolo 650<br>Pan 40 Tab<br>Telma 40</body>`)
+    const buffer = await shot.screenshot({ type: 'jpeg', quality: 80 })
+    await shot.close()
+    await open(page)
+    await pick(page, { name: 'corner.jpg', mimeType: 'image/jpeg', buffer })
+    await results(page)
+    await expect(found(page)).toHaveCount(3)
+    for (const name of ['Dolo 650', 'PAN 40', 'Telma 40']) await expect(found(page).filter({ hasText: name }).first()).toBeVisible()
+  })
+}
+
 test('says so when a picture cannot be read, and lists nothing', async ({ page }) => {
   await open(page)
   await pick(page, fixture('scribble.jpg'))

@@ -1,5 +1,6 @@
 // Pictures: decode, turn upright, shrink, and make the letters stand out. Browser only.
 import { fileKind, MAX_PIXELS, pixelCount, ScanError } from './file'
+import { levels } from './levels'
 import type { Box } from './types'
 
 const LONGEST = 2400
@@ -15,7 +16,7 @@ export function makeCanvas(width: number, height: number): HTMLCanvasElement {
 
 export const context = (canvas: HTMLCanvasElement) => canvas.getContext('2d', { willReadFrequently: true })!
 
-/** Grey, with the darkest and lightest 1% pushed to black and white. */
+/** Grey, with the darkest ink pushed to black and the lightest paper to white. */
 export function stretchContrast(canvas: HTMLCanvasElement): void {
   const ctx = context(canvas)
   const image = ctx.getImageData(0, 0, canvas.width, canvas.height)
@@ -26,12 +27,8 @@ export function stretchContrast(canvas: HTMLCanvasElement): void {
     data[i] = grey
     seen[data[i]]++
   }
-  const edge = data.length / 4 / 100
-  let low = 0
-  let high = 255
-  for (let n = 0; low < 255 && (n += seen[low]) <= edge; ) low++
-  for (let n = 0; high > 0 && (n += seen[high]) <= edge; ) high--
-  const scale = 255 / Math.max(1, high - low)
+  const { low, high } = levels(seen)
+  const scale = 255 / (high - low)
   for (let i = 0; i < data.length; i += 4) data[i] = data[i + 1] = data[i + 2] = (data[i] - low) * scale
   ctx.putImageData(image, 0, 0)
 }
