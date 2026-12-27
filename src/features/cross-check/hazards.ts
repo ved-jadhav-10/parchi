@@ -1,5 +1,6 @@
-// Metals, toxic plants and the like inside an Ayurvedic item. Matching follows validate-herb-safety-ayurveda.ts.
-import type { AyurvedaData, HerbSafetyData } from '../../shared/data'
+// Metals, toxic plants and the like inside an Ayurvedic item.
+import type { AyurvedaData } from '../../shared/data'
+import { matchesHazard } from '../../shared/hazards'
 import { indexes, mergeSources, type Line } from './lines'
 import type { CrossCheckData, Finding } from './types'
 
@@ -23,23 +24,12 @@ function partsOf(line: Line, ayurveda: AyurvedaData | undefined): { parts: Part[
   return { parts: [...listed, ...herbs, ...plant], alcohol: !!recipe?.contains_alcohol }
 }
 
-function matches(match: HerbSafetyData['hazards'][number]['match'], parts: Part[], alcohol: boolean): boolean {
-  if (match.contains_alcohol && alcohol) return true
-  return parts.some(
-    (p) =>
-      match.herbs?.includes(p.herb ?? '') ||
-      match.elements?.includes(p.element ?? '') ||
-      match.names?.some((n) => p.name.toLowerCase().startsWith(n)) ||
-      match.latin?.some((l) => p.latin?.startsWith(l)),
-  )
-}
-
 export function hazardFindings(lines: Line[], data: CrossCheckData): Finding[] {
   const ayurvedic = lines
     .filter((l) => l.ingredients.length === 0)
     .map((line) => ({ line, ...partsOf(line, data.ayurveda) }))
   return (data.herbSafety?.hazards ?? []).flatMap((hazard) => {
-    const found = ayurvedic.filter((a) => matches(hazard.match, a.parts, a.alcohol)).map((a) => a.line)
+    const found = ayurvedic.filter((a) => matchesHazard(hazard.match, { parts: a.parts, contains_alcohol: a.alcohol })).map((a) => a.line)
     if (!found.length) return []
     return [{
       code: 'hazard' as const, id: `hazard:${hazard.id}`, severity: 'notice' as const, evidence: hazard.evidence,

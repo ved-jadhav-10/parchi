@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import type { AyurvedaData, SideEffectsData } from '../../shared/data'
 import type { IdentifiedItem } from '../../shared/types'
-import { matchesHazard } from './hazards'
+import { matchesHazard } from '../../shared/hazards'
 import { herbalView, medicineView, type HerbSafety, type SideEffectsView } from './view'
 
 const data = (file: string) => JSON.parse(readFileSync(`public/data/${file}`, 'utf8'))

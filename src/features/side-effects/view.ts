@@ -1,6 +1,7 @@
 import type { AyurvedaData, SideEffectsData } from '../../shared/data'
 import type { IdentifiedItem, Lang, Localized, Source } from '../../shared/types'
-import { hazardsFor, type Hazard, type Part, type Preparation } from './hazards'
+import type { Part, Preparation } from '../../shared/hazards'
+import { hazardsFor, type Hazard } from './hazards'
 
 export interface Effect {
   term: string

@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { useI18n } from '../../shared/i18n'
 import { ayurvedicName } from '../composition'
+import { CrossCheck } from '../cross-check'
 import { Combobox } from './Combobox'
 import { ItemCard } from './ItemCard'
 import type { Entry } from './state'
@@ -88,6 +89,7 @@ export function MyList() {
               <p>{entries.length === 1 ? t('slipCountOne') : t('slipCount', { count: entries.length })}</p>
             )}
           </div>
+          <CrossCheck entries={entries.map((e) => ({ key: e.key, item: e.item, name: nameOf(e) }))} />
           {entries.length === 0 && !removed ? (
             <div className="empty">
               <p>{t('slipEmpty')}</p>

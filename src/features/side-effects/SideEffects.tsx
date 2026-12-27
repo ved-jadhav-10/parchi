@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from 'react'
 import { useI18n } from '../../shared/i18n'
 import type { IdentifiedItem } from '../../shared/types'
+import { Mark } from '../../shared/ui/Mark'
 import { Sources } from '../../shared/ui/Sources'
 import { ingredientName, isAyurvedic, type Reference } from '../composition'
 import { useSideEffects } from './useSideEffects'
@@ -11,14 +12,6 @@ import './side-effects.css'
 const NAMED = 3
 
 type Of<K extends SideEffectsView['kind']> = Extract<SideEffectsView, { kind: K }>
-
-/** A triangle for serious problems and a circle for notices, so they differ without colour. */
-const Mark = ({ shape }: { shape: 'serious' | 'notice' }) => (
-  <svg className="fx-mark" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false">
-    {shape === 'serious' ? <path d="M10 2.5 18.5 17h-17z" /> : <circle cx="10" cy="10" r="8" />}
-    <path d={shape === 'serious' ? 'M10 8v4M10 14.2v.3' : 'M10 9v5M10 6v.3'} />
-  </svg>
-)
 
 /** An effect, with which ingredients report it and how good the evidence is on their own lines. */
 function EffectText({ effect, markLimited = true }: { effect: Effect; markLimited?: boolean }) {
