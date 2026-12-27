@@ -53,7 +53,6 @@ test('asks to confirm a misspelling in one tap', async ({ page }) => {
 test('asks which strength when none was typed', async ({ page }) => {
   await type(page, 'Dolo')
   const ask = items(page).getByRole('group', { name: 'Which strength do you take?' })
-  await expect(ask).toContainText('Most common')
   await ask.getByRole('button', { name: /^Dolo 500/ }).click()
   await expect(items(page).getByRole('heading', { level: 3 })).toHaveText('Dolo 500')
   await expect(items(page)).toContainText('Paracetamol 500 mg')

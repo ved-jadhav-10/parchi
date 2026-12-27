@@ -1,7 +1,7 @@
 // Typed text -> one IdentifiedItem. Deterministic and offline.
 import type { BrandRecord, IngredientsData } from '../../shared/data'
 import type { IdentifiedItem, Ingredient, Note } from '../../shared/types'
-import { buildBrandIndex, sameCompositionAs, type BrandIndex, type Variant } from './brand-index'
+import { buildBrandIndex, familyOf, sameCompositionAs, startsWithWords, type BrandIndex, type Variant } from './brand-index'
 import { DEVANAGARI } from './devanagari'
 import { createFamilyFinder, familyKey } from './family'
 import { LIQUID_FORMS, SOLID_FORMS } from './forms'
@@ -9,7 +9,7 @@ import { createGenericMatcher, type GenericMatcher } from './generic'
 import { createSoundMatcher, isClearBest, soundsAsClose, type SoundMatch } from './hindi'
 import { note } from './notes'
 import { HINT_FORMS, parseName, type ParsedName } from './parse'
-import { differentIngredients, scoreBrands, signature, strengthFit, unlistedReason, type Scored } from './scoring'
+import { differentIngredients, preferTypedStrength, scoreBrands, signature, strengthFit, unlistedReason, type Scored } from './scoring'
 
 /** Below this no brand is named at all; only candidates are returned. */
 const UNKNOWN_BELOW = 0.6
@@ -26,6 +26,40 @@ const byCommonness = (a: Scored, b: Scored) =>
   Number(!a.v.rec.curated) - Number(!b.v.rec.curated) || a.v.rec.tier - b.v.rec.tier ||
   Number(a.v.rec.discontinued) - Number(b.v.rec.discontinued) || a.v.rec.index - b.v.rec.index
 const names = (list: Scored[]) => [...new Set(list.map((s) => s.v.rec.display))].slice(0, 3).join('; ')
+
+const ingredientIds = (rec: BrandRecord) => rec.ingredients.map((i) => i.id).sort().join('|')
+/** Composition including the strengths that are not in mg, so that 0.05% and 0.1% creams differ. */
+const strengthKey = (v: Variant) => `${signature(v.rec.ingredients)}/${[...new Set(v.other)].sort().join()}`
+
+/**
+ * The products sharing the typed words that are not the one shown: the same ingredients in another strength, and other
+ * mixes. Another strength in another form only (a syrup beside a tablet) is not a question.
+ */
+function familyDifferences(index: BrandIndex, q: ParsedName, best: Scored): { strengths: Scored[]; mixes: Scored[] } {
+  // What was typed, when the shown name begins with it; otherwise the name it was read as, and also the typed words
+  // when they spell that name with the spaces elsewhere ("Qrab" read as "Q Rab" still has the Qrab products).
+  const asTyped = startsWithWords(best.v.line, q.tokens)
+  const family = familyOf(index, asTyped ? q.tokens : best.v.line.tokens)
+  if (!asTyped && best.name === 1) family.push(...familyOf(index, q.tokens))
+  const shown = best.v.rec
+  const strengths: Scored[] = []
+  const mixes: Scored[] = []
+  for (const v of family) {
+    if (v.rec.discontinued || (q.formHint && !HINT_FORMS[q.formHint]?.has(v.rec.form))) continue
+    const entry: Scored = { v, name: 0.9, score: 0.9, strength: 'none' }
+    // A shorter, cut-off list counts as a mix here: "Diclogesic-SP" is not the two-ingredient "Diclogesic".
+    if (ingredientIds(v.rec) !== ingredientIds(shown)) mixes.push(entry)
+    else if (formGroup(v.rec.form) === formGroup(shown.form) && strengthKey(v) !== strengthKey(best.v)) strengths.push(entry)
+  }
+  return { strengths: strengths.sort(byCommonness), mixes: mixes.sort(byCommonness) }
+}
+
+/** One of each strength first, so that a short list of choices shows as many strengths as it can. */
+function strengthsFirst(list: Scored[]): Scored[] {
+  const seen = new Set<string>()
+  const firsts = list.filter((s) => !seen.has(strengthKey(s.v)) && !!seen.add(strengthKey(s.v)))
+  return [...firsts, ...list.filter((s) => !firsts.includes(s))]
+}
 
 function candidatesOf(list: Scored[], limit = 3): IdentifiedItem['candidates'] {
   const seen = new Set<string>()
@@ -74,6 +108,7 @@ function brandItem(index: BrandIndex, raw: string, q: ParsedName, scored: Scored
 
   // Strength not written: prefer the base product, else take the most common strength (and ask).
   let otherStrengths: Scored[] = []
+  let otherMixes: Scored[] = []
   const noStrength = q.numbers.length === 0 && q.other.length === 0
   if (noStrength) {
     const siblings = scored.filter(
@@ -81,13 +116,19 @@ function brandItem(index: BrandIndex, raw: string, q: ParsedName, scored: Scored
         formGroup(s.v.rec.form) === formGroup(best.v.rec.form) && !s.v.rec.discontinued,
     )
     const others = () => siblings.filter((x) => signature(x.v.rec.ingredients) !== signature(best.v.rec.ingredients))
-    if (others().length) {
-      if (!best.v.base) best = [...siblings].sort(byCommonness)[0]
-      if (!best.v.namesBase) {
-        notes.push(note('strength_assumed', { name: best.v.rec.display }))
-        mustConfirm = true
-      }
-      otherStrengths = others().sort(byCommonness)
+    if (others().length && !best.v.base) best = [...siblings].sort(byCommonness)[0]
+    otherStrengths = others().sort(byCommonness)
+    // A product's full name says which one is meant. Anything less may be any of its family.
+    const fullName = best.v.namesBase && best.v.line.tokens.length === q.tokens.length
+    if (!fullName) {
+      const family = familyDifferences(index, q, best)
+      const inLine = new Set(otherStrengths.map((s) => s.v))
+      otherStrengths = strengthsFirst([...otherStrengths, ...family.strengths.filter((s) => !inLine.has(s.v))])
+      otherMixes = family.mixes.filter((s) => !inLine.has(s.v))
+      if (otherStrengths.length || otherMixes.length) mustConfirm = true
+    }
+    if (otherStrengths.length) {
+      if (!fullName) notes.push(note('strength_assumed', { name: best.v.rec.display }))
       notes.push(note('strength_variants', { names: names(otherStrengths) }))
     }
   } else if (best.strength === 'mismatch' || best.strength === 'partial' || q.other.some((x) => !best.v.other.includes(x))) {
@@ -108,9 +149,9 @@ function brandItem(index: BrandIndex, raw: string, q: ParsedName, scored: Scored
   const exact = best.name === 1
   if (!exact) mustConfirm = true
   const unlisted = exact || bySound ? null : unlistedReason(q, best.v.line)
-  if (rivals.length) {
+  if (rivals.length || otherMixes.length) {
     mustConfirm = true
-    notes.push(note('look_alike', { names: names([best, ...rivals]) }))
+    notes.push(note('look_alike', { names: names([best, ...otherMixes, ...rivals]) }))
   }
   if (!exact) {
     const read = { raw, name: best.v.rec.display }
@@ -121,10 +162,16 @@ function brandItem(index: BrandIndex, raw: string, q: ParsedName, scored: Scored
     )
   }
 
-  // Other strengths of the same brand come before look-alikes of other names.
-  const first = [...otherStrengths, ...rivals.filter((r) => !otherStrengths.includes(r))]
+  // Other strengths of the same brand come first, then its other mixes, then look-alikes of other names.
+  const first: Scored[] = []
+  const listed = new Set([best.v])
+  for (const s of [...otherStrengths, ...otherMixes, ...rivals, ...scored]) {
+    if (listed.has(s.v)) continue
+    listed.add(s.v)
+    first.push(s)
+  }
   const candidates = mustConfirm || notes.length
-    ? candidatesOf([...first, ...scored.filter((s) => s !== best && !first.includes(s))], otherStrengths.length ? 5 : 3)
+    ? candidatesOf(first, otherStrengths.length || otherMixes.length ? 5 : 3)
     : []
 
   const rec = best.v.rec
@@ -217,7 +264,7 @@ export function createMedicineMatcher(brands: BrandRecord[], ingredients: Ingred
     if (top.name < 1 && unlistedReason(q, top.v.line)?.code === 'read_as_maybe_missing') {
       return generic.match(raw, q) ?? maybeMissingItem(raw, scored)
     }
-    return brandItem(index, raw, q, scored)
+    return brandItem(index, raw, q, preferTypedStrength(q, scored))
   }
 
   /** The script cannot tell some products apart and the nukta is often left out, so Hindi input is always checked. */

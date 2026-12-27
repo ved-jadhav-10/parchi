@@ -93,6 +93,13 @@ export function buildBrandIndex(records: BrandRecord[]): BrandIndex {
   return index
 }
 
+export const startsWithWords = (line: Line, words: string[]) => words.every((w, i) => line.tokens[i] === w)
+
+/** Every product whose name starts with these words: "voveran" covers Voveran, Voveran-D, Voveran SR and the rest. */
+export function familyOf(index: BrandIndex, words: string[]): Variant[] {
+  return (index.byFirstToken.get(words[0]) ?? []).filter((l) => startsWithWords(l, words)).flatMap((l) => l.variants)
+}
+
 export function sameCompositionAs(index: BrandIndex, rec: BrandRecord, limit: number): string[] {
   return (index.byComposition.get(rec.composition) ?? [])
     .filter((r) => r !== rec && !r.discontinued && r.route === rec.route)

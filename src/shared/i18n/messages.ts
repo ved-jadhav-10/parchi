@@ -47,7 +47,6 @@ export const messages = {
   similarNames: { en: 'Similar names:', hi: 'मिलते-जुलते नाम:' },
   whichStrength: { en: 'Which strength do you take?', hi: 'आप कौन सी ताकत (mg) वाली लेते हैं?' },
   checkPackStrength: { en: 'Check the number on your pack.', hi: 'पैकेट पर लिखा नंबर देखें।' },
-  mostCommon: { en: 'Most common', hi: 'सबसे आम' },
   otherNames: { en: 'Or is it one of these?', hi: 'या इनमें से कोई है?' },
   remove: { en: 'Remove', hi: 'हटाएँ' },
   removeName: { en: 'Remove {name}', hi: '{name} हटाएँ' },

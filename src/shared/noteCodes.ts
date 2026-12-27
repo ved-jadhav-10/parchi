@@ -4,7 +4,7 @@ export type NoteCode =
   | 'read_as' // raw, name
   | 'read_as_unlisted_word' // raw, name, words: the extra words often mean a different composition
   | 'read_as_maybe_missing' // raw, name (nearest): not identified, may be a brand the data does not have; see candidates
-  | 'strength_assumed' // name: strength not written, the most common one shown
+  | 'strength_assumed' // name: strength not written, one of several shown
   | 'strength_variants' // names: also sold in other strengths
   | 'strength_not_found' // name, strength
   | 'form_not_found' // form, name, matched_form

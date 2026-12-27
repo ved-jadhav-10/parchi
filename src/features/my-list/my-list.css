@@ -60,7 +60,6 @@
 .ask .ask-what strong { font-size: var(--text-lg); }
 .ask-yes, .ask-no { width: 100%; margin-bottom: var(--space-2); }
 .ask-others { margin-top: var(--space-2); }
-.choice-tag { font-weight: 600; color: var(--color-accent-strong); }
 .example-text { font-weight: 700; white-space: nowrap; }
 @media (max-width: 420px) { .example-text { white-space: normal; } }
 .choices { list-style: none; margin: 0 0 var(--space-3); padding: 0; display: grid; gap: var(--space-2); }

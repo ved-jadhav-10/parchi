@@ -1,9 +1,9 @@
 import type { BrandRecord } from '../../shared/data'
 import type { Ingredient } from '../../shared/types'
-import type { BrandIndex, Line, Variant } from './brand-index'
+import { startsWithWords, type BrandIndex, type Line, type Variant } from './brand-index'
 import { foldSpelling } from './devanagari'
 import { LIQUID_FORMS, SOLID_FORMS } from './forms'
-import { HINT_FORMS, MODIFIERS, type ParsedName } from './parse'
+import { HINT_FORMS, MODIFIERS, parseName, type ParsedName } from './parse'
 import { phoneticCodes, similarity, trigrams, typoDistance } from './similarity'
 
 export interface Scored {
@@ -70,12 +70,16 @@ function nameScore(q: ParsedName, l: Line): number {
   return best
 }
 
+const near = (a: number, b: number) => Math.abs(a - b) <= Math.max(1e-6, 0.005 * Math.max(a, b))
+
+/** How many of the typed numbers are among these mg values. A bare number may be in mcg ("Thyronorm 50" = 0.05 mg). */
+const numberHits = (q: ParsedName, mgs: number[]) =>
+  q.numbers.filter((n, i) => mgs.some((m) => near(n, m) || (q.unitless[i] && near(n, m * 1000)))).length
+
 export function strengthFit(q: ParsedName, v: Variant): Scored['strength'] {
   if (v.other.length && q.other.some((x) => !v.other.includes(x))) return 'mismatch'
   if (q.numbers.length === 0) return 'none'
-  const near = (a: number, b: number) => Math.abs(a - b) <= Math.max(1e-6, 0.005 * Math.max(a, b))
-  // A bare number may be in mcg ("Thyronorm 50" = 50 mcg = 0.05 mg).
-  const hits = q.numbers.filter((n, i) => v.numbers.some((m) => near(n, m) || (q.unitless[i] && near(n, m * 1000)))).length
+  const hits = numberHits(q, v.numbers)
   return hits === q.numbers.length ? 'match' : hits > 0 ? 'partial' : 'mismatch'
 }
 
@@ -107,6 +111,34 @@ export function scoreBrands(index: BrandIndex, q: ParsedName): Scored[] {
     }
   }
   return out.sort(compare)
+}
+
+/**
+ * "Voveran 50" is no product's full name, so the name score alone would favour whichever longer name looks closest
+ * ("Voveran Plus", which adds paracetamol). Among the products whose names start with the typed words and that have the
+ * typed strength, put first: one with the number in its name, then one that does not add ingredients to another.
+ */
+export function preferTypedStrength(q: ParsedName, scored: Scored[]): Scored[] {
+  const top = scored[0]
+  if (!q.numbers.length || (top.name === 1 && top.strength === 'match')) return scored
+  const fits = scored.filter((s) => s.strength === 'match' && startsWithWords(s.v.line, q.tokens))
+  if (!fits.length) return scored
+  const ids = fits.map((s) => new Set(s.v.rec.ingredients.map((i) => i.id)))
+  const ranked = fits.map((s, i) => ({
+    s,
+    keys: [
+      q.formHint && !HINT_FORMS[q.formHint]?.has(s.v.rec.form) ? 1 : 0,
+      formPreference(s.v) === 2 ? 1 : 0,
+      numberHits(q, parseName(s.v.rec.display).numbers) === q.numbers.length ? 0 : 1,
+      // 1 when another fitting product holds only some of these ingredients
+      ids.some((other) => other.size < ids[i].size && [...other].every((x) => ids[i].has(x))) ? 1 : 0,
+      Number(s.v.rec.discontinued),
+    ],
+  }))
+  // The sort is stable, so ties keep the order of the scores.
+  ranked.sort((a, b) => a.keys.reduce((diff, k, i) => diff || k - b.keys[i], 0))
+  const best = ranked[0].s
+  return best === top ? scored : [best, ...scored.filter((s) => s !== best)]
 }
 
 export type UnlistedReason = { code: 'read_as_unlisted_word'; words: string } | { code: 'read_as_maybe_missing' }

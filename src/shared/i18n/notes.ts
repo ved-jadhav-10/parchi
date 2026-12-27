@@ -10,8 +10,8 @@ export const noteMessages: Record<NoteCode, Localized> = {
   },
   read_as_maybe_missing: { en: 'We don’t have this name. Similar names:', hi: 'यह नाम हमारे पास नहीं है। मिलते-जुलते नाम:' },
   strength_assumed: {
-    en: 'You did not write the strength, so the most common one is shown: {name}. Check your pack.',
-    hi: 'आपने ताकत (mg) नहीं लिखी, इसलिए सबसे आम वाली दिखाई गई है: {name}। अपना पैकेट देखें।',
+    en: 'You did not write the strength. {name} is one of several. Check your pack.',
+    hi: 'आपने ताकत (mg) नहीं लिखी। यह कई ताकतों में आती है और {name} उनमें से एक है। अपना पैकेट देखें।',
   },
   strength_variants: { en: 'It is also sold in other strengths: {names}.', hi: 'यह दूसरी ताकत में भी मिलती है: {names}।' },
   strength_not_found: { en: 'We do not have {name} in strength {strength}. Check your pack.', hi: 'हमारे पास {name} की {strength} वाली ताकत नहीं है। अपना पैकेट देखें।' },

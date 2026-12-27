@@ -146,7 +146,6 @@ function Confirm({ item, reference, id, onConfirm, onChoose, onReject }: Confirm
                 <span className="combo-name">
                   <span>{name}</span>
                   {form}
-                  <span className="choice-tag">{t('mostCommon')}</span>
                 </span>
                 <span className="combo-comp">{described}</span>
               </button>

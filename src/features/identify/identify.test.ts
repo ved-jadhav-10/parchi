@@ -1,5 +1,8 @@
 import { describe, it, expect } from 'vitest'
-import { brandOf, codes, testIdentifier } from './testing'
+import type { BrandRecord } from '../../shared/data'
+import { parseName } from './parse'
+import { signature } from './scoring'
+import { brandOf, brandRecords, codes, testIdentifier } from './testing'
 
 describe('identify', () => {
   const id = testIdentifier()
@@ -163,5 +166,54 @@ describe('identify', () => {
 
   it('identifies every item of a pasted list', () => {
     expect(id.identifyList('Dolo 650 TDS, Pan D OD\nOmez 20 OD').map(brandOf)).toEqual(['Dolo 650', 'Pan-D', 'Omez'])
+  })
+})
+
+describe('a name that is not the whole of a product name', () => {
+  const id = testIdentifier()
+
+  it('puts the plain product with the typed number first, ahead of a mix', () => {
+    const item = id.identify('Voveran 50')
+    expect(item).toMatchObject({ name: 'Voveran 50 GE', status: 'confirm' })
+    expect(item.ingredients).toEqual([{ id: 'diclofenac', mg: 50 }])
+    expect(item.candidates.map((c) => c.name)).toContain('Voveran Plus')
+  })
+
+  it('asks about a bare family name whose products differ', () => {
+    const item = id.identify('voveran')
+    expect(item.status).toBe('confirm')
+    expect(codes(item)).toEqual(expect.arrayContaining(['strength_assumed', 'strength_variants', 'look_alike']))
+    expect(item.candidates.map((c) => c.name)).toEqual(expect.arrayContaining(['Voveran-D', 'Voveran SR 100', 'Voveran Plus']))
+  })
+
+  it.each(['Shelcal', 'Pan D', 'Combiflam'])('stays sure of %s, which means one product', (raw) => {
+    expect(id.identify(raw).status).toBe('sure')
+  })
+
+  // The rule over the whole list: without a full product name, a choice between compositions is never silent.
+  it('is never sure of a first word that is no product name when its tablets and capsules differ', () => {
+    const families = new Map<string, BrandRecord[]>()
+    const fullNames = new Set<string>()
+    for (const rec of brandRecords()) {
+      for (const name of [rec.display, ...(rec.curated?.aliases ?? [])]) {
+        const p = parseName(name)
+        if (!p.numbers.length && !p.other.length) fullNames.add(p.compact)
+      }
+      const word = parseName(rec.display).tokens[0]
+      if (!word || rec.discontinued || !['tablet', 'capsule'].includes(rec.form)) continue
+      const list = families.get(word)
+      if (list) list.push(rec)
+      else families.set(word, [rec])
+    }
+    const differing = [...families].filter(
+      ([word, list]) => !fullNames.has(word) && new Set(list.map((r) => signature(r.ingredients))).size > 1,
+    )
+    // every seventh family keeps this quick
+    const silent = differing.filter((_, i) => i % 7 === 0).filter(([word]) => {
+      const item = id.identify(word)
+      return item.kind === 'brand' && item.status === 'sure'
+    })
+    expect(differing.length).toBeGreaterThan(1000)
+    expect(silent.map(([word]) => word)).toEqual([])
   })
 })
