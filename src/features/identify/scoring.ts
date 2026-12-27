@@ -83,6 +83,16 @@ export function strengthFit(q: ParsedName, v: Variant): Scored['strength'] {
   return hits === q.numbers.length ? 'match' : hits > 0 ? 'partial' : 'mismatch'
 }
 
+/** "Tab" and "Cap" are written for one another all the time; no other two forms are taken for each other. */
+const SWALLOWED = new Set(['tablet', 'capsule'])
+
+const formFit = (hint: string | undefined, form: string) => (!hint || HINT_FORMS[hint]?.has(form) ? 1 : 0.85)
+
+/** A tablet or capsule spelled exactly as typed, a last "N" and the strengths included. */
+const spelled = (q: ParsedName, v: Variant) =>
+  SWALLOWED.has(v.rec.form) && v.literal === q.literal &&
+  (q.numbers.length ? numberHits(q, v.nameNumbers) === q.numbers.length : v.base)
+
 const formPreference = (v: Variant): number => (SOLID_FORMS.has(v.rec.form) ? 0 : LIQUID_FORMS.has(v.rec.form) ? 1 : 2)
 
 function compare(a: Scored, b: Scored): number {
@@ -99,14 +109,20 @@ function compare(a: Scored, b: Scored): number {
 
 /** Every plausible product for the typed name, best first. */
 export function scoreBrands(index: BrandIndex, q: ParsedName): Scored[] {
+  const lines = candidateLines(index, q)
+    .map((line) => ({ line, name: nameScore(q, line) }))
+    .filter((l) => l.name >= 0.45)
+  // A wrong "Tab" or "Cap" counts against a product only when one of the typed form is spelled just as typed.
+  // Otherwise the word is left out of the ranking, though the difference is still noted and asked about.
+  const swallowed = SWALLOWED.has(q.formHint ?? '')
+  const own = swallowed && lines.some((l) => l.name === 1 && l.line.variants.some((v) => v.rec.form === q.formHint && spelled(q, v)))
   const out: Scored[] = []
-  for (const line of candidateLines(index, q)) {
-    const name = nameScore(q, line)
-    if (name < 0.45) continue
+  for (const { line, name } of lines) {
     for (const v of line.variants) {
       const strength = strengthFit(q, v)
       const sf = strength === 'mismatch' ? 0.72 : strength === 'partial' ? 0.9 : 1
-      const ff = q.formHint && !HINT_FORMS[q.formHint]?.has(v.rec.form) ? 0.85 : 1
+      const swapped = swallowed && SWALLOWED.has(v.rec.form) && v.rec.form !== q.formHint
+      const ff = !swapped ? formFit(q.formHint, v.rec.form) : own ? 0.99 : 1
       out.push({ v, name, score: name * sf * ff, strength })
     }
   }
@@ -127,7 +143,7 @@ export function preferTypedStrength(q: ParsedName, scored: Scored[]): Scored[] {
   const ranked = fits.map((s, i) => ({
     s,
     keys: [
-      q.formHint && !HINT_FORMS[q.formHint]?.has(s.v.rec.form) ? 1 : 0,
+      !(SWALLOWED.has(q.formHint ?? '') && SWALLOWED.has(s.v.rec.form)) && formFit(q.formHint, s.v.rec.form) < 1 ? 1 : 0,
       formPreference(s.v) === 2 ? 1 : 0,
       numberHits(q, parseName(s.v.rec.display).numbers) === q.numbers.length ? 0 : 1,
       // 1 when another fitting product holds only some of these ingredients

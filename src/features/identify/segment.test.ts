@@ -70,3 +70,32 @@ describe('parseList', () => {
     expect(parseList('  \n ; , ')).toEqual([])
   })
 })
+
+describe('dose patterns as a camera misreads them', () => {
+  it.each([
+    ['T.MONTAIR LC o0-0-1x7d', 'T.MONTAIR LC'],
+    ['Dolo 650 1-O-1', 'Dolo 650'],
+    ['Pan 40 l-0-1 x 5d', 'Pan 40'],
+    ['SYP. ASCORIL LS s5ml TDS', 'SYP. ASCORIL LS'],
+    ['Syp Ascoril LS 5m] TDS', 'Syp Ascoril LS'],
+    ['Syp Ascoril LS 5 m]', 'Syp Ascoril LS'],
+  ])('%s', (line, name) => {
+    expect(parseList(line)).toEqual([name])
+  })
+})
+
+describe('Hindi after an English name', () => {
+  it.each([
+    ['Tab Crocin 650 - बुखार होने पर', 'Tab Crocin 650'],
+    ['Dolo 650 के साथ', 'Dolo 650'],
+    ['Pantocid 40 (गैस के लिए)', 'Pantocid 40'],
+    ['Crocin बुखार के लिए', 'Crocin'],
+    ['Telma 40 बीपी', 'Telma 40'],
+  ])('%s', (line, name) => {
+    expect(parseList(line)).toEqual([name])
+  })
+
+  it.each(['डोलो 650', 'पैन डी', 'क्रोसिन एडवांस', 'Pan डी', 'Crocin एडवांस', 'Tab क्रोसिन 650', 'Calpol 500 एमजी'])('keeps the whole of %s', (name) => {
+    expect(parseList(name)).toEqual([name])
+  })
+})

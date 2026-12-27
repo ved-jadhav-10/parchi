@@ -12,6 +12,10 @@ export interface Line {
 export interface Variant {
   rec: BrandRecord
   line: Line
+  /** the name as spelled, see ParsedName.literal */
+  literal: string
+  /** strengths written in the name itself */
+  nameNumbers: number[]
   /** numbers that identify this variant: name strengths, ingredient mg and their sum */
   numbers: number[]
   /** display has no strength number, i.e. the brand's base product ("Zerodol-P", not "Zerodol-P 100mg/500mg") */
@@ -76,7 +80,7 @@ export function buildBrandIndex(records: BrandRecord[]): BrandIndex {
       else if (u && /^iu$/i.test(u.unit)) other.push(`${u.amount}iu`)
     }
     const namesBase = !shown.numbers.length && !shown.other.length && shown.compact === line.compact
-    line.variants.push({ rec, line, numbers, base: p.numbers.length === 0, namesBase, other })
+    line.variants.push({ rec, line, literal: p.literal, nameNumbers: p.numbers, numbers, base: p.numbers.length === 0, namesBase, other })
   }
 
   for (const rec of records) {

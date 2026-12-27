@@ -46,6 +46,8 @@ export interface ParsedName {
   /** identity tokens, lowercase, connectors and strengths removed */
   tokens: string[]
   compact: string
+  /** `compact` with a last 'n' or 'and' kept: AB-Flo-N is not AB-Flo */
+  literal: string
   /** strengths in mg (g and mcg converted); volumes and bare-unit numbers are not included */
   numbers: number[]
   /** per entry of `numbers`: true when typed without a unit ("Thyronorm 50" means 50 mcg) */
@@ -78,6 +80,7 @@ export function parseName(raw: string): ParsedName {
   const unitless: boolean[] = []
   const other: string[] = []
   let formHint: string | undefined
+  let suffix = ''
   for (const piece of pieces) {
     const p = piece.replace(/^\.+|\.+$/g, '')
     if (!p) continue
@@ -90,13 +93,17 @@ export function parseName(raw: string): ParsedName {
       } else if (m[2] !== 'ml') other.push(`${parseFloat(m[1])}${m[2]}`)
       continue
     }
-    if (CONNECTORS.has(p)) continue
+    if (CONNECTORS.has(p)) {
+      suffix = p
+      continue
+    }
+    if (!FORM_HINTS[p]) suffix = ''
     tokens.push(p.replace(/\./g, ''))
   }
   // dosage-form words at either end are hints, not identity ("tab dolo 650", "ascoril ls syp")
   while (tokens.length > 1 && FORM_HINTS[tokens[0]]) formHint = FORM_HINTS[tokens.shift()!]
   while (tokens.length > 1 && FORM_HINTS[tokens[tokens.length - 1]]) formHint = FORM_HINTS[tokens.pop()!]
-  return { tokens, compact: tokens.join(''), numbers, unitless, other, formHint }
+  return { tokens, compact: tokens.join(''), literal: tokens.join('') + suffix, numbers, unitless, other, formHint }
 }
 
 /** Release/strength modifiers that often trail a brand name without changing its identity much. */

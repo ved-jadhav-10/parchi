@@ -77,6 +77,9 @@ export function replaceHindiWords(text: string): string {
     .join('')
 }
 
+/** Whether a Hindi word after the first belongs to a name: "प्लस", a unit, a form, or letters spelled out ("डी"). */
+export const isNameWord = (word: string): boolean => !/[\u0904-\u0963\u0971-\u097F]/.test(replaceHindiWords(`x ${word}`))
+
 export function transliterateDevanagari(text: string): string {
   if (!/[ऀ-ॿ]/.test(text)) return text
   const chars = [...text.normalize('NFD').normalize('NFC')]
