@@ -85,20 +85,21 @@ interface IdentifiedItem {
 
 | File | Shape |
 |---|---|
-| `brands.json`, `ingredients.json`, `banned_fdc.json`, `ddi.json`, `ddi_supplement.json` | as in parchi-test |
+| `brands.json`, `ingredients.json`, `banned_fdc.json`, `ddi.json` | as in parchi-test |
 | `compounds.json` | `{ schema: 1, source, compounds: { [ingredientId]: { cid, formula, weight, kind: 'compound' } \| { kind: 'mixture' \| 'biologic' \| 'not_found', reason } } }` |
 | `ayurveda.json` | `{ schema: 1, herbs, formulations, products, ambiguous, form_words }`, built from `data/curated/ayurveda/` |
 | `side_effects.json` | `{ schema: 1, terms: { [termId]: Localized }, items: { [ingredientOrHerbId]: { common: termId[], serious: termId[], careful: termId[], sources: Source[], reviewed: false } } }` |
 | `herb_safety.json` | `{ schema: 1, terms, herbs, rules, hazards }`: herb side effects, herb and medicine clashes, notices for metals and toxic plants |
+| `interaction_rules.json` | `{ schema: 1, rules, classes }`: curated medicine interactions, each with sources, built from `data/curated/interactions/` |
 
 ## Slices
 
 | # | Slice | Status |
 |---|---|---|
-| 1 | Type a medicine, see its composition | in progress |
-| 2 | The same for Ayurveda | data in progress |
-| 3 | Side effects for both | |
-| 4 | Check together | |
+| 1 | Type a medicine, see its composition | live |
+| 2 | The same for Ayurveda | live |
+| 3 | Side effects for both | screen being finished; herb data in, medicine data in progress |
+| 4 | Check together | data and logic in, no screen yet |
 | 5 | Scan a PDF or photo | |
 | 6 | Save, print, mobile, accessibility, offline, Sources page | |
 
