@@ -145,6 +145,15 @@ describe('suggestions', () => {
   })
 })
 
+describe('maker names', () => {
+  const identify = async (text: string) => testIdentifier().identify(text)
+  it.each(['CIPLA', 'LUPIN', 'SUN', 'MANKIND', 'MICRO'])('does not offer %s on its own as a medicine', async (maker) => {
+    const rows = [at(0, 'Tab Dolo 650'), at(1, maker)]
+    const found = await suggestItems(rows, identify, { ocr: () => true })
+    expect(found.map((f) => f.query)).toEqual(['Tab Dolo 650'])
+  })
+})
+
 describe('picked files', () => {
   const bytes = (...parts: (string | number)[]) =>
     new Uint8Array(parts.flatMap((p) => (typeof p === 'number' ? [p] : [...p].map((c) => c.charCodeAt(0)))))

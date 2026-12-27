@@ -55,6 +55,18 @@ function worthShowing({ line, item }: Read, ocr: boolean): boolean {
 const plainlyAName = ({ line, item }: Read) =>
   line.formWord || STRENGTH_UNIT.test(line.query) || (line.hasNumber && item.status !== 'unknown')
 
+/** Makers are printed in a column of their own on bills, and some begin or are the name of a listed product. */
+const MAKERS = new Set(
+  ('abbott ajanta alem alembic alkem aristo bayer cadila cipla emcure eris fdc glen glenmark gsk hetero indoco intas ipca ' +
+    'leeford lupin macleods mankind medley merck micro mylan natco novartis pfizer sanofi sun systopic torrent unichem usv ' +
+    'wockhardt zydus').split(' '),
+)
+
+/** A maker's name alone is dropped, unless it is just what a listed product with a known strength is called. */
+const isMakerOnly = ({ line, item }: Read) =>
+  MAKERS.has(line.query.toLowerCase().replace(/[^a-z]/g, '')) &&
+  !(item.status === 'sure' && item.ingredients.some((i) => i.mg > 0 || i.other_unit))
+
 const rank = (r: Read) => (r.item.status === 'sure' ? 2 : r.item.status === 'confirm' ? 1 : 0)
 
 /** The left and right edges of the column a heading names. */
@@ -169,7 +181,7 @@ export async function suggestItems(input: Row[], identify: (text: string) => Pro
       let item = known.get(line.query)
       if (!item) known.set(line.query, (item = await identify(line.query)))
       const read = { line, item, row }
-      if (worthShowing(read, options.ocr(row))) reads.set(row, [...(reads.get(row) ?? []), read])
+      if (!isMakerOnly(read) && worthShowing(read, options.ocr(row))) reads.set(row, [...(reads.get(row) ?? []), read])
     }
   }
   const names = namesOfPage(rows, reads)
