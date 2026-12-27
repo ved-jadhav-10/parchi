@@ -1,0 +1,62 @@
+/**
+ * Appends data/curated/extra_brands.csv to public/data/brands.json, adding any new ingredients from
+ * extra_ingredients.csv to brands.json and ingredients.json. Existing entries and indexes never
+ * change; a second run changes nothing.
+ * Composition: "id=mg" | "id=mg/Nml" | "id=N%ww" | "id=Niu" | "id=?", joined by ";".
+ * Run: node --experimental-strip-types data/scripts/merge-extra-brands.ts
+ */
+import { readFileSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { ROOT, curatedCsv } from './compounds-lib.ts'
+
+const load = (name: string) => {
+  const path = join(ROOT, 'public', 'data', name)
+  const text = readFileSync(path, 'utf8')
+  return { path, text, json: JSON.parse(text) }
+}
+const save = (f: ReturnType<typeof load>) => {
+  const next = JSON.stringify(f.json) + (f.text.endsWith('\n') ? '\n' : '')
+  if (next !== f.text) writeFileSync(f.path, next)
+}
+const brands = load('brands.json'), ingredients = load('ingredients.json')
+const b = brands.json, ing = ingredients.json
+
+for (const r of curatedCsv('extra_ingredients.csv')) {
+  if (!b.ingredients.includes(r.id)) b.ingredients.push(r.id) // appended: indexes stay put
+  ing.ingredients[r.id] ??= { name: r.name, curated: false }
+  for (const alias of [r.name, ...r.aliases.split('|')]) if (alias) ing.aliases[alias.toLowerCase()] ??= r.id
+}
+
+function entry(part: string, brand: string): unknown[] {
+  const [id, value] = part.split('=')
+  const i = b.ingredients.indexOf(id)
+  if (i < 0 || value === undefined) throw new Error(`${brand}: bad ingredient "${part}"`)
+  if (value === '?') return [i, 0, null, '?']
+  let m = value.match(/^([\d.]+)%(ww)$/)
+  if (m) return [i, 0, null, `percent_${m[2]}`, Number(m[1])]
+  m = value.match(/^([\d.]+)iu$/)
+  if (m) return [i, 0, null, 'iu', Number(m[1])]
+  m = value.match(/^([\d.]+)(?:\/([\d.]+)ml)?$/)
+  if (!m) throw new Error(`${brand}: bad strength "${part}"`)
+  return m[2] ? [i, Number(m[1]), Number(m[2])] : [i, Number(m[1])]
+}
+
+const compositions = new Map<string, number>(b.compositions.map((c: unknown, i: number) => [JSON.stringify(c), i]))
+let added = 0
+for (const r of curatedCsv('extra_brands.csv')) {
+  const form = b.forms.indexOf(r.form)
+  if (form < 0) throw new Error(`${r.brand}: unknown form "${r.form}"`)
+  if (b.brands.some((x: any[]) => x[0].toLowerCase() === r.brand.toLowerCase() && x[2] === form)) continue
+  const composition = r.composition.split(';').map(p => entry(p, r.brand))
+  const key = JSON.stringify(composition)
+  if (!compositions.has(key)) compositions.set(key, b.compositions.push(composition) - 1)
+  b.curated[String(b.brands.length)] = {
+    source: r.source_url, checked_on: r.checked_on, pharmacist_approved: false,
+    aliases: r.aliases ? r.aliases.split('|') : [], notes: r.notes, replaces: [],
+  }
+  b.brands.push([r.brand, compositions.get(key), form, b.flag_bits.curated, 0])
+  added++
+}
+save(brands)
+save(ingredients)
+console.log(`added ${added} brands`)

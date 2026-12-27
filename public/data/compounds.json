@@ -91,6 +91,12 @@
    "weight": 450.6,
    "kind": "compound"
   },
+  "activated_charcoal": {
+   "cid": 5462310,
+   "formula": "C",
+   "weight": 12.011,
+   "kind": "compound"
+  },
   "adalimumab": {
    "kind": "biologic",
    "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
@@ -289,6 +295,12 @@
    "cid": 16231,
    "formula": "C6H8ClN7O",
    "weight": 229.63,
+   "kind": "compound"
+  },
+  "aminacrine": {
+   "cid": 7019,
+   "formula": "C13H10N2",
+   "weight": 194.23,
    "kind": "compound"
   },
   "aminexil": {
@@ -1363,6 +1375,12 @@
    "weight": 319.9,
    "kind": "compound"
   },
+  "chloroxylenol": {
+   "cid": 2723,
+   "formula": "C8H9ClO",
+   "weight": 156.61,
+   "kind": "compound"
+  },
   "chlorphenamine": {
    "cid": 2725,
    "formula": "C16H19ClN2",
@@ -1989,6 +2007,12 @@
    "cid": 3025,
    "formula": "C20H29N3O2",
    "weight": 343.5,
+   "kind": "compound"
+  },
+  "dichlorobenzyl_alcohol": {
+   "cid": 15684,
+   "formula": "C7H6Cl2O",
+   "weight": 177.02,
    "kind": "compound"
   },
   "diclofenac": {
@@ -5521,6 +5545,12 @@
    "cid": 1030,
    "formula": "C3H8O2",
    "weight": 76.09,
+   "kind": "compound"
+  },
+  "propyphenazone": {
+   "cid": 3778,
+   "formula": "C14H18N2O",
+   "weight": 230.31,
    "kind": "compound"
   },
   "protamine": {
