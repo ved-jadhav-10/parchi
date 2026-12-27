@@ -3,7 +3,7 @@ import { useI18n } from '../../shared/i18n'
 import type { IdentifiedItem } from '../../shared/types'
 import { Mark } from '../../shared/ui/Mark'
 import { Sources } from '../../shared/ui/Sources'
-import { ingredientName, isAyurvedic, type Reference } from '../composition'
+import { ayurvedicName, ingredientName, isAyurvedic, type Reference } from '../composition'
 import { useSideEffects } from './useSideEffects'
 import { herbalView, medicineView, type Effect, type HerbGroup, type Notice, type SideEffectsView } from './view'
 import { Mixed } from '../../shared/ui/Mixed'
@@ -243,7 +243,7 @@ export function Warnings({ item, reference }: { item: IdentifiedItem; reference:
   const view = herbalView(lang, item, loaded.ayurveda, loaded.data)
   if (!view || !('hazards' in view) || !view.hazards.length) return null
   return (
-    <section className="fx fx-warnings" aria-label={t('fxNotice')}>
+    <section className="fx fx-warnings" aria-label={`${t('fxNotice')}: ${ayurvedicName(lang, { ...item, name: item.name ?? item.raw }, reference.ayurveda ?? null)}`}>
       <Hazards hazards={view.hazards} />
     </section>
   )
@@ -266,7 +266,7 @@ export function SideEffects({ item, reference }: { item: IdentifiedItem; referen
   if (!view && (loaded.state !== 'failed' || (!herbal && !item.ingredients.length))) return null
 
   return (
-    <section className="fx" aria-label={t('fxTitle')}>
+    <section className="fx" aria-label={`${t('fxTitle')}: ${ayurvedicName(lang, { ...item, name: item.name ?? item.raw }, reference.ayurveda ?? null)}`}>
       <h4>{t('fxTitle')}</h4>
       {!view ? (
         <p className="fx-none">{t('fxUnavailable')}</p>

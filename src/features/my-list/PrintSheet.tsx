@@ -5,6 +5,7 @@ import { ayurvedaView, ayurvedicName, compositionView, isAyurvedic, strengthText
 import { useTogetherPrint, type ListedItem } from '../cross-check'
 import { useHazards } from '../side-effects'
 import type { Entry } from './state'
+import { Mixed } from '../../shared/ui/Mixed'
 import './print.css'
 
 /** Everything in one item, in as few lines as it takes. */
@@ -15,7 +16,9 @@ function Contents({ item, reference }: { item: IdentifiedItem; reference: Refere
     if (!view.rows.length) return <p>{t('noIngredients')}</p>
     return (
       <>
-        <p>{view.rows.map((r) => `${r.name} ${strengthText(lang, r.strength)}`).join(' + ')}</p>
+        <p>
+          <Mixed text={view.rows.map((r) => `${r.name} ${strengthText(lang, r.strength)}`).join(' + ')} />
+        </p>
         {view.volumeAssumed && <p>{t('volumeAssumed')}</p>}
         {view.mayBeMore && <p>{t('mayBeMore')}</p>}
       </>
@@ -23,16 +26,23 @@ function Contents({ item, reference }: { item: IdentifiedItem; reference: Refere
   }
   const view = reference.ayurveda && ayurvedaView(lang, item, reference.ayurveda)
   if (!view) return <p>{t('noIngredients')}</p>
-  if (view.kind === 'herbs') return <p>{view.herbs.map((h) => `${h.name} (${h.latin})`).join(', ')}</p>
+  if (view.kind === 'herbs') return (
+      <p>
+        <Mixed text={view.herbs.map((h) => `${h.name} (${h.latin})`).join(', ')} />
+      </p>
+    )
   const lines = [...view.ingredients, ...view.minerals]
     .map((l) => [l.name, l.share != null ? `${l.share}%` : '', l.amount].filter(Boolean).join(' '))
     .join(', ')
   return (
     <>
-      {view.kind === 'product' && <p>{t('madeBy', { maker: view.maker })}</p>}
+      {view.kind === 'product' && (
+        <p>
+          <Mixed text={t('madeBy', { maker: view.maker })} />
+        </p>
+      )}
       <p>
-        {view.kind === 'product' && view.basis && <>{t('amountsBasis', { basis: view.basis })}: </>}
-        {lines}
+        <Mixed text={(view.kind === 'product' && view.basis ? `${t('amountsBasis', { basis: view.basis })}: ` : '') + lines} />
       </p>
       {view.mayBeMore && <p>{t('listIncomplete')}</p>}
       {view.kind === 'formulation' && view.alcohol && <p>{t('containsAlcohol')}</p>}
@@ -58,7 +68,9 @@ export function PrintSheet({ printing, entries, listed, reference }: Props) {
   const sheet = show && (
     <div className="print-sheet">
       <header>
-        <h1>{t('printTitle')}</h1>
+        <h1>
+          <Mixed text={t('printTitle')} />
+        </h1>
         <p>{t('printDate', { date: today(lang) })}</p>
         <p className="print-blanks">
           <span>{t('printName')}</span>
@@ -76,7 +88,7 @@ export function PrintSheet({ printing, entries, listed, reference }: Props) {
             <li key={entry.key}>
               {/* what is not certain is headed by what was typed, never by the guess */}
               <h2>
-                {sure ? name : entry.raw}
+                <Mixed text={sure ? name : entry.raw} />
                 {sure && form && <span> ({form})</span>}
               </h2>
               {sure ? (
@@ -84,7 +96,7 @@ export function PrintSheet({ printing, entries, listed, reference }: Props) {
                   <Contents item={item} reference={reference} />
                   {hazards(item).map((h) => (
                     <p key={h.id} className="print-flag">
-                      {t('fxNotice')}: {h.text}
+                      {t('fxNotice')}: <Mixed text={h.text} />
                     </p>
                   ))}
                 </>
@@ -93,8 +105,14 @@ export function PrintSheet({ printing, entries, listed, reference }: Props) {
               ) : item.status === 'confirm' && item.name ? (
                 <>
                   <p className="print-flag">{t('notConfirmed')}</p>
-                  <p>{t('printMightBe', { name: ayurvedicName(lang, { ...item, name: item.name }, reference.ayurveda ?? null) })}</p>
-                  {note && <p>{noteText(lang, note)}</p>}
+                  <p>
+                    <Mixed text={t('printMightBe', { name: ayurvedicName(lang, { ...item, name: item.name }, reference.ayurveda ?? null) })} />
+                  </p>
+                  {note && (
+                    <p>
+                      <Mixed text={noteText(lang, note) ?? ''} />
+                    </p>
+                  )}
                 </>
               ) : (
                 <p className="print-flag">{t('notIdentified')}</p>

@@ -9,7 +9,7 @@ import { build } from 'vite'
 test.use({ serviceWorkers: 'allow' })
 test.describe.configure({ mode: 'serial' })
 
-const work = resolve('test-results/update-builds')
+const work = resolve(`test-results/update-builds-${process.env.TEST_PARALLEL_INDEX ?? 0}`)
 const releases = { old: join(work, 'old'), new: join(work, 'new') }
 let serving = releases.old
 let server: Server
@@ -106,8 +106,14 @@ test('the next visit uses the new version, and then works without a connection',
   // once the new worker has its files, the next visit is the new one with no network too
   await next.waitForFunction(
     async () => {
-      const registration = (await navigator.serviceWorker.getRegistration())!
-      return (await caches.keys()).length === 2 && !registration.installing && !registration.waiting
+      // the worker in charge has to say that this page is made of its files; the page may hear of its state late
+      const { active } = (await navigator.serviceWorker.getRegistration())!
+      const channel = new MessageChannel()
+      const urls = [...document.querySelectorAll<HTMLScriptElement>('script[src]')].map((script) => script.src)
+      return new Promise<boolean>((done) => {
+        channel.port1.onmessage = ({ data }) => done(data === true)
+        active!.postMessage({ type: 'has', urls }, [channel.port2])
+      })
     },
     null,
     { timeout: 30_000 },

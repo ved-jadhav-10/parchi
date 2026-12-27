@@ -81,6 +81,14 @@ test('a long "Taken together" part offers a way to the list', async ({ page }) =
   await expect(page.locator('.xc').getByText('Tell your doctor or pharmacist that you take both')).toHaveCount(1)
 })
 
+test('each side effects part is named after its medicine', async ({ page }) => {
+  await page.goto('/')
+  await add(page, 'Ecosprin 75')
+  await add(page, 'Warf 5')
+  await expect(page.getByRole('region', { name: 'Side effects: Ecosprin 75' })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Side effects: Warf 5' })).toBeVisible()
+})
+
 test('a pasted list is announced once', async ({ page }) => {
   await page.goto('/')
   await input(page).evaluate((el) => {

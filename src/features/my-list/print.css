@@ -17,7 +17,7 @@
   .print-blanks span::after { content: ''; flex: 1; border-bottom: 0.75pt solid #000; }
   .print-items { margin: 2mm 0 0; padding-left: 6mm; }
   .print-items li { padding: 1mm 0; border-bottom: 0.5pt solid #000; break-inside: avoid; }
-  .print-items h2 span { font-weight: 400; }
+  .print-items h2 > span:not([lang]) { font-weight: 400; }
   .print-sheet .print-flag { font-weight: 700; }
   .print-together { margin-top: 3mm; }
   .print-together .xc-list { margin: 0; padding: 0; list-style: none; }
