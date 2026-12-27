@@ -5,7 +5,7 @@ export const MAX_IMAGE_BYTES = 25 * 1024 * 1024
 export const MAX_PAGES = 5
 export const MAX_PIXELS = 50_000_000
 
-export type ScanProblem = 'tooBigPdf' | 'tooBigImage' | 'hugeImage' | 'encrypted' | 'broken' | 'heic' | 'notSupported' | 'failed'
+export type ScanProblem = 'tooBigPdf' | 'tooBigImage' | 'hugeImage' | 'encrypted' | 'broken' | 'heic' | 'notSupported' | 'failed' | 'needsInternet' | 'stalled'
 
 export class ScanError extends Error {
   constructor(readonly problem: ScanProblem) {

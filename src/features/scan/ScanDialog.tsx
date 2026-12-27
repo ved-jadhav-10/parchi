@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ChangeEvent } from 'react'
 import { useI18n, type MessageKey } from '../../shared/i18n'
 import type { IdentifiedItem } from '../../shared/types'
+import { Mixed } from '../../shared/ui/Mixed'
 import { OCR_DOWNLOAD_MB } from './assets'
 import { MAX_IMAGE_BYTES, MAX_PAGES, MAX_PDF_BYTES, ScanError, type ScanProblem } from './file'
 import { readFile, type Found, type Progress, type ScanResult } from './read'
@@ -31,6 +32,8 @@ const PROBLEMS: Record<ScanProblem | 'nothing' | 'nothingInPdf', MessageKey> = {
   heic: 'scanHeic',
   notSupported: 'scanNotSupported',
   failed: 'scanFailed',
+  needsInternet: 'scanNeedsInternet',
+  stalled: 'scanStalled',
   nothing: 'scanNothing',
   nothingInPdf: 'scanNothingInPdf',
 }
@@ -54,11 +57,17 @@ function Result({ found, ticked, onToggle, describe }: {
           <span className="scan-name" lang="en">
             {sure ? match.name : found.query}
           </span>
-          {sure && <span className="scan-contents">{match.contents}</span>}
+          {sure && (
+            <span className="scan-contents">
+              <Mixed text={match.contents} />
+            </span>
+          )}
           {item.status === 'confirm' && match && (
             <>
               <span className="scan-flag">{t('notConfirmed')}</span>
-              <span className="scan-contents">{t('scanMightBe', { name: match.name, contents: match.contents })}</span>
+              <span className="scan-contents">
+                <Mixed text={t('scanMightBe', { name: match.name, contents: match.contents })} />
+              </span>
             </>
           )}
           {item.status === 'unknown' && <span className="scan-flag">{t('notIdentified')}</span>}
@@ -79,6 +88,7 @@ export function ScanDialog({ identify, describe, onAdd, onClose }: ScanDialogPro
   const chooser = useRef<HTMLInputElement>(null)
   const camera = useRef<HTMLInputElement>(null)
   const running = useRef<AbortController | null>(null)
+  const last = useRef<File | null>(null)
   const [state, setState] = useState<State>({ step: 'choose' })
   const [touch] = useState(() => matchMedia('(pointer: coarse)').matches)
 
@@ -93,6 +103,7 @@ export function ScanDialog({ identify, describe, onAdd, onClose }: ScanDialogPro
   const start = async (file: File) => {
     const controller = new AbortController()
     running.current = controller
+    last.current = file
     setState({ step: 'working', progress: { stage: 'opening', value: 0 } })
     try {
       const result = await readFile(file, {
@@ -160,7 +171,7 @@ export function ScanDialog({ identify, describe, onAdd, onClose }: ScanDialogPro
     >
       <div className="scan-head">
         <h2 id="scan-title" ref={heading} tabIndex={-1}>
-          {t(state.step === 'results' ? 'scanTick' : 'scanOpen')}
+          <Mixed text={t(state.step === 'results' ? 'scanTick' : 'scanOpen')} />
         </h2>
         <button type="button" className="btn btn-quiet" onClick={() => dialog.current?.close()}>
           {t('scanClose')}
@@ -171,12 +182,18 @@ export function ScanDialog({ identify, describe, onAdd, onClose }: ScanDialogPro
 
       {state.step === 'choose' && (
         <>
-          <p>{t('scanWhat')}</p>
+          <p>
+            <Mixed text={t('scanWhat')} />
+          </p>
           <p className="scan-private">{t('scanPrivate')}</p>
           {pickers}
           <ul className="scan-small">
-            <li>{t('scanDownload', { size: OCR_DOWNLOAD_MB })}</li>
-            <li>{t('scanLimits', { pdf: MAX_PDF_BYTES / MB, pages: MAX_PAGES, image: MAX_IMAGE_BYTES / MB })}</li>
+            <li>
+              <Mixed text={t('scanDownload', { size: OCR_DOWNLOAD_MB })} />
+            </li>
+            <li>
+              <Mixed text={t('scanLimits', { pdf: MAX_PDF_BYTES / MB, pages: MAX_PAGES, image: MAX_IMAGE_BYTES / MB })} />
+            </li>
           </ul>
         </>
       )}
@@ -221,10 +238,16 @@ export function ScanDialog({ identify, describe, onAdd, onClose }: ScanDialogPro
       {state.step === 'problem' && (
         <>
           <p role="alert" className="scan-problem">
-            {t(PROBLEMS[state.problem])}
+            <Mixed text={t(PROBLEMS[state.problem])} />
           </p>
           {pickers}
           <div className="scan-actions">
+            {/* the same file again: these are failures that may pass */}
+            {['failed', 'needsInternet', 'stalled'].includes(state.problem) && (
+              <button type="button" className="btn" onClick={() => last.current && void start(last.current)}>
+                {t('retry')}
+              </button>
+            )}
             <button type="button" className="btn" onClick={() => dialog.current?.close()}>
               {t('scanType')}
             </button>

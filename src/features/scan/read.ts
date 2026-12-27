@@ -9,6 +9,11 @@ import type { Row } from './types'
 
 const MIN_PAGE_CONF = 35
 
+/** With no news for this long, reading is given up. */
+const STALL_MS = 60_000
+/** Fetching the reader's files reports nothing between the start and end of each, and the largest is 4 MB. */
+const STALL_GETTING_MS = 180_000
+
 export type Stage = 'opening' | 'getting' | 'reading' | 'matching'
 
 export interface Progress {
@@ -46,10 +51,25 @@ export function readFile(file: File, { identify, signal, onProgress }: ReadOptio
   const stop = () => {
     for (const close of closers.splice(0)) void close().catch(() => {})
   }
-  const stopped = () => signal.throwIfAborted()
+  // cancelled by the person, or given up on for saying nothing
+  const control = new AbortController()
+  signal.addEventListener('abort', () => control.abort(signal.reason), { once: true })
+  const stopped = () => control.signal.throwIfAborted()
+  let quiet: ReturnType<typeof setTimeout> | undefined
+  const report = (progress: Progress) => {
+    if (control.signal.aborted) return
+    clearTimeout(quiet)
+    quiet = setTimeout(() => control.abort(new ScanError('stalled')), progress.stage === 'getting' ? STALL_GETTING_MS : STALL_MS)
+    onProgress(progress)
+  }
+  /** A part of the app that did not arrive is a failed download like any other. */
+  const fetched = <T>(part: Promise<T>) =>
+    part.catch(() => {
+      throw new ScanError('needsInternet')
+    })
 
   async function work(): Promise<ScanResult> {
-    onProgress({ stage: 'opening', value: 0.02 })
+    report({ stage: 'opening', value: 0.02 })
     const kind = fileKind(new Uint8Array(await file.slice(0, 1024).arrayBuffer()))
     if (kind === 'other') throw new ScanError('notSupported')
     if (file.size > (kind === 'pdf' ? MAX_PDF_BYTES : MAX_IMAGE_BYTES)) throw new ScanError(kind === 'pdf' ? 'tooBigPdf' : 'tooBigImage')
@@ -67,17 +87,18 @@ export function readFile(file: File, { identify, signal, onProgress }: ReadOptio
     const readPicture = async (canvas: HTMLCanvasElement) => {
       fromPicture = true
       if (!ocr) {
-        onProgress({ stage: 'getting', value: share(0.1) })
-        const { createOcr } = await import('./ocr')
-        const made = await createOcr((stage, v) => {
-          if (!signal.aborted) onProgress({ stage, value: share(stage === 'reading' ? 0.4 + v * 0.55 : 0.1 + v * 0.3), page, pages })
-        })
-        if (signal.aborted) void made.close()
+        report({ stage: 'getting', value: share(0.1) })
+        const { createOcr } = await fetched(import('./ocr'))
+        const made = await createOcr(
+          (stage, v) => report({ stage, value: share(stage === 'reading' ? 0.4 + v * 0.55 : 0.1 + v * 0.3), page, pages }),
+          control.signal,
+        )
+        if (control.signal.aborted) void made.close()
         stopped()
         closers.push(() => made.close())
         ocr = made
       }
-      onProgress({ stage: 'reading', value: share(0.4), page, pages })
+      report({ stage: 'reading', value: share(0.4), page, pages })
       stretchContrast(canvas)
       const attempt = async (scattered: boolean) => {
         const read = await ocr!.read(canvas, page, scattered)
@@ -96,14 +117,14 @@ export function readFile(file: File, { identify, signal, onProgress }: ReadOptio
     }
 
     if (kind === 'pdf') {
-      const { openPdf } = await import('./pdf')
+      const { openPdf } = await fetched(import('./pdf'))
       const pdf = await openPdf(new Uint8Array(await file.arrayBuffer()))
       closers.push(() => pdf.close())
       stopped()
       pages = pdf.pages
       pagesLeftOut = pdf.totalPages - pdf.pages
       for (; page <= pages; page++) {
-        onProgress({ stage: 'opening', value: share(0.05), page, pages })
+        report({ stage: 'opening', value: share(0.05), page, pages })
         const current = await pdf.page(page)
         stopped()
         if (current.pieces.length) {
@@ -117,7 +138,7 @@ export function readFile(file: File, { identify, signal, onProgress }: ReadOptio
       await readPicture(await loadImage(file))
     }
 
-    onProgress({ stage: 'matching', value: 0.97 })
+    report({ stage: 'matching', value: 0.97 })
     const suggestions = await suggestItems(rows, identify, { ocr: (row) => uncertain.has(row) })
     stopped()
     const found = suggestions.map((s) => {
@@ -128,9 +149,12 @@ export function readFile(file: File, { identify, signal, onProgress }: ReadOptio
   }
 
   return new Promise<ScanResult>((resolve, reject) => {
-    signal.addEventListener('abort', () => reject(signal.reason), { once: true })
+    control.signal.addEventListener('abort', () => reject(control.signal.reason), { once: true })
     work()
-      .then(resolve, (e: unknown) => reject(e instanceof ScanError || signal.aborted ? e : new ScanError('failed')))
+      .then(resolve, (e: unknown) => reject(e instanceof ScanError || control.signal.aborted ? e : new ScanError('failed')))
       .finally(stop)
-  }).finally(stop)
+  }).finally(() => {
+    clearTimeout(quiet)
+    stop()
+  })
 }

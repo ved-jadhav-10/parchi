@@ -222,6 +222,14 @@ export const messages = {
   scanBroken: { en: 'This file could not be opened. It may be damaged.', hi: 'यह फ़ाइल नहीं खुली। शायद खराब है।' },
   scanHeic: { en: 'This photo is in HEIC format, which this browser cannot open. Save it as JPEG, or take the photo here.', hi: 'यह फ़ोटो HEIC तरह की है, जिसे यह ब्राउज़र नहीं खोल सकता। इसे JPEG में सेव करें, या यहीं से फ़ोटो लें।' },
   scanNotSupported: { en: 'This kind of file cannot be read. Choose a PDF, or a JPEG or PNG photo.', hi: 'इस तरह की फ़ाइल नहीं पढ़ी जा सकती। PDF, या JPEG या PNG फ़ोटो चुनें।' },
+  scanNeedsInternet: {
+    en: 'Scanning needs the internet the first time. After that it works without it.',
+    hi: 'पहली बार स्कैन करने के लिए इंटरनेट चाहिए। उसके बाद यह बिना इंटरनेट भी चलता है।',
+  },
+  scanStalled: {
+    en: 'Reading stopped because nothing happened for a long time. Please try again.',
+    hi: 'बहुत देर तक कुछ नहीं हुआ, इसलिए पढ़ना रोक दिया। फिर कोशिश करें।',
+  },
   scanFailed: { en: 'The file could not be read. Check your internet connection and try again.', hi: 'फ़ाइल पढ़ी नहीं जा सकी। अपना इंटरनेट देखें और फिर कोशिश करें।' },
 
   keepList: { en: 'Keep this list on this device', hi: 'यह सूची इस फ़ोन या कंप्यूटर पर रखें' },

@@ -75,7 +75,7 @@ test('scanning needs the connection once, and then works without it', async ({ p
   await context.setOffline(true)
   await scan(page)
   // said, not left spinning
-  await expect(dialog(page).getByRole('alert')).toBeVisible({ timeout: 40_000 })
+  await expect(dialog(page).getByRole('alert')).toHaveText('Scanning needs the internet the first time. After that it works without it.', { timeout: 40_000 })
   await dialog(page).getByRole('button', { name: 'Close' }).click()
 
   await context.setOffline(false)
