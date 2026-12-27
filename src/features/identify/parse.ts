@@ -10,17 +10,19 @@ const FORM_HINTS: Record<string, string> = {
   drop: 'drops', drops: 'drops', gtt: 'drops',
   inj: 'injection', injection: 'injection', amp: 'injection', vial: 'injection', iv: 'injection',
   oint: 'topical', ointment: 'topical', cream: 'topical', gel: 'topical', lotion: 'topical',
-  inh: 'inhaled', inhaler: 'inhaled', rotacap: 'inhaled', respules: 'inhaled', puff: 'inhaled',
+  inh: 'inhaler', inhaler: 'inhaler', rotacap: 'inhaler', puff: 'inhaler', respules: 'respules',
 }
 /** Product forms that satisfy each typed hint. */
 export const HINT_FORMS: Record<string, Set<string>> = {
   tablet: new Set(['tablet']),
   capsule: new Set(['capsule']),
-  liquid: new Set(['syrup', 'suspension', 'dry_syrup', 'oral_solution']),
+  liquid: new Set(['syrup', 'suspension', 'dry_syrup', 'oral_solution', 'oral_gel']),
   drops: new Set(['oral_drops', 'eye_drops', 'ear_drops', 'eye_ear_drops', 'nasal_drops']),
   injection: new Set(['injection']),
-  topical: new Set(['cream', 'ointment', 'gel', 'lotion', 'spray', 'topical_solution', 'dusting_powder']),
-  inhaled: new Set(['inhaler', 'respules']),
+  topical: new Set(['cream', 'ointment', 'gel', 'lotion', 'spray', 'topical_solution', 'dusting_powder', 'oral_gel']),
+  // an inhaler and the liquid for a nebuliser are used differently, so neither stands for the other
+  inhaler: new Set(['inhaler']),
+  respules: new Set(['respules']),
 }
 
 /** "T. Pan 40" and "C. Becosules": the prescription shorthand for tablet and capsule, when a word follows it. */

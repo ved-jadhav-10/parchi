@@ -1,6 +1,7 @@
 // Lines -> the suggestions shown after a scan. Nothing here reads files or draws anything.
 import { distance } from 'fastest-levenshtein'
 import type { IdentifiedItem, Ingredient } from '../../shared/types'
+import { MAKERS } from '../identify/makers'
 import { hasMedicineSign, NAME_HEADING, namesIn, STRENGTH_UNIT, type NameLine } from './clean'
 import type { Box, Row } from './types'
 
@@ -55,14 +56,10 @@ function worthShowing({ line, item }: Read, ocr: boolean): boolean {
 const plainlyAName = ({ line, item }: Read) =>
   line.formWord || STRENGTH_UNIT.test(line.query) || (line.hasNumber && item.status !== 'unknown')
 
-/** Makers are printed in a column of their own on bills, and some begin or are the name of a listed product. */
-const MAKERS = new Set(
-  ('abbott ajanta alem alembic alkem aristo bayer cadila cipla emcure eris fdc glen glenmark gsk hetero indoco intas ipca ' +
-    'leeford lupin macleods mankind medley merck micro mylan natco novartis pfizer sanofi sun systopic torrent unichem usv ' +
-    'wockhardt zydus').split(' '),
-)
-
-/** A maker's name alone is dropped, unless it is just what a listed product with a known strength is called. */
+/**
+ * Makers are printed in a column of their own on bills. A maker's name alone is dropped, unless it is just
+ * what a listed product with a known strength is called.
+ */
 const isMakerOnly = ({ line, item }: Read) =>
   MAKERS.has(line.query.toLowerCase().replace(/[^a-z]/g, '')) &&
   !(item.status === 'sure' && item.ingredients.some((i) => i.mg > 0 || i.other_unit))

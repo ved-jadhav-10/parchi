@@ -23,6 +23,10 @@ export const noteMessages: Record<NoteCode, Localized> = {
     en: 'We do not have this as {form}. {name} is {matched_form}. Check that it is the same.',
     hi: 'हमारे पास यह {form} के रूप में नहीं है। {name} {matched_form} है। देख लें कि यह वही है।',
   },
+  form_assumed: {
+    en: 'You did not say which form. {name} is {matched_form}. Check that it is what you take.',
+    hi: 'आपने रूप नहीं बताया। {name} {matched_form} है। देख लें कि आप यही लेते हैं।',
+  },
   look_alike: { en: 'Names that look alike have different ingredients: {names}. Check carefully.', hi: 'मिलते-जुलते नामों में अलग दवाएँ हैं: {names}। ध्यान से देखें।' },
   incomplete_composition: { en: 'There may be more ingredients than shown. Check the pack.', hi: 'इसमें और भी चीज़ें हो सकती हैं। पैकेट देखें।' },
   discontinued: { en: 'This brand may no longer be sold.', hi: 'हो सकता है यह ब्रांड अब न बिकता हो।' },

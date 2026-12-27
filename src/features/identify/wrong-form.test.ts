@@ -42,3 +42,30 @@ describe('a wrong "Tab" or "Cap"', () => {
     expect(other).toEqual([])
   }, 60_000)
 })
+
+describe('a liquid or injection found when no form was typed', () => {
+  const identify = (typed: string) => testIdentifier().identify(typed)
+
+  it.each(['Acivir 400', 'Vomikind', 'Valparin 200', 'Monocef 1g'])('asks which form "%s" is', (typed) => {
+    const item = identify(typed)
+    expect(item.status).toBe('confirm')
+    expect(item.notes.map((n) => n.code)).toContain('form_assumed')
+  })
+
+  it.each(['Ascoril LS', 'Benadryl', 'Acivir 400 DT'])('takes "%s" as read', (typed) => {
+    expect(identify(typed).status).toBe('sure')
+  })
+
+  it('never takes an inhaler for respules, or the other way about', () => {
+    expect(identify('Asthalin inhaler')).toMatchObject({ form: 'inhaler' })
+    expect(identify('Asthalin respules')).toMatchObject({ form: 'respules' })
+    const item = identify('Duolin respules')
+    expect(item.form).toBe('respules')
+  })
+})
+
+describe('a listing named by one letter, or "OD"', () => {
+  it.each(['P', 'P 650', 'Q', 'F', 'OD', 'OD 10mg'])('only offers "%s" to be tapped', (typed) => {
+    expect(testIdentifier().identify(typed)).toMatchObject({ status: 'unknown', name: null })
+  })
+})

@@ -4,7 +4,7 @@ Disprin Regular,tablet,aspirin=325,Disprin,https://pharmeasy.in/online-medicine-
 Crocin 650,tablet,paracetamol=650,,https://www.1mg.com/drugs/crocin-650mg-tablet-90532,2026-12-27,
 Crocin 500,tablet,paracetamol=500,Crocin,https://www.apollopharmacy.in/otc/crocin-500mg-tablet,2026-12-27,
 Gelusil MPS,suspension,dimethicone=50/5ml;magnesium_hydroxide=250/5ml;aluminium_hydroxide=250/5ml,Gelusil,https://labeling.pfizer.com/ShowLabeling.aspx?id=14809,2026-12-27,
-Digene Gel,suspension,aluminium_hydroxide=830/10ml;magnesium_hydroxide=185/10ml;simeticone=50/10ml;carboxymethylcellulose=100/10ml,Digene,https://www.apollopharmacy.in/otc/digene-mint-gel-syrup-400ml,2026-12-27,
+Digene Gel,oral_gel,aluminium_hydroxide=830/10ml;magnesium_hydroxide=185/10ml;simeticone=50/10ml;carboxymethylcellulose=100/10ml,Digene,https://www.apollopharmacy.in/otc/digene-mint-gel-syrup-400ml,2026-12-27,
 Shelcal 500,tablet,calcium=500;colecalciferol=250iu,Shelcal,https://www.apollopharmacy.in/otc/shelcal-500-calcium-vitamin-d3-tablet-30-s,2026-12-27,Calcium is stated as elemental calcium from calcium carbonate
 Volini,gel,diclofenac=1.16%ww;linseed_oil=3%ww;menthol=5%ww;methyl_salicylate=10%ww,Volini Gel,https://www.apollopharmacy.in/otc/volini-gel-75gm,2026-12-27,Diclofenac is present as diclofenac diethylamine
 Burnol,cream,aminacrine=?;cetrimide=?,,https://pharmeasy.in/online-medicine-order/burnol-cream-20gm-38471,2026-12-27,Strength given per tube only
@@ -43,3 +43,8 @@ Glimestar M1,tablet,glimepiride=1;metformin=500,,https://pharmeasy.in/online-med
 Crocin Drops,oral_drops,paracetamol=100/1ml,Crocin Baby Drops,https://pharmeasy.in/online-medicine-order/crocin-baby-peppermint-flavour-bottle-of-15ml-drops-211269,2026-12-27,
 Colicaid,oral_drops,simeticone=40/1ml;dill_oil=?;fennel_oil=?,,https://pharmeasy.in/online-medicine-order/colicaid-bottle-of-15ml-oral-drops-41737,2026-12-27,Dill and fennel oil are given by volume
 CCM,tablet,calcium=250;colecalciferol=100iu;folic_acid=0.05,,https://india-pharma.gsk.com/media/6356/ccm-tablets.pdf,2026-12-27,Calcium is stated as elemental calcium from calcium citrate malate
+Sinarest,tablet,paracetamol=500;phenylephrine=10;chlorphenamine=2,,https://pharmeasy.in/online-medicine-order/sinarest-new-strip-of-15-tablets-3132705,2026-12-27,The pharmacy sells it as Sinarest New
+Buscogast 10,tablet,butylscopolamine=10,Buscogast,https://sanofi.com/assets/countries/india/docs/consumer-healthcare/for-healthcare-professionals/products-information/buscogast-tablets-api-sep-2021.pdf,2026-12-27,
+Polybion,capsule,thiamine=10;riboflavin=10;pyridoxine=3;ascorbic_acid=150;nicotinamide=100;cyanocobalamin=0.015;pantothenic_acid=50;folic_acid=1.5;biotin=0.1,,https://sastasundar.com/order-otc/polybion-capsule-20-cap-nh3qju,2026-12-27,Listed as discontinued by the pharmacy
+TusQ-DX,tablet,dextromethorphan=10;phenylephrine=5;chlorphenamine=2,,https://pharmeasy.in/online-medicine-order/tusq-dx-strip-of-10-tablets-5141,2026-12-27,
+TusQ-DX DT,tablet,dextromethorphan=10;phenylephrine=5;chlorphenamine=2,,https://www.apollopharmacy.in/medicine/tusq-dx-dt-tablet-10-s,2026-12-27,

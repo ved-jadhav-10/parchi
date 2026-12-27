@@ -1,0 +1,160 @@
+brand,old_form,new_form,reason
+Tricaine Alma,gel,oral_gel,"Antacid gel that is swallowed, filed as a skin gel"
+GI-Gel,gel,oral_gel,"Antacid gel that is swallowed, filed as a skin gel"
+OC,gel,oral_gel,"Antacid gel that is swallowed, filed as a skin gel"
+Gastric,gel,oral_gel,"Antacid gel that is swallowed, filed as a skin gel"
+Gastric,oromucosal,oral_gel,"Antacid gel that is swallowed, filed as a mouth application"
+Protance Antacid Antigas,gel,oral_gel,"Antacid gel that is swallowed, filed as a skin gel"
+P,gel,oral_gel,"Antacid gel that is swallowed, filed as a skin gel"
+Tricaine Mps,gel,oral_gel,"Antacid gel that is swallowed, filed as a skin gel"
+Ulpan,gel,oral_gel,"Antacid gel that is swallowed, filed as a skin gel"
+Ulpane,gel,oral_gel,"Antacid gel that is swallowed, filed as a skin gel"
+Sucrafil O,gel,oral_gel,"Antacid gel that is swallowed, filed as a skin gel"
+Digecaine,oromucosal,oral_gel,"Antacid gel that is swallowed, filed as a mouth application"
+Happicid,oromucosal,oral_gel,"Antacid gel that is swallowed, filed as a mouth application"
+Hypocid,oromucosal,oral_gel,"Antacid gel that is swallowed, filed as a mouth application"
+Medicaine,oromucosal,oral_gel,"Antacid gel that is swallowed, filed as a mouth application"
+Mucaine,oromucosal,oral_gel,"Antacid gel that is swallowed, filed as a mouth application"
+Mucaine 10mg/5ml/0.291mg/5ml/98mg/5ml,oromucosal,oral_gel,"Antacid gel that is swallowed, filed as a mouth application"
+Omee-Caine,oromucosal,oral_gel,"Antacid gel that is swallowed, filed as a mouth application"
+Oxecaine,oromucosal,oral_gel,"Antacid gel that is swallowed, filed as a mouth application"
+Polycain,oromucosal,oral_gel,"Antacid gel that is swallowed, filed as a mouth application"
+Relcer Mps,oromucosal,oral_gel,"Antacid gel that is swallowed, filed as a mouth application"
+Superspas,oromucosal,oral_gel,"Antacid gel that is swallowed, filed as a mouth application"
+Visco,oromucosal,oral_gel,"Antacid gel that is swallowed, filed as a mouth application"
+Wekcium-Plus,gel,capsule,"Calcium carbonate with calcitriol is taken by mouth, as a soft gelatin capsule"
+A-Ret,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Amrolstar Nail Lacquer,other,topical_solution,Contains only medicines that are put on the skin
+Atharv Healthcare Minrav 5 Minoxidil 5% Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Bectodine,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Betadine 10%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Betadine,powder,dusting_powder,Contains only medicines that are put on the skin
+Betadine 5 %,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Betadine,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Betadine First Aid,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Betadine 7.5% Surgical Scrub,other,topical_solution,Contains only medicines that are put on the skin
+Betadine Surgical Scrub 7.5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Brintop 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Brintop 10%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Brintop 2%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Brintop Diva 5% Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Brintop Diva 2% Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Chekfall 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Chymotra Topical 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Clindac A,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Clovate,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Cortaz Foam,other,topical_solution,Contains only medicines that are put on the skin
+Coverit 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Coverit 10%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Coverit 2%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Drez 10%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Drez 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Epilite Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Folliboost 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+ForMen Minoxidil Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Fungicros Nail Lacquer,other,topical_solution,Contains only medicines that are put on the skin
+Grocapix M 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hagain,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hagain-Forte,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hair-O-Tin,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hairdil 2,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hairjoy Foam,other,topical_solution,Contains only medicines that are put on the skin
+Hairjoy M 5% Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hairjoy M 2% Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hairlife 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hairouse 2%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hairouse-MX 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hairouse-MX 2%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hairz 10 Hair Growth,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hairz 2 Hair Growth,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Heal Fast,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Heal Fast 10%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hyde,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hydrahair CS,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Hydrahair M 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Imxia 5,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Imxia 10%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Inbilt 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+K2,oral_solution,topical_solution,Contains only medicines that are put on the skin
+K2-Zole,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Katwalk 2%,powder,dusting_powder,Contains only medicines that are put on the skin
+Kera M 10%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Kera M 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Kera XL M,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Keshgaine,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Ketopz,powder,dusting_powder,Contains only medicines that are put on the skin
+Ketovate,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Kevon Zip Hair Conditioner,other,topical_solution,Contains only medicines that are put on the skin
+Konaz,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Loceryl Nail Lacquer,other,topical_solution,Contains only medicines that are put on the skin
+Microwin Povishield 5% Microbicidal,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Minichek 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Minichek 2%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Minoboost Topical Hair,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Minopep 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Minopep Eva Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Minoqilib 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Minoxil 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Minoxy 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Minoxy 10,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Minoxy 2,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Mintop 2%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Mintop Eva,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Mintop Forte 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Mintop 10 Hair Restore Formula,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Mintop Yuva,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Morr 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Morr 10%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Morr 2%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Morr 3%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Morr 7.5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Morr 12.5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+MX 2,oral_solution,topical_solution,Contains only medicines that are put on the skin
+MX 5 Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+MX 10 Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Nailon Nail Lacquer,other,topical_solution,Contains only medicines that are put on the skin
+Nailrox Nail Lacquer,other,topical_solution,Contains only medicines that are put on the skin
+New Hair 4U 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+New Hair 4U 10%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+New Hair 4U 2%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Nizral 2%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Ocona 2%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Onabet SD,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Onylac Nail Lacquer,other,topical_solution,Contains only medicines that are put on the skin
+Ovidine 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Povidone Iodine 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Prolox Extra Strength 10% Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Prolox 5% Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Protar-K,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Regaine 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Regaine 2%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Surfaz Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Tinfal,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Topifort-NX Topical,suspension,topical_solution,Contains only medicines that are put on the skin
+Topinate,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Tugain 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Tugain 10%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Tugain 2%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Tugain Eva,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Tugain 5% Foam,other,topical_solution,Contains only medicines that are put on the skin
+Tugain 10% Foam,other,topical_solution,Contains only medicines that are put on the skin
+Tugain 2% Foam,other,topical_solution,Contains only medicines that are put on the skin
+Tugain Twins 5,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Winodine,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Wiser Build Minoxidil Topical Solution(60ml Each),oral_solution,topical_solution,Contains only medicines that are put on the skin
+Wiser Men Build Minoxidil Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+WOCKADINE 5%,powder,dusting_powder,Contains only medicines that are put on the skin
+WOCKADINE,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Wokadine 10%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Wokadine 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Wokadine 7.5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Wokadine 7.5% Surgical Scrub,other,topical_solution,Contains only medicines that are put on the skin
+X Dil,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Xaliderm,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Xepi Rub CET Antiseptic,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Xilovib 2% Topical,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Zeropecia,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Zovi 5%,powder,dusting_powder,Contains only medicines that are put on the skin
+Zovi 10%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Zylo-P 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
+Digene Gel,suspension,oral_gel,"Antacid gel that is swallowed; its name says gel, so typing gel must fit it"

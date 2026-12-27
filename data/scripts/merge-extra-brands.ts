@@ -1,8 +1,9 @@
 /**
  * Appends data/curated/extra_brands.csv to public/data/brands.json, adding any new ingredients from
  * extra_ingredients.csv to brands.json and ingredients.json, after taking out the rows named in
- * excluded_brands.csv (wrong in the source data, each with its reason). Other entries never change,
- * and ingredient and composition indexes stay put; a second run changes nothing.
+ * excluded_brands.csv (wrong in the source data, each with its reason) and correcting the form of the
+ * rows named in form_fixed_brands.csv. Other entries never change, and ingredient and composition
+ * indexes stay put; a second run changes nothing.
  * Composition: "id=mg" | "id=mg/Nml" | "id=N%ww" | "id=Niu" | "id=?", joined by ";".
  * Run: node --experimental-strip-types data/scripts/merge-extra-brands.ts
  */
@@ -46,13 +47,27 @@ function entry(part: string, brand: string): unknown[] {
 const excluded = new Set(curatedCsv('excluded_brands.csv').map(r => `${r.brand}|${r.form}`))
 const kept: any[] = [], curated: Record<string, unknown> = {}
 b.brands.forEach((row: any[], i: number) => {
-  if (excluded.has(`${row[0]}|${b.forms[row[2]]}`)) return
+  // a hand-added row may carry the name of the wrong one it replaces
+  if (!b.curated[i] && excluded.has(`${row[0]}|${b.forms[row[2]]}`)) return
   if (b.curated[i]) curated[kept.length] = b.curated[i]
   kept.push(row)
 })
 const removed = b.brands.length - kept.length
 b.brands = kept
 b.curated = curated
+
+// Forms the source data does not have are appended, so that form indexes stay put.
+if (!b.forms.includes('oral_gel')) b.forms.push('oral_gel')
+b.form_route.oral_gel = 'oral'
+const formFixes = new Map(curatedCsv('form_fixed_brands.csv').map(r => [`${r.brand}|${r.old_form}`, r.new_form]))
+let refiled = 0
+for (const row of b.brands as any[][]) {
+  const next = formFixes.get(`${row[0]}|${b.forms[row[2]]}`)
+  if (!next) continue
+  if (!b.forms.includes(next)) throw new Error(`${row[0]}: unknown form "${next}"`)
+  row[2] = b.forms.indexOf(next)
+  refiled++
+}
 
 const compositions = new Map<string, number>(b.compositions.map((c: unknown, i: number) => [JSON.stringify(c), i]))
 let added = 0
@@ -72,4 +87,4 @@ for (const r of curatedCsv('extra_brands.csv')) {
 }
 save(brands)
 save(ingredients)
-console.log(`removed ${removed} brands, added ${added}`)
+console.log(`removed ${removed} brands, added ${added}, refiled ${refiled}`)

@@ -3,7 +3,7 @@ import { createDdiIndex } from '../../shared/data'
 import type { IdentifiedItem } from '../../shared/types'
 import { checkTogether } from './check'
 import { findingTexts } from './texts'
-import { HERB_FIXTURE, herbItem, med, realData } from './testing'
+import { HERB_FIXTURE, herbItem, med, realData, realIdentifier } from './testing'
 import type { CrossCheckData, Finding } from './types'
 
 const data = (): CrossCheckData => ({ ...realData(), herbSafety: HERB_FIXTURE, ayurveda: undefined })
@@ -83,6 +83,17 @@ describe('interactions', () => {
     const drops = run([med('timolol', { form: 'eye_drops' }), med('salbutamol', { form: 'inhaler' })])
     expect(drops.findings).toMatchObject([{ ruleIds: ['nonselective_beta_blocker_reliever'] }])
     expect(drops.coverage.gaps).toContainEqual({ item: 0, reason: 'skin_eye_ear_not_checked' })
+  })
+})
+
+describe('antacid gels', () => {
+  // they are swallowed, so they must not be left out as skin gels are
+  it.each(['Mucaine gel', 'Sucrafil O gel', 'GI-Gel', 'Digene Gel'])('checks %s with levothyroxine', (typed) => {
+    const identifier = realIdentifier()
+    const gel = identifier.identify(typed)
+    expect(gel.status, typed).toBe('sure')
+    const found = run([med('levothyroxine'), gel]).moderate
+    expect(found.flatMap((f) => ('ruleIds' in f ? f.ruleIds : []))).toContain('levothyroxine_binders')
   })
 })
 

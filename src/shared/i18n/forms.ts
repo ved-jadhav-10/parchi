@@ -10,6 +10,7 @@ export const formNames = {
   suspension: l('liquid suspension', 'घोल (सस्पेंशन)'),
   dry_syrup: l('dry syrup', 'ड्राई सिरप'),
   oral_solution: l('oral liquid', 'पीने की दवा'),
+  oral_gel: l('gel to swallow', 'निगलने वाली जेल'),
   oral_drops: l('oral drops', 'पीने वाली बूँदें'),
   eye_drops: l('eye drops', 'आँख की बूँदें'),
   ear_drops: l('ear drops', 'कान की बूँदें'),

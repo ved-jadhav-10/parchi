@@ -20,6 +20,11 @@ const LOOK_ALIKE_MARGIN = 0.05
 const CANDIDATE_SIMILARITY = 0.7
 
 const copyIngredients = (rec: BrandRecord) => rec.ingredients.map((i) => ({ ...i }))
+/** Forms a person may not have meant when they named no form: the user is shown which it is. */
+const NEEDS_A_WORD = new Set([...LIQUID_FORMS, 'injection', 'inhaler', 'respules'])
+/** Insulins and GLP-1 medicines are what people inject themselves, so naming one says it is an injection. */
+const SELF_INJECTED = /insulin|human_premix|glutide|exenatide|lixisenatide|tirzepatide/
+
 const formGroup = (form: string) => (SOLID_FORMS.has(form) ? 'solid' : LIQUID_FORMS.has(form) ? 'liquid' : form)
 
 /** Most common first: hand-checked, then popularity tier, on sale before discontinued, then source order. */
@@ -293,16 +298,58 @@ export function createMedicineMatcher(brands: BrandRecord[], ingredients: Ingred
     }
   }
 
+  /** The strengths, in mg, that each mix is sold in as a tablet or capsule. */
+  const solidStrengths = new Map<string, Set<number>>()
+  for (const rec of brands) {
+    if (!SOLID_FORMS.has(rec.form)) continue
+    const key = ingredientIds(rec)
+    const known = solidStrengths.get(key) ?? new Set<number>()
+    for (const { mg } of rec.ingredients) if (mg > 0) known.add(mg)
+    solidStrengths.set(key, known)
+  }
+
+  /**
+   * No form was typed and the product found is a liquid, an injection or something breathed in: it counts only once
+   * the user has seen which it is, when a tablet or capsule could have been meant, or for an injection.
+   */
+  function askForm(raw: string, item: IdentifiedItem): IdentifiedItem {
+    if (item.kind !== 'brand' || item.status !== 'sure' || !item.form || !NEEDS_A_WORD.has(item.form)) return item
+    const q = parseName(raw)
+    if (q.formHint) return item
+    const injected = item.form === 'injection' && !item.ingredients.every((i) => SELF_INJECTED.test(i.id))
+    const strengths = solidStrengths.get(item.ingredients.map((i) => i.id).sort().join('|'))
+    // "125mg/5ml" says it is a liquid
+    const tabletStrength = !/\d\s*ml\b/i.test(raw) && q.numbers.some((n) => strengths?.has(n))
+    const solids = familyOf(index, q.tokens).filter(
+      (v) => SOLID_FORMS.has(v.rec.form) && !v.rec.discontinued && v.line.tokens.length > q.tokens.length,
+    )
+    if (!injected && !tabletStrength && !solids.length) return item
+    const offered = solids
+      .map((v): Scored => ({ v, name: 0.9, score: 0.9, strength: strengthFit(q, v) }))
+      .sort((a, b) => Number(b.strength === 'match') - Number(a.strength === 'match') || byCommonness(a, b))
+    const others = item.candidates.filter((c) => !offered.some((s) => s.v.rec.display === c.name && s.v.rec.form === c.form))
+    return {
+      ...item,
+      status: 'confirm',
+      notes: [note('form_assumed', { name: item.name!, matched_form: item.form }), ...item.notes],
+      candidates: [...candidatesOf(offered, 3), ...others].slice(0, 5),
+    }
+  }
+
   /** The script cannot tell some products apart and the nukta is often left out, so Hindi input is always checked. */
   function identify(input: string): IdentifiedItem {
     const raw = input.trim()
     // "Cipla" begins the names of products, but typed alone it names none of them.
     const q = parseName(raw)
     if (MAKERS.has(q.compact) && !q.numbers.length && !index.byCompact.has(q.compact)) return unknownItem(raw, scoreBrands(index, q))
+    // A few listings are named by one letter, or "OD", which is also how "once a day" is written. Such a name is only
+    // offered to be tapped, with or without a strength, and so a scan never puts it forward.
+    if (q.compact.length === 1 || q.compact === 'od') return unknownItem(raw, scoreBrands(index, q))
     const either = eitherReading(raw)
     if (either) return either
-    const item = familyFirst(raw, match(raw))
-    if (item.status !== 'sure' || !DEVANAGARI.test(raw)) return item
+    const found = familyFirst(raw, match(raw))
+    const item = askForm(raw, found)
+    if (found.status !== 'sure' || !DEVANAGARI.test(raw)) return item
     const readAs = item.notes.some((n) => n.code === 'read_as') ? [] : [note('read_as', { raw, name: item.name! })]
     return { ...item, status: 'confirm', notes: [...readAs, ...item.notes] }
   }

@@ -33,7 +33,7 @@ export interface Reference {
 }
 
 /** Liquids that are taken by the spoon are shown per 5 ml; drops and injections stay as written. */
-const SPOON_FORMS = new Set(['syrup', 'suspension', 'dry_syrup', 'oral_solution'])
+const SPOON_FORMS = new Set(['syrup', 'suspension', 'dry_syrup', 'oral_solution', 'oral_gel'])
 
 const round = (n: number) => Number(n.toPrecision(4))
 

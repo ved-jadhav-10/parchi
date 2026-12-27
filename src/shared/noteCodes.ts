@@ -8,6 +8,7 @@ export type NoteCode =
   | 'strength_variants' // names: also sold in other strengths
   | 'strength_not_found' // name, strength
   | 'form_not_found' // form, name, matched_form
+  | 'form_assumed' // name, matched_form: no form was typed, and a tablet may have been meant
   | 'look_alike' // names
   | 'incomplete_composition' // the source lists at most two ingredients
   | 'discontinued' // alternatives?: brands with the same composition

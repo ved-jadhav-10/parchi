@@ -129,7 +129,7 @@ export const DOCS: Doc[] = [
     ['Tab. Nise 1-0-1 after food', 'Nise', '100'],
   ]),
   bill('bill-courier', 'Courier New', false, [
-    ['SINAREST TAB', 'Sinarest', '1+5+125+60'],
+    ['SINAREST TAB', 'Sinarest', '500+10+2'],
     ['CLOPILET 75', 'Clopilet', '75'],
     ['ATORVA 10 TAB', 'Atorva', '10'],
     ['OMEZ 20 CAP', 'Omez', '20'],

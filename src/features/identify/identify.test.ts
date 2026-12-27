@@ -219,8 +219,7 @@ describe('a name that is not the whole of a product name', () => {
       return item.kind === 'brand' && item.status === 'sure'
     })
     expect(differing.length).toBeGreaterThan(1000)
-    // "Valparin" is still taken as the syrup without asking, though its tablets hold other things: a known fault
-    expect(silent.map(([word]) => word)).toEqual(['valparin'])
+    expect(silent.map(([word]) => word)).toEqual([])
   })
 })
 
