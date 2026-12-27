@@ -1519,7 +1519,11 @@
           "dpp4_inhibitor",
           "alpha_glucosidase_inhibitor",
           "sglt2_inhibitor",
-          "thiazolidinedione"
+          "thiazolidinedione",
+          "insulin",
+          "meglitinide",
+          "glp1_agonist",
+          "ppar_agonist"
         ]
       },
       "evidence": "limited",
@@ -1684,10 +1688,17 @@
           "alpha_glucosidase_inhibitor",
           "sglt2_inhibitor",
           "thiazolidinedione",
+          "insulin",
+          "meglitinide",
+          "glp1_agonist",
+          "ppar_agonist",
           "ace_inhibitor",
           "arb",
           "beta_blocker",
-          "ccb"
+          "ccb",
+          "thiazide_diuretic",
+          "alpha_blocker",
+          "central_antihypertensive"
         ]
       },
       "evidence": "limited",

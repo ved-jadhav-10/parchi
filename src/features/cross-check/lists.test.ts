@@ -15,6 +15,7 @@ const LISTS: [name: string, typed: string[], expected: Expected, needsHerbs?: bo
   ['two fever tablets', ['Dolo 650', 'Combiflam'], { findings: ['duplicate:paracetamol'], moderate: [] }],
   ['thyroid with calcium', ['Thyronorm 50', 'Shelcal 500'], { findings: [], moderate: ['interaction:calcium+levothyroxine'] }],
   ['sugar tablets with karela', ['Glycomet GP 1', 'karela'], { findings: ['herb:bitter_melon'], moderate: [] }, true],
+  ['insulin with karela', ['Lantus', 'karela'], { findings: ['herb:bitter_melon'], moderate: [] }, true],
   ['clopidogrel with omeprazole', ['Clopilet 75', 'Omez 20'], { findings: ['interaction:clopidogrel+omeprazole'], moderate: [] }],
   ['warfarin with Combiflam', ['Warf 5', 'Combiflam'],
     { findings: ['interaction:ibuprofen+warfarin'], moderate: ['interaction:paracetamol+warfarin'] }],
