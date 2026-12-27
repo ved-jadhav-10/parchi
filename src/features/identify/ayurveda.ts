@@ -1,7 +1,7 @@
 // Ayurveda matches as IdentifiedItems.
 import type { AyurvedaData } from '../../shared/data'
 import type { IdentifiedItem, ItemKind, Note } from '../../shared/types'
-import { buildAyurvedaIndex, words, type AyurvedaIndex, type Entity } from './ayurveda-index'
+import { buildAyurvedaIndex, FORM_FITS, words, type AyurvedaIndex, type Entity } from './ayurveda-index'
 import { matchAyurveda, type AyurvedaMatch } from './ayurveda-match'
 import { note } from './notes'
 
@@ -13,9 +13,6 @@ export function candidateOf(e: Entity): Candidate {
     ingredients: [], ayurveda_id: e.id, herbs: [...e.herbs],
   }
 }
-
-/** Which typed dosage words fit a product's form. */
-const FORM_FITS: Record<string, RegExp> = { tablet: /tablet|caplet/, capsule: /capsule|caplet/, syrup: /syrup/ }
 
 const blank = (raw: string) => ({ raw, ingredients: [], herbs: [], candidates: [] as Candidate[] })
 

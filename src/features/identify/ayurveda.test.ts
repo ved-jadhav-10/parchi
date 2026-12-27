@@ -11,7 +11,11 @@ describe('listed Ayurveda names', () => {
     ['Liv 52', 'ayurvedic_product', 'himalaya_liv52'], ['Liv.52 DS', 'ayurvedic_product', 'himalaya_liv52_ds'],
     ['Himalaya Liv 52 DS tablet', 'ayurvedic_product', 'himalaya_liv52_ds'], ['अश्वगंधा', 'herb', 'ashwagandha'],
     ['mulethi', 'herb', 'liquorice'], ['Arjunarishta', 'formulation', 'arjunarishta'], ['गिलोय', 'herb', 'giloy'],
-    ['Himalaya Ashwagandha 250mg', 'ayurvedic_product', 'himalaya_ashwagandha'], ['Ashwagandha 250mg', 'herb', 'ashwagandha'],
+    ['Himalaya Ashwagandha caplet', 'ayurvedic_product', 'himalaya_ashwagandha'],
+    ['Himalaya Ashwagandha tablet', 'ayurvedic_product', 'himalaya_ashvagandha_tablet'],
+    ['Himalaya Ashwagandha tab 250mg', 'ayurvedic_product', 'himalaya_ashvagandha_tablet'],
+    ['Patanjali Ashwagandha', 'ayurvedic_product', 'patanjali_ashwagandha_capsule'],
+    ['Organic India Tulsi', 'ayurvedic_product', 'organic_india_tulsi_tea'], ['Ashwagandha 250mg', 'herb', 'ashwagandha'],
     ['Ashwagandha 500', 'herb', 'ashwagandha'], ['neem', 'herb', 'neem'], ['Amla', 'herb', 'amla'], ['अश्वगंधा चूर्ण', 'herb', 'ashwagandha'],
   ])('is sure of %s', (raw, kind, ayurveda_id) => {
     expect(id.identify(raw)).toMatchObject({ kind, ayurveda_id, status: 'sure', ingredients: [] })
@@ -22,6 +26,15 @@ describe('listed Ayurveda names', () => {
     expect(id.identify('Dashmularishta').composition_complete).toBe(false)
     expect(id.identify('Liv 52').herbs.length).toBeGreaterThan(0)
   })
+
+  it.each(['Himalaya Ashwagandha', 'Himalaya Ashvagandha', 'Himalaya Ashwagandha 250mg', 'Himalaya Ashwaganda'])(
+    'asks which product %s is',
+    (raw) => {
+      const item = id.identify(raw)
+      expect(item.status).toBe('confirm')
+      expect(item.candidates.map((c) => c.ayurveda_id).sort()).toEqual(['himalaya_ashvagandha_tablet', 'himalaya_ashwagandha'])
+    },
+  )
 
   it('asks when a form typed does not fit the product', () => {
     const item = id.identify('Liv 52 syrup')
@@ -38,8 +51,8 @@ describe('what is not listed as typed', () => {
   })
 
   it.each([
-    ['Patanjali Ashwagandha', 'ashwagandha'], ['Organic India Tulsi', 'tulsi'], ['Dabur Ashwagandha 250mg capsule', 'ashwagandha'],
-    ['पतंजलि अश्वगंधा', 'ashwagandha'],
+    ['Kapiva Ashwagandha', 'ashwagandha'], ['Baidyanath Tulsi', 'tulsi'], ['Dabur Ashwagandha 250mg capsule', 'ashwagandha'],
+    ['बैद्यनाथ अश्वगंधा', 'ashwagandha'],
   ])('knows the herb but not the product in %s', (raw, herb) => {
     const item = id.identify(raw)
     expect(item).toMatchObject({ kind: 'herb', status: 'confirm', composition_complete: false, herbs: [herb] })
@@ -112,7 +125,18 @@ describe('merged suggestions', () => {
     for (const q of ['dol', 'para', 'cro', 'pan', 'met', 'azi', 'eco', 'tri', 'ash', 'liv']) {
       expect(id.suggest(q)[0].name, q).toBe(medicines.suggest(q)[0].name)
     }
-    for (const q of ['dol', 'para', 'cro', 'pan', 'azi', 'eco']) expect(id.suggest(q), q).toEqual(medicines.suggest(q))
+    for (const q of ['dol', 'para', 'cro', 'azi', 'eco']) expect(id.suggest(q), q).toEqual(medicines.suggest(q))
+  })
+
+  it('puts a product that only shares the first letters below the common medicines', () => {
+    const medicines = createIdentifier(brandRecords(), ingredientsData())
+    const got = id.suggest('pan')
+    expect(got.slice(0, -1)).toEqual(medicines.suggest('pan').slice(0, -1))
+    expect(got.at(-1)?.name).toBe('Zandu Pancharishta')
+  })
+
+  it('puts a Hindi name that starts as typed above a guessed medicine spelling', () => {
+    expect(namesFor('अश्व')[0]).toBe('Ashwagandha')
   })
 })
 

@@ -33,8 +33,13 @@ export const withoutStrength = (text: string) => text.replace(STRENGTH, ' ')
 const PLAIN_FORMS = ['churna', 'vati', 'ghanvati', 'satva', 'ark', 'kwath', 'kadha']
 const DOSAGE_WORDS: Record<string, string> = {
   tablet: 'tablet', tablets: 'tablet', tab: 'tablet', गोली: 'tablet', टैबलेट: 'tablet',
-  capsule: 'capsule', capsules: 'capsule', cap: 'capsule', caplet: 'tablet', कैप्सूल: 'capsule',
+  capsule: 'capsule', capsules: 'capsule', cap: 'capsule', caplet: 'caplet', कैप्सूल: 'capsule',
   syrup: 'syrup', syp: 'syrup', सिरप: 'syrup', powder: 'powder', पाउडर: 'powder',
+}
+
+/** Which typed dosage words fit a product's form. */
+export const FORM_FITS: Record<string, RegExp> = {
+  tablet: /tablet|caplet/, capsule: /capsule|caplet/, caplet: /caplet|tablet/, syrup: /syrup/,
 }
 
 export interface Stripped {
@@ -138,6 +143,21 @@ export function buildAyurvedaIndex(data: AyurvedaData): AyurvedaIndex {
 
   function hasFormWord(list: string[]): boolean {
     return list.length > 1 && list.some((w, i) => formWords.has(w) || formWords.has(w + (list[i + 1] ?? '')))
+  }
+
+  // Products whose names differ only in the dosage form ("... Caplet", "... Tablet") all answer to the shared name.
+  const sharing = new Map<string, Set<Entity>>()
+  for (const n of index.names) {
+    if (n.entity.kind !== 'ayurvedic_product') continue
+    const key = keyOf(strip(n.words).words)
+    sharing.set(key, (sharing.get(key) ?? new Set()).add(n.entity))
+  }
+  for (const [key, products] of sharing) {
+    const found = index.byKey.get(key) ?? []
+    if (products.size < 2 || found.some((e) => e.kind !== 'ayurvedic_product')) continue
+    const missing = [...products].filter((e) => !found.includes(e))
+    index.byKey.set(key, [...found, ...missing])
+    for (const entity of missing) index.names.push({ key, words: [key], entity, primary: false })
   }
 
   return index

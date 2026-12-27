@@ -29,7 +29,7 @@ export function createIdentifier(brands: BrandRecord[], ingredients: Ingredients
 
   const suggest: Identifier['suggest'] = (query, limit = 8) => {
     const found = suggestMedicines(query, limit)
-    return ayurveda ? mergeSuggestions(found, suggestAyurveda(ayurveda.index, query), limit) : found
+    return ayurveda ? mergeSuggestions(query, found, suggestAyurveda(ayurveda.index, query), limit) : found
   }
 
   function itemFromCandidate(raw: string, candidate: Candidate): IdentifiedItem {

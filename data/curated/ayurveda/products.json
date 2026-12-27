@@ -2438,5 +2438,622 @@
         "url": "https://www.1mg.com/otc/patanjali-divya-madhunashini-vati-extra-power-otc652388"
       }
     ]
+  },
+  "dabur_hajmola_regular": {
+    "name": "Dabur Hajmola Regular",
+    "maker": "Dabur",
+    "aliases": [
+      "hajmola",
+      "dabur hajmola",
+      "hajmola regular",
+      "regular hajmola",
+      "हाजमोला"
+    ],
+    "form": "tablet",
+    "amount_basis": null,
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Kshudhavardhak churna (a powder mix; its contents are not listed)",
+          "hi": "क्षुधावर्धक चूर्ण (चूर्ण का मिश्रण; इसकी सामग्री नहीं बताई गई है)"
+        },
+        "amount": "156.42 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sea salt (Samudra lavana)",
+          "hi": "समुद्री नमक"
+        },
+        "amount": "174.60 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sugar (Sharkara)",
+          "hi": "चीनी"
+        },
+        "amount": "149.14 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Black salt (Sauvarchala lavana)",
+          "hi": "काला नमक"
+        },
+        "amount": "58.21 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Lemon extract (Nimbu saar)",
+          "hi": "नींबू सार"
+        },
+        "latin": "Citrus limon",
+        "amount": "58.21 mg"
+      },
+      {
+        "herb": "cumin",
+        "name": {
+          "en": "Cumin",
+          "hi": "सफेद जीरा"
+        },
+        "latin": "Cuminum cyminum",
+        "amount": "50.92 mg"
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper",
+          "hi": "काली मिर्च"
+        },
+        "latin": "Piper nigrum",
+        "amount": "18.19 mg"
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger",
+          "hi": "सोंठ"
+        },
+        "latin": "Zingiber officinale",
+        "amount": "14.55 mg"
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper",
+          "hi": "पिप्पली"
+        },
+        "latin": "Piper longum",
+        "amount": "14.55 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Narasara (ammonium chloride)",
+          "hi": "नरसार (नौसादर)"
+        },
+        "amount": "7.27 mg"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": false,
+    "note": {
+      "en": "The listing does not say what is in the Kshudhavardhak churna, so there may be more ingredients.",
+      "hi": "लिस्टिंग में क्षुधावर्धक चूर्ण की सामग्री नहीं बताई गई है, इसलिए और घटक हो सकते हैं।"
+    },
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Dabur Regular Hajmola",
+        "url": "https://www.1mg.com/otc/dabur-hajmola-regular-otc325365"
+      }
+    ]
+  },
+  "himalaya_ashvagandha_tablet": {
+    "name": "Himalaya Ashvagandha Tablet",
+    "maker": "Himalaya",
+    "aliases": [
+      "himalaya ashwagandha tablet",
+      "himalaya ashvagandha tablet",
+      "himalaya pure herbs ashvagandha"
+    ],
+    "form": "tablet",
+    "amount_basis": null,
+    "ingredients": [
+      {
+        "herb": "ashwagandha",
+        "name": {
+          "en": "Ashwagandha root extract",
+          "hi": "अश्वगंधा की जड़ का अर्क"
+        },
+        "latin": "Withania somnifera",
+        "amount": "250 mg"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Himalaya Ashwagandha Tablet",
+        "url": "https://www.1mg.com/otc/himalaya-wellness-pure-herbs-ashvagandha-tablet-otc322760"
+      }
+    ]
+  },
+  "patanjali_ashwagandha_capsule": {
+    "name": "Patanjali Ashvagandha Capsule",
+    "maker": "Patanjali",
+    "aliases": [
+      "patanjali ashwagandha",
+      "patanjali ashvagandha",
+      "patanjali ashwagandha capsule"
+    ],
+    "form": "capsule",
+    "amount_basis": {
+      "en": "per capsule",
+      "hi": "हर कैप्सूल में"
+    },
+    "ingredients": [
+      {
+        "herb": "ashwagandha",
+        "name": {
+          "en": "Ashwagandha root extract",
+          "hi": "अश्वगंधा की जड़ का अर्क"
+        },
+        "latin": "Withania somnifera",
+        "amount": "390 mg"
+      },
+      {
+        "herb": "ashwagandha",
+        "name": {
+          "en": "Ashwagandha root powder",
+          "hi": "अश्वगंधा की जड़ का चूर्ण"
+        },
+        "latin": "Withania somnifera",
+        "amount": "50 mg"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Patanjali Ayurveda Ashvagandha Capsule",
+        "url": "https://www.1mg.com/otc/patanjali-ayurveda-ashvagandha-capsule-for-weakness-fatigue-otc501407"
+      }
+    ]
+  },
+  "dabur_triphala_churna": {
+    "name": "Dabur Triphala Churna",
+    "maker": "Dabur",
+    "aliases": [
+      "dabur triphala",
+      "dabur triphala churna",
+      "dabur triphala powder"
+    ],
+    "form": "powder",
+    "amount_basis": null,
+    "ingredients": [
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla",
+          "hi": "आंवला"
+        },
+        "latin": "Phyllanthus emblica",
+        "amount": "1.669 g"
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        },
+        "latin": "Terminalia chebula",
+        "amount": "1.669 g"
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki",
+          "hi": "बहेड़ा"
+        },
+        "latin": "Terminalia bellirica",
+        "amount": "1.669 g"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Dabur Triphala Churna",
+        "url": "https://www.1mg.com/otc/dabur-triphala-churna-eases-constipation-acidity-gas-otc347806"
+      }
+    ]
+  },
+  "organic_india_tulsi_tea": {
+    "name": "Organic India Tulsi Original Tea",
+    "maker": "Organic India",
+    "aliases": [
+      "organic india tulsi",
+      "organic india tulsi tea",
+      "organic india tulsi original"
+    ],
+    "form": "other",
+    "amount_basis": {
+      "en": "per 1.74 g tea bag",
+      "hi": "हर 1.74 g के टी बैग में"
+    },
+    "ingredients": [
+      {
+        "herb": "tulsi",
+        "name": {
+          "en": "Krishna tulsi leaf",
+          "hi": "कृष्णा तुलसी के पत्ते"
+        },
+        "latin": "Ocimum sanctum",
+        "amount": "0.696 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vana tulsi leaf",
+          "hi": "वन तुलसी के पत्ते"
+        },
+        "latin": "Ocimum gratissimum",
+        "amount": "0.626 g"
+      },
+      {
+        "herb": "tulsi",
+        "name": {
+          "en": "Rama tulsi leaf",
+          "hi": "रामा तुलसी के पत्ते"
+        },
+        "latin": "Ocimum sanctum",
+        "amount": "0.418 g"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Organic India Original Tulsi tea, 25 tea bags",
+        "url": "https://www.1mg.com/otc/organic-india-tulsi-tea-original-otc344879"
+      }
+    ]
+  },
+  "zandu_pancharishta": {
+    "name": "Zandu Pancharishta",
+    "maker": "Zandu",
+    "aliases": [
+      "pancharishta",
+      "zandu pancharishta",
+      "पंचारिष्ट",
+      "झंडू पंचारिष्ट"
+    ],
+    "form": "syrup",
+    "amount_basis": null,
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Bilva (bael)",
+          "hi": "बेल"
+        },
+        "latin": "Aegle marmelos"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Agnimantha",
+          "hi": "अग्निमंथ"
+        },
+        "latin": "Clerodendrum phlomidis"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shyonaka",
+          "hi": "श्योनाक"
+        },
+        "latin": "Oroxylum indicum"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Gambhari",
+          "hi": "गंभारी"
+        },
+        "latin": "Gmelina arborea"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Patala",
+          "hi": "पाटला"
+        },
+        "latin": "Stereospermum suaveolens"
+      },
+      {
+        "herb": "gokshura",
+        "name": {
+          "en": "Gokshura",
+          "hi": "गोखरू"
+        },
+        "latin": "Tribulus terrestris"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shalaparni",
+          "hi": "शालपर्णी"
+        },
+        "latin": "Desmodium gangeticum"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Brihati",
+          "hi": "बृहती"
+        },
+        "latin": "Solanum indicum"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kantakari",
+          "hi": "कंटकारी"
+        },
+        "latin": "Solanum surattense"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Prishniparni",
+          "hi": "पृश्निपर्णी"
+        },
+        "latin": "Uraria picta"
+      },
+      {
+        "herb": "ashwagandha",
+        "name": {
+          "en": "Ashwagandha",
+          "hi": "अश्वगंधा"
+        },
+        "latin": "Withania somnifera"
+      },
+      {
+        "herb": "shatavari",
+        "name": {
+          "en": "Shatavari",
+          "hi": "शतावरी"
+        },
+        "latin": "Asparagus racemosus"
+      },
+      {
+        "herb": "giloy",
+        "name": {
+          "en": "Giloy (guduchi)",
+          "hi": "गिलोय"
+        },
+        "latin": "Tinospora cordifolia"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bala",
+          "hi": "बला"
+        },
+        "latin": "Sida cordifolia"
+      },
+      {
+        "herb": "liquorice",
+        "name": {
+          "en": "Liquorice (yashtimadhu)",
+          "hi": "मुलेठी"
+        },
+        "latin": "Glycyrrhiza glabra"
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla",
+          "hi": "आंवला"
+        },
+        "latin": "Emblica officinalis"
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki",
+          "hi": "बहेड़ा"
+        },
+        "latin": "Terminalia bellerica"
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        },
+        "latin": "Terminalia chebula"
+      },
+      {
+        "herb": "manjistha",
+        "name": {
+          "en": "Manjistha",
+          "hi": "मंजिष्ठा"
+        },
+        "latin": "Rubia cordifolia"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Lodhra",
+          "hi": "लोध्र"
+        },
+        "latin": "Symplocos racemosa"
+      },
+      {
+        "herb": "arjuna",
+        "name": {
+          "en": "Arjuna bark",
+          "hi": "अर्जुन की छाल"
+        },
+        "latin": "Terminalia arjuna"
+      },
+      {
+        "herb": "aloe_vera",
+        "name": {
+          "en": "Aloe vera leaf concentrate",
+          "hi": "एलोवेरा के पत्ते का सांद्र"
+        },
+        "latin": "Aloe barbadensis"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Raisins (draksha)",
+          "hi": "मुनक्का"
+        },
+        "latin": "Vitis vinifera"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Dhataki flowers",
+          "hi": "धाय के फूल"
+        },
+        "latin": "Woodfordia fruticosa"
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Ginger",
+          "hi": "अदरक"
+        },
+        "latin": "Zingiber officinale"
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper",
+          "hi": "काली मिर्च"
+        },
+        "latin": "Piper nigrum"
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "latin": "Piper longum"
+      },
+      {
+        "herb": "cinnamon",
+        "name": {
+          "en": "Cinnamon (cassia)",
+          "hi": "दालचीनी (कैसिया)"
+        },
+        "latin": "Cinnamomum cassia"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Indian bay leaf",
+          "hi": "तेजपत्ता"
+        },
+        "latin": "Cinnamomum tamala"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Black cardamom",
+          "hi": "बड़ी इलायची"
+        },
+        "latin": "Amomum subulatum"
+      },
+      {
+        "herb": "coriander",
+        "name": {
+          "en": "Coriander",
+          "hi": "धनिया"
+        },
+        "latin": "Coriandrum sativum"
+      },
+      {
+        "herb": "cumin",
+        "name": {
+          "en": "Cumin",
+          "hi": "सफेद जीरा"
+        },
+        "latin": "Cuminum cyminum"
+      },
+      {
+        "herb": "turmeric",
+        "name": {
+          "en": "Turmeric",
+          "hi": "हल्दी"
+        },
+        "latin": "Curcuma longa"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shati",
+          "hi": "शटी"
+        },
+        "latin": "Hedychium spicatum"
+      },
+      {
+        "herb": "ajwain",
+        "name": {
+          "en": "Ajwain",
+          "hi": "अजवाइन"
+        },
+        "latin": "Trachyspermum ammi"
+      },
+      {
+        "herb": "clove",
+        "name": {
+          "en": "Clove",
+          "hi": "लौंग"
+        },
+        "latin": "Syzygium aromaticum"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sugar (Sarkara)",
+          "hi": "चीनी"
+        }
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Zandu Pancharishta Ayurvedic Digestive Tonic (650 ml)",
+        "url": "https://www.1mg.com/otc/zandu-pancharishta-ayurvedic-digestive-otc325954"
+      }
+    ],
+    "contains_alcohol": true,
+    "note": {
+      "en": "The listing says it contains alcohol made during fermentation, not more than 11% by volume.",
+      "hi": "लिस्टिंग के अनुसार इसमें ख़मीर उठने से बनी अल्कोहल होती है, आयतन के हिसाब से 11% से ज़्यादा नहीं।"
+    }
   }
 }

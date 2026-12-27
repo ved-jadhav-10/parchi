@@ -1,6 +1,6 @@
 // Typed text -> the herb, formulation or product it names, and how firmly.
 import { distance } from 'fastest-levenshtein'
-import { keyOf, withoutStrength, words, type AyurvedaIndex, type Entity, type Stripped } from './ayurveda-index'
+import { FORM_FITS, keyOf, withoutStrength, words, type AyurvedaIndex, type Entity, type Stripped } from './ayurveda-index'
 
 export type AyurvedaMatch =
   /** a listed name, as typed */
@@ -40,12 +40,21 @@ export function closeEntities(index: AyurvedaIndex, key: string): Entity[] {
   return out
 }
 
+/** Of several products under one name, those of the form typed; all of them when the form does not settle it. */
+function ofForm(entities: Entity[], form: string | undefined): Entity[] {
+  if (!form || !entities.every((e) => e.kind === 'ayurvedic_product')) return entities
+  const same = entities.filter((e) => e.form === form)
+  if (same.length) return same
+  const fitting = entities.filter((e) => FORM_FITS[form]?.test(e.form ?? ''))
+  return fitting.length ? fitting : entities
+}
+
 /** Listed name, with dosage and plain form words ignored if the name does not include them. */
 function lookUp(index: AyurvedaIndex, list: string[]): { entities: Entity[]; typedForm?: string } | null {
   const whole = index.byKey.get(keyOf(list))
   const bare: Stripped = index.strip(list)
   const entities = whole ?? index.byKey.get(keyOf(bare.words))
-  if (entities) return { entities, typedForm: bare.form }
+  if (entities) return { entities: ofForm(entities, bare.form), typedForm: bare.form }
   // "Ashwagandha 500": a bare number after a herb or recipe is its strength.
   const unnumbered = bare.words.filter((w) => !/^\d+$/.test(w))
   if (unnumbered.length && unnumbered.length < bare.words.length) {
@@ -88,7 +97,7 @@ export function matchAyurveda(index: AyurvedaIndex, raw: string): AyurvedaMatch 
 
   const bare = index.strip(list)
   const close = closeEntities(index, keyOf(bare.words))
-  if (close.length) return { how: 'close', entities: close, typedForm: bare.form }
+  if (close.length) return { how: 'close', entities: ofForm(close, bare.form), typedForm: bare.form }
 
   const unmade = withoutMaker(index, bare.words)
   const { found, rest } = namesWithin(index, unmade ?? bare.words)
