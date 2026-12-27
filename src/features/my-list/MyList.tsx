@@ -1,8 +1,12 @@
-import { useEffect, useRef } from 'react'
+import { useCallback, useEffect, useRef } from 'react'
 import { useI18n } from '../../shared/i18n'
+import type { IdentifiedItem } from '../../shared/types'
 import { ayurvedicName } from '../composition'
 import { CrossCheck } from '../cross-check'
+import { ScanButton } from '../scan'
+import { getMatcher } from './client'
 import { Combobox } from './Combobox'
+import { describeChoice } from './describe'
 import { ItemCard } from './ItemCard'
 import type { Entry } from './state'
 import { useMyList } from './useMyList'
@@ -26,6 +30,20 @@ export function MyList() {
     if (notice.type === 'removed') undoButton.current?.focus()
     else if (notice.type === 'confirmed') document.getElementById(`item-${notice.key}`)?.focus()
   }, [notice])
+
+  const identify = useCallback((text: string) => getMatcher().identify(text), [])
+  const describeScanned = (item: IdentifiedItem) => {
+    const named = { ...item, name: item.name! }
+    return {
+      name: ayurvedicName(lang, named, reference?.ayurveda ?? null),
+      contents: reference ? describeChoice(lang, named, reference) : '',
+    }
+  }
+  const addScanned = (queries: string[]) => {
+    submit(queries.join('\n'))
+    // the dialog has gone; go to where the items are
+    requestAnimationFrame(() => document.getElementById('slip-title')?.focus())
+  }
 
   const undoRow = removed && (
     <li key="undo" className="undo">
@@ -55,6 +73,7 @@ export function MyList() {
         <h1>{t('heading')}</h1>
         <p className="intro">{t('intro')}</p>
         <Combobox reference={reference} onSubmit={submit} onPick={pick} />
+        <ScanButton identify={identify} describe={describeScanned} onAdd={addScanned} />
         {load === 'loading' && (
           <p className="load-state" role="status">
             {t('preparing')}
@@ -84,7 +103,7 @@ export function MyList() {
       <section className="slip" aria-labelledby="slip-title">
         <div className="slip-paper">
           <div className="slip-head">
-            <h2 id="slip-title">{t('slipTitle')}</h2>
+            <h2 id="slip-title" tabIndex={-1}>{t('slipTitle')}</h2>
             {entries.length > 0 && (
               <p>{entries.length === 1 ? t('slipCountOne') : t('slipCount', { count: entries.length })}</p>
             )}

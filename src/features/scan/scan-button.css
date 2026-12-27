@@ -1,0 +1,4 @@
+.scan-start { margin-top: var(--space-4); }
+.scan-open { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); max-width: 100%; }
+.scan-open svg { flex: none; }
+.scan-start-failed { margin: var(--space-2) 0 0; }
