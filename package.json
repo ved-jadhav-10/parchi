@@ -17,7 +17,13 @@
     "data:herb-safety": "node --experimental-strip-types data/scripts/validate-herb-safety-ayurveda.ts && node --experimental-strip-types data/scripts/build-herb-safety-ayurveda.ts",
     "data:interactions:fetch": "node --experimental-strip-types data/scripts/fetch-interactions.ts",
     "data:interactions": "node --experimental-strip-types data/scripts/build-interactions.ts",
-    "data:interactions:check": "node --experimental-strip-types data/scripts/validate-interactions.ts"
+    "data:interactions:check": "node --experimental-strip-types data/scripts/validate-interactions.ts",
+    "data:side-effects:fetch": "node --experimental-strip-types data/scripts/fetch-labels.ts",
+    "data:side-effects": "node --experimental-strip-types data/scripts/curate-side-effects.ts && node --experimental-strip-types data/scripts/build-side-effects.ts",
+    "data:side-effects:check": "node --experimental-strip-types data/scripts/validate-side-effects.ts",
+    "data:ingredients:apply": "node --experimental-strip-types data/scripts/apply-ingredient-data.ts",
+    "data:source-facts": "node --experimental-strip-types data/scripts/build-source-facts.ts",
+    "data:licences": "node --experimental-strip-types data/scripts/build-licences.ts"
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "^5.3.0",

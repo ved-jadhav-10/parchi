@@ -100,8 +100,8 @@ interface IdentifiedItem {
 | 2 | The same for Ayurveda | live |
 | 3 | Side effects for both | live |
 | 4 | Check together | live |
-| 5 | Scan a PDF or photo | |
-| 6 | Save, print, mobile, accessibility, offline, Sources page | |
+| 5 | Scan a PDF or photo | live |
+| 6 | Save, print, mobile, accessibility, offline, Sources page | saving, printing and Sources live |
 
 A slice is done when its tests, the typecheck and the build pass and it has been looked at in a browser in both languages.
 
