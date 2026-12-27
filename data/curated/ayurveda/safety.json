@@ -643,6 +643,7 @@
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK548429/"
         }
       ],
+      "only_form": { "neem_oil_poisoning": "oil", "liver_injury": "oil", "children": "oil" },
       "reviewed": false
     },
     "amla": {
@@ -1002,6 +1003,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/1450336/"
         }
       ],
+      "only_form": { "clove_oil_poisoning": "oil", "children": "oil" },
       "reviewed": false
     },
     "kalmegh": {

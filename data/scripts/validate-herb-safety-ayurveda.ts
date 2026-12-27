@@ -8,6 +8,8 @@ interface Source { label: string; url: string }
 interface Herb {
   common: string[]; serious: string[]; careful: string[]
   evidence: Record<string, string>; sources: Source[]; reviewed: boolean; no_data?: boolean
+  /** term -> the only form of the plant the claim is about; recipes without that form do not show it */
+  only_form?: Record<string, string>
 }
 interface Rule {
   id: string; herbs: string[]; with: { ingredients: string[]; classes: string[] }
@@ -15,7 +17,7 @@ interface Rule {
 }
 interface Match { herbs?: string[]; elements?: string[]; names?: string[]; latin?: string[]; contains_alcohol?: boolean }
 interface Hazard { id: string; match: Match; notice: Localized; evidence: string; sources: Source[] }
-interface Part { name: Localized | string; herb?: string | null; latin?: string; element?: string }
+interface Part { name: Localized | string; herb?: string | null; latin?: string; element?: string; form?: string }
 interface Entry { ingredients?: Part[]; minerals?: Part[]; contains_alcohol?: boolean }
 
 const root = new URL('../../', import.meta.url)
@@ -90,6 +92,10 @@ for (const [id, h] of Object.entries(safety.herbs)) {
   if (!herbIds.includes(id)) errors.push(`herb ${id}: not in herbs.json`)
   const terms = [...h.common, ...h.serious, ...h.careful]
   if (h.reviewed !== false) errors.push(`herb ${id}: reviewed must be false`)
+  for (const [t, form] of Object.entries(h.only_form ?? {})) {
+    if (!terms.includes(t)) errors.push(`herb ${id}: only_form names a term it does not list (${t})`)
+    if (form !== 'oil') errors.push(`herb ${id}: unknown form ${form}`)
+  }
   if (h.no_data) {
     if (terms.length) errors.push(`herb ${id}: no_data but has terms`)
     continue
@@ -140,6 +146,14 @@ function matches(m: Match, entry: Entry): string[] {
     ) found.push(name)
   }
   return found
+}
+
+// A recipe that lists the oil has to say so, or oil-only claims would be left out of it.
+for (const [id, entry] of entries) {
+  for (const p of [...(entry.ingredients ?? []), ...(entry.minerals ?? [])]) {
+    const name = typeof p.name === 'string' ? p.name : p.name.en
+    if (safety.herbs[p.herb ?? '']?.only_form && /\boil\b/i.test(name) && p.form !== 'oil') errors.push(`${id}: ${name} needs "form": "oil"`)
+  }
 }
 
 for (const h of safety.hazards) {
