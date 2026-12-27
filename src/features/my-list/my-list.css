@@ -69,3 +69,8 @@
 .choice:hover { background: var(--color-tint); }
 
 .undo { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
+
+.plant { display: block; font-size: var(--text-lg); font-weight: 700; }
+.item > .item-warn { padding-left: var(--space-3); border-left: 3px solid var(--tier-inform); color: var(--tier-inform); font-weight: 600; }
+.quiet-problem { margin-top: var(--space-3); color: var(--color-ink-muted); }
+.quiet-problem p { margin: 0 0 var(--space-2); }

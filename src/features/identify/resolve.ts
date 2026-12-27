@@ -1,8 +1,9 @@
 // Typed text -> one IdentifiedItem. Deterministic and offline.
 import type { BrandRecord, IngredientsData } from '../../shared/data'
-import type { IdentifiedItem, Note } from '../../shared/types'
+import type { IdentifiedItem, Ingredient, Note } from '../../shared/types'
 import { buildBrandIndex, sameCompositionAs, type BrandIndex, type Variant } from './brand-index'
 import { DEVANAGARI } from './devanagari'
+import { createFamilyFinder, familyKey } from './family'
 import { LIQUID_FORMS, SOLID_FORMS } from './forms'
 import { createGenericMatcher, type GenericMatcher } from './generic'
 import { createSoundMatcher, isClearBest, soundsAsClose, type SoundMatch } from './hindi'
@@ -14,6 +15,8 @@ import { differentIngredients, scoreBrands, signature, strengthFit, unlistedReas
 const UNKNOWN_BELOW = 0.6
 /** A look-alike with different ingredients scoring within this margin makes the match ambiguous. */
 const LOOK_ALIKE_MARGIN = 0.05
+/** Names less alike than this are not worth offering: a poor suggestion invites a wrong tap. */
+const CANDIDATE_SIMILARITY = 0.7
 
 const copyIngredients = (rec: BrandRecord) => rec.ingredients.map((i) => ({ ...i }))
 const formGroup = (form: string) => (SOLID_FORMS.has(form) ? 'solid' : LIQUID_FORMS.has(form) ? 'liquid' : form)
@@ -27,7 +30,8 @@ const names = (list: Scored[]) => [...new Set(list.map((s) => s.v.rec.display))]
 function candidatesOf(list: Scored[], limit = 3): IdentifiedItem['candidates'] {
   const seen = new Set<string>()
   const out: IdentifiedItem['candidates'] = []
-  for (const { v } of list) {
+  for (const { v, name } of list) {
+    if (name < CANDIDATE_SIMILARITY) continue
     const key = `${v.rec.display}|${v.rec.form}|${signature(v.rec.ingredients)}`
     if (seen.has(key)) continue
     seen.add(key)
@@ -46,7 +50,20 @@ function unknownItem(raw: string, scored: Scored[]): IdentifiedItem {
 
 /** The closest names are probably other products: offer them, but put none forward as the answer. */
 function maybeMissingItem(raw: string, scored: Scored[]): IdentifiedItem {
-  return { ...unknownItem(raw, scored), notes: [note('read_as_maybe_missing', { raw, name: scored[0].v.rec.display })] }
+  const item = unknownItem(raw, scored)
+  const nearest = item.candidates[0]
+  return nearest ? { ...item, notes: [note('read_as_maybe_missing', { raw, name: nearest.name })] } : item
+}
+
+/** What is worth saying about a product however it was arrived at. */
+function productNotes(index: BrandIndex, rec: BrandRecord): Note[] {
+  const notes: Note[] = []
+  if (!rec.complete) notes.push(note('incomplete_composition'))
+  if (rec.discontinued) {
+    const alternatives = sameCompositionAs(index, rec, 3).join(', ')
+    notes.push(note('discontinued', alternatives ? { alternatives } : undefined))
+  }
+  return notes
 }
 
 /** Choose among the scored products and record why the user might need to check the choice. */
@@ -111,11 +128,7 @@ function brandItem(index: BrandIndex, raw: string, q: ParsedName, scored: Scored
     : []
 
   const rec = best.v.rec
-  if (!rec.complete) notes.push(note('incomplete_composition'))
-  if (rec.discontinued) {
-    const alternatives = sameCompositionAs(index, rec, 3).join(', ')
-    notes.push(note('discontinued', alternatives ? { alternatives } : undefined))
-  }
+  notes.push(...productNotes(index, rec))
 
   return {
     raw, kind: 'brand', name: rec.display, form: rec.form, ingredients: copyIngredients(rec), herbs: [],
@@ -125,9 +138,10 @@ function brandItem(index: BrandIndex, raw: string, q: ParsedName, scored: Scored
 }
 
 /** A Hindi spelling found by its consonants: confirm a clear best, otherwise only offer the names. */
-function soundItem(index: BrandIndex, raw: string, q: ParsedName, matches: SoundMatch[]): IdentifiedItem {
+function soundItem(index: BrandIndex, raw: string, q: ParsedName, matches: SoundMatch[], clear = isClearBest(matches)): IdentifiedItem {
+  // Found by sound or by family, so spelling similarity does not apply to these.
   const asScored = (v: Variant, score: number): Scored => ({ v, name: 0.9, score, strength: strengthFit(q, v) })
-  if (!isClearBest(matches)) {
+  if (!clear) {
     const list = matches.map((m) => asScored(m.variant, 0.9))
     return { ...unknownItem(raw, []), notes: [note('look_alike', { names: names(list) })], candidates: candidatesOf(list, 5) }
   }
@@ -150,6 +164,10 @@ export interface MedicineMatcher {
   identify(raw: string): IdentifiedItem
   /** For Devanagari input: the products whose names sound like what was typed. */
   soundsLikeBrands(query: string): BrandRecord[]
+  /** True when the text is, as typed, a listed brand or ingredient name. */
+  isListedName(raw: string): boolean
+  /** The product a candidate or suggestion stands for, when it is still in the index. */
+  findProduct(name: string, form: string | undefined, ingredients: Ingredient[]): IdentifiedItem | null
   generic: GenericMatcher
 }
 
@@ -157,6 +175,25 @@ export function createMedicineMatcher(brands: BrandRecord[], ingredients: Ingred
   const index = buildBrandIndex(brands)
   const generic = createGenericMatcher(ingredients)
   const sounds = createSoundMatcher(index)
+  const family = createFamilyFinder(index)
+
+  /**
+   * When what was typed sounds like a brand family and the look-alike matching landed elsewhere, the family wins:
+   * taken as read if everything that fits is one medicine, otherwise offered for the user to pick.
+   */
+  function familyFirst(raw: string, item: IdentifiedItem): IdentifiedItem {
+    const q = parseName(raw)
+    if (DEVANAGARI.test(raw) || item.kind === 'generic' || !q.tokens.length || index.byCompact.has(q.compact)) return item
+    const stem = familyKey(q.tokens[0])
+    if (item.name && familyKey(parseName(item.name).tokens[0] ?? '') === stem) return item
+    const matches = family(q)
+    if (!matches.length) return item
+    const [top] = matches
+    const fitting = matches.filter((m) => m.covers && m.strength === top.strength)
+    const clear = top.covers && top.strength !== 'mismatch' &&
+      fitting.every((m) => !differentIngredients(m.variant.rec, top.variant.rec))
+    return soundItem(index, raw, q, matches, clear)
+  }
 
   function match(raw: string): IdentifiedItem {
     const q = parseName(raw)
@@ -186,7 +223,7 @@ export function createMedicineMatcher(brands: BrandRecord[], ingredients: Ingred
   /** The script cannot tell some products apart and the nukta is often left out, so Hindi input is always checked. */
   function identify(input: string): IdentifiedItem {
     const raw = input.trim()
-    const item = match(raw)
+    const item = familyFirst(raw, match(raw))
     if (item.status !== 'sure' || !DEVANAGARI.test(raw)) return item
     const readAs = item.notes.some((n) => n.code === 'read_as') ? [] : [note('read_as', { raw, name: item.name! })]
     return { ...item, status: 'confirm', notes: [...readAs, ...item.notes] }
@@ -195,5 +232,19 @@ export function createMedicineMatcher(brands: BrandRecord[], ingredients: Ingred
   const soundsLikeBrands = (query: string) =>
     DEVANAGARI.test(query) ? sounds.search(parseName(query)).map((m) => m.variant.rec) : []
 
-  return { identify, soundsLikeBrands, generic }
+  const isListedName = (raw: string) => {
+    const q = parseName(raw)
+    return q.compact !== '' && (index.byCompact.has(q.compact) || generic.isExactName(q.tokens.join(' ')))
+  }
+
+  function findProduct(name: string, form: string | undefined, ingredients: Ingredient[]): IdentifiedItem | null {
+    const rec = brands.find((b) => b.display === name && b.form === form && signature(b.ingredients) === signature(ingredients))
+    if (!rec) return null
+    return {
+      raw: name, kind: 'brand', name: rec.display, form: rec.form, ingredients: copyIngredients(rec), herbs: [],
+      status: 'sure', composition_complete: rec.complete, notes: productNotes(index, rec), candidates: [],
+    }
+  }
+
+  return { identify, soundsLikeBrands, isListedName, findProduct, generic }
 }

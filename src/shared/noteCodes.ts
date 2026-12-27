@@ -12,3 +12,8 @@ export type NoteCode =
   | 'incomplete_composition' // the source lists at most two ingredients
   | 'discontinued' // alternatives?: brands with the same composition
   | 'generic_strength_missing'
+  | 'ambiguous_name' // name: one name is used for several plants; see candidates
+  | 'herb_known_product_unknown' // name: the herb is known, this product is not, so it may hold more
+  | 'variant_not_listed' // name (the listed one), words: this variant is not listed and may differ
+  | 'ayurvedic_not_found' // no params: looks like an Ayurvedic preparation that the data does not have
+  | 'also_a_medicine' // name: the same name is also a medicine listing; see candidates

@@ -10,6 +10,8 @@ export interface Suggestion {
   kind: ItemKind
   form?: string
   ingredients: Ingredient[]
+  ayurveda_id?: string
+  herbs?: string[]
 }
 
 interface Entry {

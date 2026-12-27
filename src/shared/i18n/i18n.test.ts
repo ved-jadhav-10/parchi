@@ -28,6 +28,9 @@ describe('i18n completeness', () => {
   it('names every dosage form, drug class and unit in the data', () => {
     const brands = data('brands.json')
     for (const form of brands.forms) expect(formNames, form).toHaveProperty(form)
+    for (const p of Object.values(data('ayurveda.json').products)) {
+      expect(Object.keys(formNames)).toContain((p as { form: string }).form)
+    }
     const classes = Object.values(data('ingredients.json').ingredients).flatMap((i) => (i as { classes?: string[] }).classes ?? [])
     for (const cls of classes) expect(classNames, cls).toHaveProperty(cls)
     for (const entry of brands.compositions.flat()) {

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { IdentifiedItem } from '../../shared/types'
-import { emptyList, itemFromChoice, listReducer, strengthChoice, type Action, type ListState } from './state'
+import { emptyList, picked, listReducer, strengthChoice, type Action, type ListState } from './state'
 
 const item = (over: Partial<IdentifiedItem> = {}): IdentifiedItem => ({
   raw: 'dolo', kind: 'brand', name: 'Dolo 650', form: 'tablet', ingredients: [{ id: 'paracetamol', mg: 650 }], herbs: [],
@@ -59,21 +59,6 @@ describe('listReducer', () => {
   })
 })
 
-describe('itemFromChoice', () => {
-  const choice = { name: 'Dolo 650', form: 'tablet', kind: 'brand' as const, ingredients: [{ id: 'paracetamol', mg: 650 }] }
-
-  it('takes completeness and notes from the matcher for the same product', () => {
-    const looked = item({ composition_complete: false, status: 'confirm', notes: [{ code: 'incomplete_composition' }, { code: 'look_alike' }] })
-    expect(itemFromChoice('dol', choice, looked)).toMatchObject({
-      raw: 'dol', status: 'sure', composition_complete: false, notes: [{ code: 'incomplete_composition' }],
-    })
-  })
-
-  it('does not claim a brand is complete when the matcher found another product', () => {
-    expect(itemFromChoice('dol', choice, item({ name: 'Other' }))).toMatchObject({ name: 'Dolo 650', composition_complete: false })
-  })
-})
-
 describe('strengthChoice', () => {
   const cand = (name: string, mg: number, id = 'paracetamol') => ({ name, form: 'tablet', kind: 'brand' as const, ingredients: [{ id, mg }] })
 
@@ -89,5 +74,28 @@ describe('strengthChoice', () => {
 
   it('is not asked when the matcher did not assume a strength', () => {
     expect(strengthChoice(item({ status: 'confirm', notes: [{ code: 'read_as' }], candidates: [cand('Dolo 500', 500)] }))).toBeNull()
+  })
+})
+
+describe('picked', () => {
+  it('asks nothing more about a medicine chosen by name, but leaves an Ayurvedic question open', () => {
+    expect(picked(item({ status: 'confirm', notes: [{ code: 'strength_assumed' }] }))).toMatchObject({ status: 'sure', notes: [] })
+    const shared = item({ kind: 'herb', name: 'Brahmi', status: 'confirm', ingredients: [], notes: [{ code: 'ambiguous_name' }] })
+    expect(picked(shared)).toBe(shared)
+  })
+
+  it('keeps the warnings that stay true after a yes', () => {
+    const unsure = item({
+      kind: 'herb', status: 'confirm', ingredients: [],
+      notes: [{ code: 'herb_known_product_unknown' }, { code: 'variant_not_listed' }, { code: 'also_a_medicine' }],
+    })
+    const s = run({ type: 'addItem', item: unsure }, { type: 'confirm', key: 1 })
+    expect(s.entries[0].item!.notes.map((n) => n.code)).toEqual(['herb_known_product_unknown', 'variant_not_listed'])
+  })
+
+  it('tells two Ayurvedic entries with the same name apart', () => {
+    const herb = item({ kind: 'herb', name: 'Tulsi', ingredients: [], ayurveda_id: 'tulsi' })
+    const product = item({ kind: 'ayurvedic_product', name: 'Tulsi', ingredients: [], ayurveda_id: 'himalaya_tulasi' })
+    expect(run({ type: 'addItem', item: herb }, { type: 'addItem', item: product }).entries).toHaveLength(2)
   })
 })

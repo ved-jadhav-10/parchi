@@ -3,3 +3,4 @@ export { decodeBrands, loadBrands, type BrandRecord, type BrandsJson } from './b
 export { decodeIngredients, loadIngredients, type IngredientInfo, type IngredientsData } from './ingredients'
 export { decodeBanned, loadBanned, type BannedData, type BannedEntry } from './banned'
 export { decodeCompounds, loadCompounds, type Compound, type Compounds } from './compounds'
+export { decodeAyurveda, loadAyurveda, type AyurvedaData, type AyurvedaEntry, type AyurvedaProduct, type AyurvedaRecipe } from './ayurveda'

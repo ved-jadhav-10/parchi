@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useReducer, useRef, useState } from 'react'
-import { loadCompounds, loadIngredients } from '../../shared/data'
+import { loadAyurveda, loadCompounds, loadIngredients } from '../../shared/data'
 import { parseList } from '../identify'
 import type { Reference } from '../composition'
 import { getMatcher } from './client'
-import { emptyList, itemFromChoice, listReducer, type Choice, type Entry } from './state'
+import { emptyList, listReducer, picked, type Choice, type Entry } from './state'
 
 export type LoadState = 'loading' | 'ready' | 'error'
 
@@ -33,8 +33,9 @@ export function useMyList() {
 
   const start = useCallback(() => {
     setLoad('loading')
-    Promise.all([getMatcher().load(), loadIngredients(), loadCompounds()]).then(([, ingredients, compounds]) => {
-      setReference({ ingredients: ingredients.ingredients, compounds })
+    const herbal = loadAyurveda().catch(() => null)
+    Promise.all([getMatcher().load(), loadIngredients(), loadCompounds(), herbal]).then(([matcher, ingredients, compounds, ayurveda]) => {
+      setReference({ ingredients: ingredients.ingredients, compounds, ayurveda: matcher.ayurveda ? ayurveda : null })
       setLoad('ready')
       for (const e of entries.current) if (!e.item && !asked.current.has(e.key)) lookUp(e)
     }, fail)
@@ -52,24 +53,26 @@ export function useMyList() {
     if (raws.length) dispatch({ type: 'add', raws })
   }, [])
 
-  /** A suggestion or candidate the user picked: ask the matcher for the rest of what it knows about it. */
-  const fromChoice = useCallback(
-    (raw: string, choice: Choice) =>
-      getMatcher()
-        .identify(choice.name)
-        .then((looked) => itemFromChoice(raw, choice, looked))
-        .catch(() => itemFromChoice(raw, choice)),
-    [],
-  )
-
   const pick = useCallback(
-    (choice: Choice) => void fromChoice(choice.name, choice).then((item) => dispatch({ type: 'addItem', item })),
-    [fromChoice],
+    (choice: Choice) =>
+      void getMatcher()
+        .pick(choice.name, choice)
+        .then((item) => dispatch({ type: 'addItem', item: picked(item) }))
+        // without the matcher, queue the name and let the retry identify it
+        .catch(() => {
+          dispatch({ type: 'add', raws: [choice.name] })
+          fail()
+        }),
+    [fail],
   )
 
   const choose = useCallback(
-    (key: number, raw: string, choice: Choice) => void fromChoice(raw, choice).then((item) => dispatch({ type: 'choose', key, item })),
-    [fromChoice],
+    (key: number, raw: string, choice: Choice) =>
+      void getMatcher()
+        .pick(raw, choice)
+        .then((item) => dispatch({ type: 'choose', key, item: picked(item) }))
+        .catch(fail),
+    [fail],
   )
 
   return { state, dispatch, load, reference, retry: start, submit, pick, choose }

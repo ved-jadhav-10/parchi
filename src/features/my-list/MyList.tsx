@@ -1,17 +1,22 @@
 import { useEffect, useRef } from 'react'
 import { useI18n } from '../../shared/i18n'
+import { ayurvedicName } from '../composition'
 import { Combobox } from './Combobox'
 import { ItemCard } from './ItemCard'
+import type { Entry } from './state'
 import { useMyList } from './useMyList'
 import './my-list.css'
 
-/** Two single medicines and one combination. */
-const EXAMPLES = ['Dolo 650', 'Combiflam', 'Pan 40']
+/** A single medicine, a combination and an Ayurvedic preparation. */
+const EXAMPLES = ['Dolo 650', 'Combiflam', 'Triphala']
 
 export function MyList() {
-  const { t } = useI18n()
+  const { lang, t } = useI18n()
   const { state, dispatch, load, reference, retry, submit, pick, choose } = useMyList()
   const { entries, removed, notice } = state
+  const nameOf = (entry: Entry) =>
+    entry.item?.name ? ayurvedicName(lang, { ...entry.item, name: entry.item.name }, reference?.ayurveda ?? null) : entry.raw
+  const announced = notice && entries.find((e) => e.key === notice.key)
   const undoButton = useRef<HTMLButtonElement>(null)
 
   // The control that was used has gone; put keyboard users somewhere sensible.
@@ -23,7 +28,7 @@ export function MyList() {
 
   const undoRow = removed && (
     <li key="undo" className="undo">
-      <span>{t('removed', { name: removed.entry.item?.name ?? removed.entry.raw })}</span>
+      <span>{t('removed', { name: nameOf(removed.entry) })}</span>
       <button ref={undoButton} type="button" className="btn" onClick={() => dispatch({ type: 'undo' })}>
         {t('undo')}
       </button>
@@ -54,6 +59,14 @@ export function MyList() {
             {t('preparing')}
           </p>
         )}
+        {load === 'ready' && reference && !reference.ayurveda && (
+          <div className="quiet-problem" role="status">
+            <p>{t('ayurvedaFailed')}</p>
+            <button type="button" className="btn" onClick={retry}>
+              {t('retry')}
+            </button>
+          </div>
+        )}
         {load === 'error' && (
           <div className="load-error" role="alert">
             <p>{t('loadFailed')}</p>
@@ -63,7 +76,7 @@ export function MyList() {
           </div>
         )}
         <p className={notice?.type === 'duplicate' ? 'announce' : 'visually-hidden'} role="status">
-          {notice && notice.type !== 'removed' ? <span key={notice.seq}>{t(notice.type, { name: notice.name })}</span> : ''}
+          {notice && notice.type !== 'removed' ? <span key={notice.seq}>{t(notice.type, { name: announced ? nameOf(announced) : notice.name })}</span> : ''}
         </p>
       </div>
 

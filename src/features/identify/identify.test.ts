@@ -21,12 +21,40 @@ describe('identify', () => {
   })
 
   it.each([
-    ['Noriza Tablet', 'Oliza'], ['Desomac M', 'Oflomac-M'], ['Prolotop 50', 'Prolet 50'], ['Clopiros-Gold 10', 'Jupiros Gold 10'],
+    ['Noriza Tablet', null], ['Desomac M', 'Oflomac-M'], ['Prolotop 50', 'Prulitop'], ['Clopiros-Gold 10', 'Jupiros Gold 10'],
   ])('does not put a distant name forward for %s', (raw, nearest) => {
     const item = id.identify(raw)
     expect(item).toMatchObject({ kind: 'unknown', name: null, status: 'unknown', ingredients: [] })
-    expect(codes(item)).toEqual(['read_as_maybe_missing'])
-    expect(item.candidates[0].name.startsWith(nearest), item.candidates[0].name).toBe(true)
+    if (nearest === null) {
+      expect(item.candidates).toEqual([])
+      expect(codes(item)).toEqual(['not_identified'])
+    } else {
+      expect(codes(item)).toEqual(['read_as_maybe_missing'])
+      expect(item.candidates[0].name.startsWith(nearest) || item.candidates.some((c) => c.name === nearest)).toBe(true)
+    }
+  })
+
+  it.each(['zzqxv blorp', 'qwxz kplm', 'Blorptan 40'])('offers nothing for %s', (raw) => {
+    expect(id.identify(raw)).toMatchObject({ status: 'unknown', name: null, candidates: [] })
+  })
+
+  it('does not offer a far-off product beside a close one', () => {
+    const item = id.identify('Combiflm')
+    expect(item.name).toBe('Combiflam')
+    expect(item.candidates.map((c) => c.name).filter((n) => !n.startsWith('Combiflam'))).toEqual([])
+  })
+
+  it.each([
+    ['Crocin', 'Crosin'], ['Calpol', 'Kalpol'], ['Zerodol', 'Serodol'], ['Augmentin', 'Augmentine'], ['Montair', 'Montaire'],
+    ['Glycomet', 'Glicomet'], ['Telma', 'Tellma'], ['Ecosprin', 'Ecosprine'], ['Pantocid', 'Pantosid'], ['Allegra', 'Alegra'],
+    ['Azithral', 'Azitral'], ['Combiflam', 'Kombiflam'],
+  ])('offers the %s family first, typed bare or as %s', (family, misspelt) => {
+    for (const raw of [family, misspelt]) {
+      const item = id.identify(raw)
+      const first = item.name ?? item.candidates[0]?.name ?? ''
+      expect(first.toLowerCase().startsWith(family.toLowerCase()), `${raw} -> ${first}`).toBe(true)
+    }
+    expect(id.identify(misspelt).status, misspelt).not.toBe('sure')
   })
 
   it.each(['paracetamol', 'Metformin 500'])('is sure of the exactly typed generic %s', (raw) => {

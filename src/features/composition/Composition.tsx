@@ -1,5 +1,7 @@
 import { className, useI18n } from '../../shared/i18n'
 import type { IdentifiedItem } from '../../shared/types'
+import { ayurvedaView, isAyurvedic } from './ayurveda'
+import { AyurvedaComposition } from './AyurvedaComposition'
 import { ChemicalFormula } from './ChemicalFormula'
 import { strengthText } from './summary'
 import { compositionView, type Formula, type Reference } from './view'
@@ -25,6 +27,10 @@ function FormulaLine({ formula }: { formula: Formula }) {
 
 export function Composition({ item, reference }: { item: IdentifiedItem; reference: Reference }) {
   const { lang, t } = useI18n()
+  if (isAyurvedic(item.kind)) {
+    const herbal = reference.ayurveda && ayurvedaView(lang, item, reference.ayurveda)
+    return herbal ? <AyurvedaComposition view={herbal} /> : <p className="comp-note">{t('noIngredients')}</p>
+  }
   const view = compositionView(item, reference)
   if (!view.rows.length) return <p className="comp-note">{t('noIngredients')}</p>
   return (

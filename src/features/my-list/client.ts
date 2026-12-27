@@ -1,12 +1,15 @@
 import type { IdentifiedItem } from '../../shared/types'
-import type { Suggestion } from '../identify'
+import type { Candidate, Suggestion } from '../identify'
 import type { Request, Response } from './protocol'
 
 export interface Matcher {
-  load(): Promise<void>
+  load(): Promise<{ ayurveda: boolean }>
   identify(text: string): Promise<IdentifiedItem>
   suggest(text: string): Promise<Suggestion[]>
+  pick(raw: string, candidate: Candidate): Promise<IdentifiedItem>
 }
+
+type Body = Request extends infer R ? (R extends Request ? Omit<R, 'id'> : never) : never
 
 function createMatcher(): Matcher {
   const worker = new Worker(new URL('./identify.worker.ts', import.meta.url), { type: 'module' })
@@ -24,7 +27,7 @@ function createMatcher(): Matcher {
     waiting.clear()
   }
 
-  const send = <T>(request: Omit<Request, 'id'> & { text?: string }) =>
+  const send = <T>(request: Body) =>
     new Promise<T>((resolve, reject) => {
       const id = ++nextId
       waiting.set(id, { resolve, reject })
@@ -32,9 +35,10 @@ function createMatcher(): Matcher {
     })
 
   return {
-    load: () => send<void>({ method: 'load' }),
+    load: () => send<{ ayurveda: boolean }>({ method: 'load' }),
     identify: (text) => send<IdentifiedItem>({ method: 'identify', text }),
     suggest: (text) => send<Suggestion[]>({ method: 'suggest', text }),
+    pick: (text, candidate) => send<IdentifiedItem>({ method: 'pick', text, candidate }),
   }
 }
 

@@ -1,4 +1,4 @@
-import type { Compounds, IngredientsData } from '../../shared/data'
+import type { AyurvedaData, Compounds, IngredientsData } from '../../shared/data'
 import type { IdentifiedItem, Ingredient } from '../../shared/types'
 
 export type Strength =
@@ -28,6 +28,8 @@ export interface CompositionView {
 export interface Reference {
   ingredients: IngredientsData['ingredients']
   compounds: Compounds
+  /** null when that file did not load; medicines work without it */
+  ayurveda?: AyurvedaData | null
 }
 
 /** Liquids that are taken by the spoon are shown per 5 ml; drops and injections stay as written. */

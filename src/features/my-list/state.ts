@@ -1,4 +1,4 @@
-import type { IdentifiedItem, Ingredient, ItemKind, Note } from '../../shared/types'
+import type { IdentifiedItem, Ingredient } from '../../shared/types'
 
 export type Choice = IdentifiedItem['candidates'][number]
 
@@ -51,12 +51,12 @@ const signature = (ingredients: Ingredient[]) =>
 export const identity = (item: IdentifiedItem): string =>
   item.name === null
     ? `?${item.raw.trim().toLowerCase()}`
-    : `${item.name.toLowerCase()}|${item.form ?? ''}|${signature(item.ingredients)}`
+    : `${item.name.toLowerCase()}|${item.form ?? ''}|${signature(item.ingredients)}|${item.ayurveda_id ?? item.herbs.join()}`
 
 /** Notes that were only about which product was meant; they stop applying once the user has said. */
 const MATCHING_NOTES = new Set([
   'read_as', 'read_as_unlisted_word', 'read_as_maybe_missing', 'look_alike', 'strength_assumed',
-  'strength_not_found', 'form_not_found',
+  'strength_not_found', 'form_not_found', 'also_a_medicine', 'ambiguous_name', 'ayurvedic_not_found',
 ])
 
 export const confirmed = (item: IdentifiedItem): IdentifiedItem => ({
@@ -66,21 +66,13 @@ export const confirmed = (item: IdentifiedItem): IdentifiedItem => ({
   candidates: [],
 })
 
-/**
- * The item for a suggestion or candidate the user picked. `looked` is what the matcher says for that name:
- * when it is the same product it carries the completeness and notes that a choice does not.
- */
-export function itemFromChoice(raw: string, choice: Choice, looked?: IdentifiedItem): IdentifiedItem {
-  if (looked && looked.name === choice.name && looked.form === choice.form && signature(looked.ingredients) === signature(choice.ingredients))
-    return confirmed({ ...looked, raw })
-  const kind: ItemKind = choice.kind
-  const notes: Note[] = choice.ingredients.some((i) => i.strength_unknown) ? [{ code: 'generic_strength_missing' }] : []
-  return {
-    raw, kind, name: choice.name, form: choice.form, ingredients: choice.ingredients, herbs: [], status: 'sure',
-    // For a brand we cannot tell here whether the source listed every ingredient, so do not claim it.
-    composition_complete: kind === 'generic', notes, candidates: [],
-  }
-}
+/** The item the matcher built for a suggestion or candidate. A medicine picked by name needs no further question. */
+export const picked = (item: IdentifiedItem): IdentifiedItem =>
+  item.kind === 'brand' || item.kind === 'generic' ? confirmed(item) : item
+
+/** Whether a candidate is just the item itself again. */
+export const sameAs = (item: IdentifiedItem, c: Choice): boolean =>
+  c.name === item.name && c.form === item.form && c.ayurveda_id === item.ayurveda_id && signature(c.ingredients) === signature(item.ingredients)
 
 const firstWord = (name: string) => name.toLowerCase().split(/[\s-]+/)[0]
 const ids = (ingredients: Ingredient[]) => ingredients.map((i) => i.id).sort().join('|')
@@ -98,7 +90,7 @@ export function strengthChoice(item: IdentifiedItem): { strengths: Choice[]; oth
 
 export const rejected = (item: IdentifiedItem): IdentifiedItem => ({
   ...item,
-  kind: 'unknown', name: null, form: undefined, ingredients: [], herbs: [], status: 'unknown',
+  kind: 'unknown', name: null, form: undefined, ayurveda_id: undefined, ingredients: [], herbs: [], status: 'unknown',
   composition_complete: false, notes: [{ code: 'not_identified' }], candidates: [],
 })
 
@@ -160,7 +152,9 @@ export function listReducer(state: ListState, action: Action): ListState {
       return settle(state, action.key, confirmed(entry.item), 'confirmed')
     }
     case 'choose':
-      return state.entries.some((e) => e.key === action.key) ? settle(state, action.key, action.item, 'confirmed') : state
+      return state.entries.some((e) => e.key === action.key)
+        ? settle(state, action.key, action.item, action.item.status === 'sure' ? 'confirmed' : addedType(action.item))
+        : state
     case 'reject': {
       const entry = state.entries.find((e) => e.key === action.key)
       if (!entry?.item) return state

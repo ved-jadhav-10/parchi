@@ -1,8 +1,9 @@
 import { useEffect, useId, useRef, useState, type ClipboardEvent, type FormEvent, type KeyboardEvent } from 'react'
 import { formName, useI18n } from '../../shared/i18n'
-import { shortComposition, type Reference } from '../composition'
+import { ayurvedicName, type Reference } from '../composition'
 import type { Suggestion } from '../identify'
 import { getMatcher } from './client'
+import { describeChoice } from './describe'
 
 interface Props {
   reference: Reference | null
@@ -137,11 +138,11 @@ export function Combobox({ reference, onSubmit, onPick }: Props) {
               onClick={() => choose(s)}
             >
               <span className="combo-name">
-                <span lang="en">{s.name}</span>
+                <span>{ayurvedicName(lang, s, reference?.ayurveda ?? null)}</span>
                 {s.form && <span className="combo-form">{formName(lang, s.form)}</span>}
               </span>
               <span className="combo-comp">
-                {reference ? shortComposition(lang, s.ingredients, s.form, reference.ingredients) : ''}
+                {reference ? describeChoice(lang, s, reference) : ''}
               </span>
             </li>
           ))}

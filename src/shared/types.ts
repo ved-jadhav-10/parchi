@@ -21,8 +21,9 @@ export interface IdentifiedItem {
   form?: string
   ingredients: Ingredient[] // medicines
   herbs: string[] // herb ids; empty for medicines
+  ayurveda_id?: string // id in ayurveda.json for a herb, formulation or product
   status: 'sure' | 'confirm' | 'unknown' // 'confirm' = ask the user before using it
   composition_complete: boolean
   notes: Note[]
-  candidates: { name: string; form?: string; kind: ItemKind; ingredients: Ingredient[] }[]
+  candidates: { name: string; form?: string; kind: ItemKind; ingredients: Ingredient[]; ayurveda_id?: string; herbs?: string[] }[]
 }
