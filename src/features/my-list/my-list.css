@@ -73,3 +73,11 @@
 .item > .item-warn { padding-left: var(--space-3); border-left: 3px solid var(--tier-inform); color: var(--tier-inform); font-weight: 600; }
 .quiet-problem { margin-top: var(--space-3); color: var(--color-ink-muted); }
 .quiet-problem p { margin: 0 0 var(--space-2); }
+
+.slip-tools { margin-top: var(--space-4); }
+.slip-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3); }
+.save-label { display: flex; align-items: center; gap: var(--space-3); min-height: var(--tap-min); font-weight: 600; cursor: pointer; }
+.save-label input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--color-accent-strong); }
+.save-note { margin: 0; color: var(--color-ink-muted); }
+.save-problem { margin: var(--space-2) 0; padding-left: var(--space-3); border-left: 3px solid var(--tier-inform); color: var(--tier-inform); font-weight: 600; }
+.save-choices { display: flex; flex-wrap: wrap; gap: var(--space-2); }

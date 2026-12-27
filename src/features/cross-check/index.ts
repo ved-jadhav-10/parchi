@@ -13,5 +13,5 @@ export {
   type NotCheckedReason,
   type UnavailableData,
 } from './types'
-export { CrossCheck } from './CrossCheck'
+export { CrossCheck, useTogetherPrint } from './CrossCheck'
 export type { ListedItem } from './view'

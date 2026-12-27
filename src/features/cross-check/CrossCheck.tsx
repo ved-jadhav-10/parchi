@@ -1,4 +1,4 @@
-import { Fragment, useRef } from 'react'
+import { Fragment, useRef, type ReactNode } from 'react'
 import { className, useI18n, type MessageKey } from '../../shared/i18n'
 import { Mark } from '../../shared/ui/Mark'
 import { Sources } from '../../shared/ui/Sources'
@@ -87,7 +87,7 @@ function Findings({ list, level, data, names }: { list: Shown[]; level: 'importa
   )
 }
 
-function Gaps({ gaps, names }: { gaps: Gap[]; names: Names }) {
+function Gaps({ gaps, names, print }: { gaps: Gap[]; names: Names; print?: boolean }) {
   const { t } = useI18n()
   if (!gaps.length) return null
   const line = (gap: Gap) => {
@@ -101,23 +101,55 @@ function Gaps({ gaps, names }: { gaps: Gap[]; names: Names }) {
           : names.items(gap.keys)
     return t(`xcGap_${gap.code}` as MessageKey, { names: about.join(', ') })
   }
+  const list = (
+    <ul className="xc-gaps">
+      {gaps.map((g) => (
+        <li key={g.code}>{line(g)}</li>
+      ))}
+    </ul>
+  )
+  // on paper nothing is folded away
+  if (print)
+    return (
+      <div className="xc-more">
+        <h3>{t('xcGaps', { count: gaps.length })}</h3>
+        {list}
+      </div>
+    )
   return (
     <details className="xc-more" open={gaps.length <= OPEN_GAPS}>
       <summary>{t('xcGaps', { count: gaps.length })}</summary>
-      <ul className="xc-gaps">
-        {gaps.map((g) => (
-          <li key={g.code}>{line(g)}</li>
-        ))}
-      </ul>
+      {list}
     </details>
   )
 }
 
-function Result({ view, data, names, retry }: { view: TogetherView; data: CrossCheckData; names: Names; retry(): void }) {
+interface ResultProps {
+  view: TogetherView
+  data: CrossCheckData
+  names: Names
+  retry(): void
+  print?: boolean
+}
+
+function Result({ view, data, names, retry, print }: ResultProps) {
   const { t } = useI18n()
   const open = [...view.important, ...view.notes]
   const all = [...open, ...view.moderate]
   const alone = all.length > 0 && all.every((s) => s.keys.length === 1)
+  const moderate = (
+    <>
+      <ul className="xc-list">
+        {view.moderate.map((s) => (
+          <li key={s.finding.id} className="xc-finding">
+            <FindingBody shown={s} data={data} names={names} />
+          </li>
+        ))}
+      </ul>
+      {open.length === 0 && <p className="xc-advice">{t('xcAdvice')}</p>}
+    </>
+  )
+  const moderateTitle = view.moderate.length === 1 ? t('xcModerateOne') : t('xcModerate', { count: view.moderate.length })
   return (
     <>
       {view.status === 'incomplete' && (
@@ -138,22 +170,21 @@ function Result({ view, data, names, retry }: { view: TogetherView; data: CrossC
       {view.status === 'nothing' && <p className="xc-status">{t('xcNothing')}</p>}
       {view.status === 'too_few' && <p className="xc-status">{t('xcTooFew')}</p>}
       {open.length > 0 && <p className="xc-advice">{t(alone ? 'xcAdviceOne' : 'xcAdvice')}</p>}
-      {view.moderate.length > 0 && (
-        <details className="xc-more">
-          <summary>{view.moderate.length === 1 ? t('xcModerateOne') : t('xcModerate', { count: view.moderate.length })}</summary>
-          <ul className="xc-list">
-            {view.moderate.map((s) => (
-              <li key={s.finding.id} className="xc-finding">
-                <FindingBody shown={s} data={data} names={names} />
-              </li>
-            ))}
-          </ul>
-          {open.length === 0 && <p className="xc-advice">{t('xcAdvice')}</p>}
-        </details>
-      )}
+      {view.moderate.length > 0 &&
+        (print ? (
+          <div className="xc-more">
+            <h3>{moderateTitle}</h3>
+            {moderate}
+          </div>
+        ) : (
+          <details className="xc-more">
+            <summary>{moderateTitle}</summary>
+            {moderate}
+          </details>
+        ))}
       {view.unconfirmed.length > 0 && <p className="xc-unchecked">{t('xcUnconfirmed', { names: names.items(view.unconfirmed).join(', ') })}</p>}
       {view.unknown.length > 0 && <p className="xc-unchecked">{t('xcUnknown', { names: names.items(view.unknown).join(', ') })}</p>}
-      <Gaps gaps={view.gaps} names={names} />
+      <Gaps gaps={view.gaps} names={names} print={print} />
       {view.usesDdi && (
         <p className="xc-credit">
           {t('xcCredit')}{' '}
@@ -170,6 +201,30 @@ function Result({ view, data, names, retry }: { view: TogetherView; data: CrossC
 }
 
 const NO_DATA = { ingredients: { ingredients: {} } } as unknown as CrossCheckData
+
+/**
+ * The same result for the printed sheet, with nothing folded away. Checked as the list changes, so that it is ready
+ * when the browser asks for the page.
+ */
+export function useTogetherPrint(entries: ListedItem[]): () => ReactNode {
+  const { t } = useI18n()
+  const { checked, pending } = useCrossCheck(entries)
+  const outcome = checked?.outcome ?? null
+  const view = outcome ? togetherView(outcome.result, checked!.items, entries) : null
+  const names = useNames(entries, outcome?.data ?? NO_DATA)
+  return () => (
+    <section className="print-together">
+      <h2>{t('xcTitle')}</h2>
+      {pending ? (
+        <p>{t('xcChecking')}</p>
+      ) : !view ? (
+        <p>{t('xcFailed')}</p>
+      ) : (
+        <Result view={view} data={outcome!.data} names={names} retry={() => {}} print />
+      )}
+    </section>
+  )
+}
 
 /** What happens when the things on the list are taken together. */
 export function CrossCheck({ entries }: { entries: ListedItem[] }) {

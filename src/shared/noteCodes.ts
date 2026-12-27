@@ -17,3 +17,4 @@ export type NoteCode =
   | 'variant_not_listed' // name (the listed one), words: this variant is not listed and may differ
   | 'ayurvedic_not_found' // no params: looks like an Ayurvedic preparation that the data does not have
   | 'also_a_medicine' // name: the same name is also a medicine listing; see candidates
+  | 'saved_changed' // a saved item no longer matches what was confirmed, so it is asked about again

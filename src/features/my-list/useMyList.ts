@@ -3,12 +3,15 @@ import { loadAyurveda, loadCompounds, loadIngredients } from '../../shared/data'
 import { parseList } from '../identify'
 import type { Reference } from '../composition'
 import { getMatcher } from './client'
-import { emptyList, listReducer, picked, type Choice, type Entry } from './state'
+import { restore } from './restore'
+import { listReducer, picked, savedList, type Choice, type Entry } from './state'
+import { openSaved, useSaving } from './useSaving'
 
 export type LoadState = 'loading' | 'ready' | 'error'
 
 export function useMyList() {
-  const [state, dispatch] = useReducer(listReducer, emptyList)
+  const [stored] = useState(openSaved)
+  const [state, dispatch] = useReducer(listReducer, stored.items, savedList)
   const [load, setLoad] = useState<LoadState>('loading')
   const [reference, setReference] = useState<Reference | null>(null)
   const entries = useRef<Entry[]>([])
@@ -18,11 +21,18 @@ export function useMyList() {
   const fail = useCallback(() => setLoad('error'), [])
 
   const lookUp = useCallback(
-    ({ key, raw }: Entry) => {
+    ({ key, raw, saved }: Entry) => {
       asked.current.add(key)
-      getMatcher()
-        .identify(raw)
-        .then((item) => dispatch({ type: 'resolve', key, item }))
+      const matcher = getMatcher()
+      const found = saved
+        ? loadAyurveda().catch(() => null).then((ayurveda) => restore(matcher, saved, ayurveda))
+        : matcher.identify(raw).then((item) => ({ item }))
+      found
+        .then((result) => {
+          // an entry taken off and brought back before this arrived is looked up again
+          asked.current.delete(key)
+          dispatch({ type: 'resolve', key, ...result })
+        })
         .catch(() => {
           asked.current.delete(key)
           fail()
@@ -75,5 +85,7 @@ export function useMyList() {
     [fail],
   )
 
-  return { state, dispatch, load, reference, retry: start, submit, pick, choose }
+  const saving = useSaving(stored, state.entries, reference, dispatch)
+
+  return { state, dispatch, load, reference, retry: start, submit, pick, choose, saving }
 }

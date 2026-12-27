@@ -1,0 +1,40 @@
+{
+  "brands": {
+    "entries": 32001,
+    "byHand": 62,
+    "ingredients": 1288,
+    "checkedByHand": "2026-12-27"
+  },
+  "formulas": {
+    "count": 1059,
+    "checked": "2026-12-27"
+  },
+  "sideEffects": {
+    "ingredients": 204,
+    "checked": "2026-12-27"
+  },
+  "interactions": {
+    "rules": 52,
+    "pairs": 70704,
+    "ddiIngredients": 772,
+    "checked": "2026-12-27"
+  },
+  "ayurveda": {
+    "herbs": 42,
+    "recipes": 20,
+    "products": 21,
+    "checked": "2026-12-27"
+  },
+  "herbSafety": {
+    "rules": 18,
+    "notices": 13,
+    "checked": "2026-12-27"
+  },
+  "banned": {
+    "entries": 172,
+    "lists": [
+      "2024-08-02",
+      "2026-06-11"
+    ]
+  }
+}

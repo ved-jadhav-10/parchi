@@ -1,0 +1,40 @@
+.print-sheet { display: none; }
+
+@media print {
+  @page { size: A4; margin: 11mm 13mm; }
+  body:has(> .print-sheet) { background: #fff; }
+  body:has(> .print-sheet) > #root { display: none; }
+  /* black on white: nothing depends on colour */
+  .print-sheet { display: block; color: #000; font-size: 10pt; line-height: 1.3; overflow-wrap: anywhere; }
+  .print-sheet * { color: #000 !important; background: transparent !important; box-shadow: none !important; }
+  .print-sheet h1 { margin: 0; font-size: 17pt; }
+  .print-sheet h2 { margin: 0; font-size: 12pt; break-after: avoid; }
+  .print-sheet h3, .print-sheet h4 { margin: 2mm 0 0; font-size: 10.5pt; break-after: avoid; }
+  .print-sheet p, .print-sheet ul { margin: 0.5mm 0 0; }
+  .print-sheet > header { padding-bottom: 2mm; border-bottom: 1.5pt solid #000; }
+  .print-blanks { display: flex; gap: 8mm; padding-top: 4mm; }
+  .print-blanks span { display: flex; flex: 1; align-items: flex-end; gap: 2mm; }
+  .print-blanks span::after { content: ''; flex: 1; border-bottom: 0.75pt solid #000; }
+  .print-items { margin: 2mm 0 0; padding-left: 6mm; }
+  .print-items li { padding: 1mm 0; border-bottom: 0.5pt solid #000; break-inside: avoid; }
+  .print-items h2 span { font-weight: 400; }
+  .print-sheet .print-flag { font-weight: 700; }
+  .print-together { margin-top: 3mm; }
+  .print-together .xc-list { margin: 0; padding: 0; list-style: none; }
+  .print-together .xc-finding { margin-top: 1.5mm; padding: 0 0 0 3mm; border: 0; border-left: 0.75pt solid #000; border-radius: 0; break-inside: avoid; }
+  .print-together .xc-finding.is-important { border-left-width: 3pt; }
+  .print-together .xc-finding h4 { margin: 0; }
+  /* who and what on one line */
+  .print-together .xc-items, .print-together .xc-parts { display: inline; font-weight: 700; }
+  .print-together .xc-parts { font-weight: 400; }
+  .print-together .xc-parts::before { content: ' ('; }
+  .print-together .xc-parts::after { content: ')'; }
+  .print-together .xc-advice, .print-together .xc-unchecked { margin-top: 2mm; padding: 0; border: 0; font-weight: 700; }
+  .print-together .mark { width: 11pt; height: 11pt; margin-top: 1pt; }
+  .print-together .sources, .print-together button { display: none; }
+  .print-together .xc-credit a { display: inline; min-height: 0; margin: 0 2mm 0 0; text-decoration: none; }
+  .print-together .xc-gaps { padding-left: 5mm; }
+  .print-together .xc-gaps li { margin: 0.5mm 0 0; break-inside: avoid; }
+  .print-sheet .print-quiet { margin-top: 3mm; }
+  .print-sheet > footer { margin-top: 3mm; padding-top: 2mm; border-top: 1.5pt solid #000; color: #000; font-weight: 700; break-inside: avoid; }
+}

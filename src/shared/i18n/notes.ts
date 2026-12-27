@@ -3,6 +3,10 @@ import type { Localized } from '../types'
 
 export const noteMessages: Record<NoteCode, Localized> = {
   not_identified: { en: 'We could not identify this.', hi: 'हम इसे पहचान नहीं पाए।' },
+  saved_changed: {
+    en: 'What we have for this does not match what was saved. Please check it again.',
+    hi: 'इसके बारे में हमारी जानकारी सेव की हुई जानकारी से नहीं मिलती। इसे दोबारा जाँच लें।',
+  },
   read_as: { en: 'We read “{raw}” as {name}.', hi: 'हमने “{raw}” को {name} समझा।' },
   read_as_unlisted_word: {
     en: 'We read “{raw}” as {name}, but we do not know the word “{words}”. It often means different ingredients.',

@@ -1,0 +1,13 @@
+.src { max-width: 70ch; overflow-wrap: anywhere; }
+.src h1 { margin: var(--space-2) 0; font-size: var(--text-xl); line-height: var(--leading-xl); }
+.src section { margin-top: var(--space-5); padding-top: var(--space-3); border-top: 1.5px solid var(--color-border-strong); }
+.src h2 { margin: 0 0 var(--space-2); font-size: var(--text-lg); line-height: var(--leading-lg); }
+.src p { margin: var(--space-2) 0 0; }
+.src dl { margin: 0; }
+.src dt { margin-top: var(--space-3); font-weight: 700; }
+.src dd { margin: 0; }
+.src ul { margin: 0; padding-left: 1.25rem; }
+.src .src-terms { margin-top: var(--space-2); color: var(--color-ink-muted); }
+.src-ogl { display: flex; align-items: center; min-height: var(--tap-min); color: var(--color-accent-strong); text-underline-offset: 3px; }
+.src-links { display: flex; flex-wrap: wrap; column-gap: var(--space-4); }
+.src-links a, .src-back { display: inline-flex; align-items: center; min-height: var(--tap-min); min-width: var(--tap-min); color: var(--color-accent-strong); text-underline-offset: 3px; }

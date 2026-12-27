@@ -1,4 +1,5 @@
 import type { IdentifiedItem, Ingredient } from '../../shared/types'
+import type { SavedItem } from './storage'
 
 export type Choice = IdentifiedItem['candidates'][number]
 
@@ -9,9 +10,11 @@ export interface Entry {
   item: IdentifiedItem | null
   /** the user said none of the guesses is what they take */
   rejected?: boolean
+  /** set for an entry from the saved list until it has been looked up again */
+  saved?: SavedItem
 }
 
-export type NoticeType = 'added' | 'addedUnconfirmed' | 'addedUnknown' | 'duplicate' | 'confirmed' | 'removed'
+export type NoticeType = 'added' | 'addedUnconfirmed' | 'addedUnknown' | 'duplicate' | 'confirmed' | 'removed' | 'cleared' | 'restored'
 
 export interface Notice {
   seq: number
@@ -24,20 +27,31 @@ export interface ListState {
   entries: Entry[]
   nextKey: number
   removed: { entry: Entry; index: number } | null
+  /** the whole list, just after it was cleared; only one of this and `removed` can be undone */
+  cleared: Entry[] | null
   notice: Notice | null
 }
 
 export type Action =
   | { type: 'add'; raws: string[] }
   | { type: 'addItem'; item: IdentifiedItem }
-  | { type: 'resolve'; key: number; item: IdentifiedItem }
+  | { type: 'resolve'; key: number; item: IdentifiedItem; rejected?: boolean; keep?: boolean }
   | { type: 'confirm'; key: number }
   | { type: 'choose'; key: number; item: IdentifiedItem }
   | { type: 'reject'; key: number }
   | { type: 'remove'; key: number }
   | { type: 'undo' }
+  | { type: 'clear' }
+  | { type: 'load'; items: SavedItem[] }
 
-export const emptyList: ListState = { entries: [], nextKey: 1, removed: null, notice: null }
+export const emptyList: ListState = { entries: [], nextKey: 1, removed: null, cleared: null, notice: null }
+
+/** The list as saved, waiting to be looked up again. */
+export const savedList = (items: SavedItem[], firstKey = 1): ListState => ({
+  ...emptyList,
+  entries: items.map((saved, i) => ({ key: firstKey + i, raw: saved.raw, item: null, saved })),
+  nextKey: firstKey + items.length,
+})
 
 export const displayName = (e: Entry): string => e.item?.name ?? e.raw
 
@@ -56,7 +70,7 @@ export const identity = (item: IdentifiedItem): string =>
 /** Notes that were only about which product was meant; they stop applying once the user has said. */
 const MATCHING_NOTES = new Set([
   'read_as', 'read_as_unlisted_word', 'read_as_maybe_missing', 'look_alike', 'strength_assumed',
-  'strength_not_found', 'form_not_found', 'also_a_medicine', 'ambiguous_name', 'ayurvedic_not_found',
+  'strength_not_found', 'form_not_found', 'also_a_medicine', 'ambiguous_name', 'ayurvedic_not_found', 'saved_changed',
 ])
 
 export const confirmed = (item: IdentifiedItem): IdentifiedItem => ({
@@ -101,6 +115,12 @@ const notice = (s: ListState, type: NoticeType, name: string, key: number): Noti
   seq: (s.notice?.seq ?? 0) + 1, type, name, key,
 })
 
+/** The user has said something about this entry, so what was saved about it no longer counts. */
+const answered = (state: ListState, key: number): ListState => ({
+  ...state,
+  entries: state.entries.map((e) => (e.key === key && e.saved ? { ...e, saved: undefined } : e)),
+})
+
 /** Put `item` on entry `key`; if another entry is already the same thing, keep only that one and say so. */
 function settle(state: ListState, key: number, item: IdentifiedItem, type: NoticeType): ListState {
   const id = identity(item)
@@ -129,7 +149,7 @@ export function listReducer(state: ListState, action: Action): ListState {
   switch (action.type) {
     case 'add': {
       const added = action.raws.map((raw, i): Entry => ({ key: state.nextKey + i, raw, item: null }))
-      return { ...state, entries: [...state.entries, ...added], nextKey: state.nextKey + added.length, removed: null }
+      return { ...state, entries: [...state.entries, ...added], nextKey: state.nextKey + added.length, removed: null, cleared: null }
     }
     case 'addItem': {
       const key = state.nextKey
@@ -138,29 +158,34 @@ export function listReducer(state: ListState, action: Action): ListState {
         entries: [...state.entries, { key, raw: action.item.raw, item: null }],
         nextKey: key + 1,
         removed: null,
+        cleared: null,
       }
       return settle(withEntry, key, action.item, addedType(action.item))
     }
     case 'resolve': {
       const entry = state.entries.find((e) => e.key === action.key)
       if (!entry || entry.item) return state
-      return settle(state, action.key, action.item, addedType(action.item))
+      if (!entry.saved) return settle(state, action.key, action.item, addedType(action.item))
+      const looked: Entry = { ...entry, saved: action.keep ? entry.saved : undefined, rejected: action.rejected }
+      const next = settle({ ...state, entries: state.entries.map((e) => (e === entry ? looked : e)) }, action.key, action.item, 'added')
+      // the user did not add anything just now, so nothing is announced
+      return { ...next, notice: state.notice }
     }
     case 'confirm': {
       const entry = state.entries.find((e) => e.key === action.key)
       if (!entry?.item || entry.item.name === null) return state
-      return settle(state, action.key, confirmed(entry.item), 'confirmed')
+      return settle(answered(state, action.key), action.key, confirmed(entry.item), 'confirmed')
     }
     case 'choose':
       return state.entries.some((e) => e.key === action.key)
-        ? settle(state, action.key, action.item, action.item.status === 'sure' ? 'confirmed' : addedType(action.item))
+        ? settle(answered(state, action.key), action.key, action.item, action.item.status === 'sure' ? 'confirmed' : addedType(action.item))
         : state
     case 'reject': {
       const entry = state.entries.find((e) => e.key === action.key)
       if (!entry?.item) return state
       return {
         ...state,
-        entries: state.entries.map((e) => (e === entry ? { ...e, item: rejected(entry.item!), rejected: true } : e)),
+        entries: state.entries.map((e) => (e === entry ? { ...e, item: rejected(entry.item!), rejected: true, saved: undefined } : e)),
         notice: notice(state, 'addedUnknown', entry.raw, entry.key),
       }
     }
@@ -172,10 +197,19 @@ export function listReducer(state: ListState, action: Action): ListState {
         ...state,
         entries: state.entries.filter((e) => e !== entry),
         removed: { entry, index },
+        cleared: null,
         notice: notice(state, 'removed', displayName(entry), entry.key),
       }
     }
+    case 'clear':
+      if (!state.entries.length) return state
+      return { ...state, entries: [], removed: null, cleared: state.entries, notice: notice(state, 'cleared', '', 0) }
+    case 'load':
+      return { ...savedList(action.items, state.nextKey), notice: state.notice }
     case 'undo': {
+      if (state.cleared) {
+        return { ...state, entries: [...state.cleared, ...state.entries], cleared: null, notice: notice(state, 'restored', '', 0) }
+      }
       if (!state.removed) return state
       const { entry, index } = state.removed
       const entries = [...state.entries]

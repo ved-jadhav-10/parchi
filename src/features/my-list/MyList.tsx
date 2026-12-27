@@ -8,17 +8,22 @@ import { getMatcher } from './client'
 import { Combobox } from './Combobox'
 import { describeChoice } from './describe'
 import { ItemCard } from './ItemCard'
+import { PrintSheet } from './PrintSheet'
+import { SaveControl } from './SaveControl'
 import type { Entry } from './state'
 import { useMyList } from './useMyList'
+import { usePrinting } from './usePrinting'
 import './my-list.css'
 
 /** A single medicine, a combination and an Ayurvedic preparation. */
 const EXAMPLES = ['Dolo 650', 'Combiflam', 'Triphala']
 
-export function MyList() {
+/** `active` is false while another page is shown; the list stays as it is, and is not what gets printed. */
+export function MyList({ active }: { active: boolean }) {
   const { lang, t } = useI18n()
-  const { state, dispatch, load, reference, retry, submit, pick, choose } = useMyList()
-  const { entries, removed, notice } = state
+  const { state, dispatch, load, reference, retry, submit, pick, choose, saving } = useMyList()
+  const { entries, removed, cleared, notice } = state
+  const printing = usePrinting() && active
   const nameOf = (entry: Entry) =>
     entry.item?.name ? ayurvedicName(lang, { ...entry.item, name: entry.item.name }, reference?.ayurveda ?? null) : entry.raw
   const announced = notice && entries.find((e) => e.key === notice.key)
@@ -27,7 +32,8 @@ export function MyList() {
   // The control that was used has gone; put keyboard users somewhere sensible.
   useEffect(() => {
     if (!notice) return
-    if (notice.type === 'removed') undoButton.current?.focus()
+    if (notice.type === 'removed' || notice.type === 'cleared') undoButton.current?.focus()
+    else if (notice.type === 'restored') document.getElementById('slip-title')?.focus()
     else if (notice.type === 'confirmed') document.getElementById(`item-${notice.key}`)?.focus()
   }, [notice])
 
@@ -54,6 +60,8 @@ export function MyList() {
     </li>
   )
 
+  const listed = entries.map((e) => ({ key: e.key, item: e.item, name: nameOf(e) }))
+
   const rows = entries.map((entry) => (
     <ItemCard
       key={entry.key}
@@ -66,6 +74,16 @@ export function MyList() {
     />
   ))
   if (removed && undoRow) rows.splice(removed.index, 0, undoRow)
+  if (cleared) {
+    rows.unshift(
+      <li key="cleared" className="undo">
+        <span>{t('cleared')}</span>
+        <button ref={undoButton} type="button" className="btn" onClick={() => dispatch({ type: 'undo' })}>
+          {t('undo')}
+        </button>
+      </li>,
+    )
+  }
 
   return (
     <div className="my-list">
@@ -108,8 +126,8 @@ export function MyList() {
               <p>{entries.length === 1 ? t('slipCountOne') : t('slipCount', { count: entries.length })}</p>
             )}
           </div>
-          <CrossCheck entries={entries.map((e) => ({ key: e.key, item: e.item, name: nameOf(e) }))} />
-          {entries.length === 0 && !removed ? (
+          <CrossCheck entries={listed} />
+          {entries.length === 0 && !removed && !cleared ? (
             <div className="empty">
               <p>{t('slipEmpty')}</p>
               <ul>
@@ -127,7 +145,21 @@ export function MyList() {
           )}
         </div>
         <div className="slip-tear" aria-hidden="true" />
+        <div className="slip-tools">
+          {entries.length > 0 && (
+            <div className="slip-actions">
+              <button type="button" className="btn" onClick={() => window.print()}>
+                {t('printList')}
+              </button>
+              <button type="button" className="btn" onClick={() => dispatch({ type: 'clear' })}>
+                {t('clearList')}
+              </button>
+            </div>
+          )}
+          <SaveControl saving={saving} />
+        </div>
       </section>
+      <PrintSheet printing={printing} entries={entries} listed={listed} reference={reference} />
     </div>
   )
 }

@@ -10,3 +10,5 @@
 .lang-switch button[aria-pressed='true'] { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-on-accent); font-weight: 700; }
 footer { border-top: 1px solid var(--color-border); color: var(--color-ink-muted); }
 footer p { margin: var(--space-4) 0 var(--space-5); max-width: 70ch; }
+footer p.footer-links { margin-top: calc(var(--space-4) * -1); }
+.footer-links a { display: inline-flex; align-items: center; min-height: var(--tap-min); color: var(--color-accent-strong); text-underline-offset: 3px; }
