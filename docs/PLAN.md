@@ -98,7 +98,7 @@ interface IdentifiedItem {
 |---|---|---|
 | 1 | Type a medicine, see its composition | live |
 | 2 | The same for Ayurveda | live |
-| 3 | Side effects for both | live for herbs, medicine data being checked |
+| 3 | Side effects for both | live |
 | 4 | Check together | live |
 | 5 | Scan a PDF or photo | |
 | 6 | Save, print, mobile, accessibility, offline, Sources page | |
