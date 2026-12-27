@@ -1,27 +1,11 @@
 import { useState } from 'react'
 import { useI18n } from '../../shared/i18n'
-import type { Source } from '../../shared/types'
+import { Sources } from '../../shared/ui/Sources'
 import type { AyurvedaView, Line } from './ayurveda'
 import { ChemicalFormula } from './ChemicalFormula'
 
 /** Long recipes show this many until asked. */
 const SHOWN = 8
-
-function Sources({ sources }: { sources: Source[] }) {
-  const { t } = useI18n()
-  return (
-    <p className="comp-sources">
-      {sources.map((s, i) => (
-        <a key={s.url + i} href={s.url} target="_blank" rel="noopener noreferrer" title={s.label}>
-          {sources.length > 1 ? t('sourceNumber', { n: i + 1 }) : t('source')}
-          <span className="visually-hidden">
-            : {s.label}. {t('newTab')}
-          </span>
-        </a>
-      ))}
-    </p>
-  )
-}
 
 function Lines({ lines }: { lines: Line[] }) {
   return (

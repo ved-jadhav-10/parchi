@@ -3,6 +3,7 @@ import { formName, noteText, useI18n } from '../../shared/i18n'
 import type { MessageKey } from '../../shared/i18n'
 import type { IdentifiedItem } from '../../shared/types'
 import { ayurvedicName, Composition, isAyurvedic, latinName, sharedPlantName, type Reference } from '../composition'
+import { SideEffects, Warnings } from '../side-effects'
 import { describeChoice } from './describe'
 import { displayName, sameAs, strengthChoice, type Choice, type Entry } from './state'
 
@@ -223,6 +224,7 @@ export function ItemCard({ entry, reference, onConfirm, onChoose, onReject, onRe
           {t('remove')}
         </button>
       </div>
+      {item?.status === 'sure' && reference && <Warnings item={item} reference={reference} />}
       {(!item || !reference) && <p className="item-pending">{t('lookingUp')}</p>}
 
       {item && reference && (
@@ -258,7 +260,12 @@ export function ItemCard({ entry, reference, onConfirm, onChoose, onReject, onRe
               <Candidates choices={item.candidates} reference={reference} onChoose={onChoose} />
             </div>
           )}
-          {status === 'sure' && <Composition item={item} reference={reference} />}
+          {status === 'sure' && (
+            <>
+              <Composition item={item} reference={reference} />
+              <SideEffects item={item} reference={reference} />
+            </>
+          )}
         </>
       )}
     </li>

@@ -27,5 +27,3 @@
 .comp-compound { display: block; font-size: 1.25rem; font-weight: 700; overflow-wrap: anywhere; }
 .comp-minerals { margin-top: var(--space-4); border-top: 3px solid var(--color-ink); }
 .comp-more { margin-top: var(--space-3); }
-.comp-sources { margin: var(--space-2) 0 0; display: flex; flex-wrap: wrap; column-gap: var(--space-4); }
-.comp-sources a { display: inline-flex; align-items: center; min-height: var(--tap-min); min-width: var(--tap-min); color: var(--color-accent-strong); text-underline-offset: 3px; }

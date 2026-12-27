@@ -4,5 +4,6 @@ export { decodeIngredients, loadIngredients, type IngredientInfo, type Ingredien
 export { decodeBanned, loadBanned, type BannedData, type BannedEntry } from './banned'
 export { decodeCompounds, loadCompounds, type Compound, type Compounds } from './compounds'
 export { decodeAyurveda, loadAyurveda, type AyurvedaData, type AyurvedaEntry, type AyurvedaProduct, type AyurvedaRecipe } from './ayurveda'
+export { decodeSideEffects, loadSideEffects, type SideEffectEntry, type SideEffectsData } from './side-effects'
 export { createDdiIndex, decodeInteractionRules, loadDdi, loadInteractionRules, type DdiHit, type DdiIndex, type DdiJson, type InteractionKind, type InteractionRule, type InteractionRulesData, type Severity } from './interactions'
 export { decodeHerbSafety, loadHerbSafety, type Evidence, type HerbSafetyData } from './herb-safety'
