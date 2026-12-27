@@ -1,7 +1,8 @@
 /**
  * Appends data/curated/extra_brands.csv to public/data/brands.json, adding any new ingredients from
- * extra_ingredients.csv to brands.json and ingredients.json. Existing entries and indexes never
- * change; a second run changes nothing.
+ * extra_ingredients.csv to brands.json and ingredients.json, after taking out the rows named in
+ * excluded_brands.csv (wrong in the source data, each with its reason). Other entries never change,
+ * and ingredient and composition indexes stay put; a second run changes nothing.
  * Composition: "id=mg" | "id=mg/Nml" | "id=N%ww" | "id=Niu" | "id=?", joined by ";".
  * Run: node --experimental-strip-types data/scripts/merge-extra-brands.ts
  */
@@ -41,6 +42,18 @@ function entry(part: string, brand: string): unknown[] {
   return m[2] ? [i, Number(m[1]), Number(m[2])] : [i, Number(m[1])]
 }
 
+// Rows are taken out by name and form. Hand-curated notes are keyed by row position, so they move along.
+const excluded = new Set(curatedCsv('excluded_brands.csv').map(r => `${r.brand}|${r.form}`))
+const kept: any[] = [], curated: Record<string, unknown> = {}
+b.brands.forEach((row: any[], i: number) => {
+  if (excluded.has(`${row[0]}|${b.forms[row[2]]}`)) return
+  if (b.curated[i]) curated[kept.length] = b.curated[i]
+  kept.push(row)
+})
+const removed = b.brands.length - kept.length
+b.brands = kept
+b.curated = curated
+
 const compositions = new Map<string, number>(b.compositions.map((c: unknown, i: number) => [JSON.stringify(c), i]))
 let added = 0
 for (const r of curatedCsv('extra_brands.csv')) {
@@ -59,4 +72,4 @@ for (const r of curatedCsv('extra_brands.csv')) {
 }
 save(brands)
 save(ingredients)
-console.log(`added ${added} brands`)
+console.log(`removed ${removed} brands, added ${added}`)

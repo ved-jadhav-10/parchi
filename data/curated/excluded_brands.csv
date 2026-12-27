@@ -1,0 +1,3 @@
+brand,form,reason
+Cipla,inhaler,"The name is a maker's name, and the only content is propranolol (a beta blocker) with no strength, which is not inhaled: typing the maker must not return a medicine"
+KIT 150mg,tablet,"The name is only a form word and a number, so ordinary words on a bill or list would return fluconazole"

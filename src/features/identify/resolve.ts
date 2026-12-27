@@ -8,6 +8,7 @@ import { LIQUID_FORMS, SOLID_FORMS } from './forms'
 import { createGenericMatcher, type GenericMatcher } from './generic'
 import { createSoundMatcher, isClearBest, soundsAsClose, type SoundMatch } from './hindi'
 import { note } from './notes'
+import { MAKERS } from './makers'
 import { HINT_FORMS, parseName, shorthand, type ParsedName } from './parse'
 import { differentIngredients, preferTypedStrength, scoreBrands, signature, strengthFit, unlistedReason, type Scored } from './scoring'
 
@@ -295,6 +296,9 @@ export function createMedicineMatcher(brands: BrandRecord[], ingredients: Ingred
   /** The script cannot tell some products apart and the nukta is often left out, so Hindi input is always checked. */
   function identify(input: string): IdentifiedItem {
     const raw = input.trim()
+    // "Cipla" begins the names of products, but typed alone it names none of them.
+    const q = parseName(raw)
+    if (MAKERS.has(q.compact) && !q.numbers.length && !index.byCompact.has(q.compact)) return unknownItem(raw, scoreBrands(index, q))
     const either = eitherReading(raw)
     if (either) return either
     const item = familyFirst(raw, match(raw))

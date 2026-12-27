@@ -131,7 +131,7 @@ test('the Sources page keeps the list, moves focus, and the back button works', 
   const heading = page.getByRole('heading', { level: 1, name: 'Where this information comes from' })
   await expect(heading).toBeFocused()
   await expect(page).toHaveTitle('Where this information comes from - Parchi')
-  await expect(page.getByText('32,001 names')).toBeVisible()
+  await expect(page.getByText('32,017 names')).toBeVisible()
   await expect(page.getByText('Contains public sector information licensed under the Open Government Licence v3.0.')).toBeVisible()
   await page.goBack()
   await expect(items(page)).toHaveCount(1)
