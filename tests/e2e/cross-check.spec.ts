@@ -84,12 +84,12 @@ test('says an unconfirmed item is not checked yet', async ({ page }) => {
 })
 
 test('says the check is incomplete when a list does not load', async ({ page, context }) => {
-  await context.route('**/data/ddi.json', (route) => route.abort())
+  await context.route('**/data/ddi.json*', (route) => route.abort())
   await add(page, 'Amlong 5', 'Telma 40')
   await expect(together(page)).toContainText('This check is not complete')
   await expect(together(page)).toContainText('database of medicine interactions')
   await expect(together(page)).not.toContainText('Nothing found')
-  await context.unroute('**/data/ddi.json')
+  await context.unroute('**/data/ddi.json*')
   await together(page).getByRole('button', { name: 'Try again' }).click()
   await expect(together(page)).toContainText('Nothing found in the data we have')
 })

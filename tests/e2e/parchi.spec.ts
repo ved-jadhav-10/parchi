@@ -208,7 +208,7 @@ test('takes a Hindi herb name', async ({ page }) => {
 })
 
 test('still checks medicines when the Ayurveda list cannot load', async ({ page, context }) => {
-  await context.route('**/data/ayurveda.json', (route) => route.abort())
+  await context.route('**/data/ayurveda.json*', (route) => route.abort())
   await page.reload()
   await expect(page.getByText('only medicines are being checked')).toBeVisible()
   await type(page, 'Combiflam')

@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useI18n } from '../../shared/i18n'
 import { Sources } from '../../shared/ui/Sources'
 import type { AyurvedaView, Line } from './ayurveda'
+import { Mixed } from '../../shared/ui/Mixed'
 import { ChemicalFormula } from './ChemicalFormula'
 
 /** Long recipes show this many until asked. */
@@ -13,7 +14,7 @@ function Lines({ lines }: { lines: Line[] }) {
       {lines.map((l, i) => (
         <li key={i}>
           <span className="comp-line-name">
-            {l.name}
+            <Mixed text={l.name} />
             {l.latin && (
               <i className="comp-latin" lang="la">
                 {l.latin}
@@ -92,7 +93,9 @@ export function AyurvedaComposition({ view }: { view: AyurvedaView }) {
 
   return (
     <div className="comp">
-      {view.kind === 'product' && <p className="comp-class">{t('madeBy', { maker: view.maker })}</p>}
+      {view.kind === 'product' && <p className="comp-class">
+        <Mixed text={t('madeBy', { maker: view.maker })} />
+      </p>}
       <p className="comp-lead">{view.kind === 'product' && view.basis ? t('amountsBasis', { basis: view.basis }) : t('contains')}</p>
       {view.kind === 'product' && view.hasAmounts && !view.basis && <p className="comp-warn">{t('basisUnknown')}</p>}
       <Ingredients lines={view.ingredients} />

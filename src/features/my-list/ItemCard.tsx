@@ -5,6 +5,7 @@ import type { IdentifiedItem } from '../../shared/types'
 import { ayurvedicName, Composition, isAyurvedic, latinName, sharedPlantName, type Reference } from '../composition'
 import { SideEffects, Warnings } from '../side-effects'
 import { describeChoice } from './describe'
+import { Mixed } from '../../shared/ui/Mixed'
 import { displayName, sameAs, strengthChoice, type Choice, type Entry } from './state'
 
 interface Props {
@@ -30,10 +31,14 @@ function Candidates({ choices, reference, onChoose }: CandidatesProps) {
         <li key={`${c.name}|${c.form}|${c.ayurveda_id}`}>
           <button type="button" className="choice" onClick={() => onChoose(c)}>
             <span className="combo-name">
-              <span>{ayurvedicName(lang, c, reference.ayurveda ?? null)}</span>
+              <span>
+                <Mixed text={ayurvedicName(lang, c, reference.ayurveda ?? null)} />
+              </span>
               {c.form && <span className="combo-form">{formName(lang, c.form)}</span>}
             </span>
-            <span className="combo-comp">{describeChoice(lang, c, reference)}</span>
+            <span className="combo-comp">
+              <Mixed text={describeChoice(lang, c, reference)} />
+            </span>
           </button>
         </li>
       ))}
@@ -71,7 +76,9 @@ function WhichPlant({ item, reference, id, onChoose, onReject }: WhichPlantProps
       <p id={`ask-${id}`} className="ask-title">
         {t('whichPlant')}
       </p>
-      <p>{shared.note[lang]}</p>
+      <p>
+        <Mixed text={shared.note[lang]} />
+      </p>
       <ul className="choices">
         {item.candidates.map((c) => (
           <li key={`${c.name}|${c.ayurveda_id}`}>
@@ -144,10 +151,14 @@ function Confirm({ item, reference, id, onConfirm, onChoose, onReject }: Confirm
             <li>
               <button type="button" className="choice" onClick={onConfirm}>
                 <span className="combo-name">
-                  <span>{name}</span>
+                  <span>
+                    <Mixed text={name} />
+                  </span>
                   {form}
                 </span>
-                <span className="combo-comp">{described}</span>
+                <span className="combo-comp">
+                  <Mixed text={described} />
+                </span>
               </button>
             </li>
           </ul>
@@ -157,9 +168,13 @@ function Confirm({ item, reference, id, onConfirm, onChoose, onReject }: Confirm
       ) : (
         <>
           <p className="ask-what">
-            <strong>{name}</strong>
+            <strong>
+              <Mixed text={name} />
+            </strong>
             {form}
-            <span className="combo-comp">{described}</span>
+            <span className="combo-comp">
+              <Mixed text={described} />
+            </span>
           </p>
           <button type="button" className="btn btn-primary ask-yes" onClick={onConfirm}>
             {t('yesThis')}
@@ -215,7 +230,7 @@ export function ItemCard({ entry, reference, onConfirm, onChoose, onReject, onRe
       <div className="item-head">
         <div className="item-title">
           <h3 id={`item-${entry.key}`} tabIndex={-1} lang={item?.name && !isAyurvedic(item.kind) ? 'en' : undefined}>
-            {name}
+            {item?.name && !isAyurvedic(item.kind) ? name : <Mixed text={name} />}
           </h3>
           {(kindLabel || form) && <p className="item-form">{[kindLabel, form].filter(Boolean).join(', ')}</p>}
         </div>
@@ -244,7 +259,7 @@ export function ItemCard({ entry, reference, onConfirm, onChoose, onReject, onRe
           )}
           {notes.map((n) => (
             <p key={n.text} className={n.warns ? 'item-warn' : 'item-note'}>
-              {n.text}
+              <Mixed text={n.text} />
             </p>
           ))}
           {status === 'confirm' &&

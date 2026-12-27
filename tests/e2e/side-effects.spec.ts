@@ -24,12 +24,20 @@ const FIXTURE = {
   },
 }
 
+/** A made-up file stands in for this build's data, which the page would otherwise refuse as another release's. */
+async function standIn(page: Page, json: unknown) {
+  // once the list's own data is in, so that no check of it is cut off half way
+  await expect(page.locator('.load-state')).toHaveCount(0)
+  await page.evaluate(() => Object.defineProperty(crypto, 'subtle', { value: undefined }))
+  await page.context().route('**/data/side_effects.json*', (route) => route.fulfill({ json }))
+}
+
 test.beforeEach(async ({ page }) => {
   await page.goto('/')
 })
 
-test('merges the side effects of a medicine with two ingredients', async ({ page, context }) => {
-  await context.route('**/data/side_effects.json', (route) => route.fulfill({ json: FIXTURE }))
+test('merges the side effects of a medicine with two ingredients', async ({ page }) => {
+  await standIn(page, FIXTURE)
   await add(page, 'Combiflam')
   const fx = effects(page)
   await expect(fx.getByText('Get medical help if you notice:')).toBeVisible()
@@ -52,7 +60,7 @@ test('shows side effects from the built file for a medicine', async ({ page }) =
 })
 
 test('says it has no data yet when the side effect file is not there', async ({ page, context }) => {
-  await context.route('**/data/side_effects.json', (route) => route.fulfill({ status: 404, body: '' }))
+  await context.route('**/data/side_effects.json*', (route) => route.fulfill({ status: 404, body: '' }))
   await add(page, 'Combiflam')
   await expect(effects(page)).toContainText('We have no side effect data for Ibuprofen, Paracetamol yet.')
   await expect(effects(page)).not.toContainText('could not be loaded')
@@ -60,7 +68,7 @@ test('says it has no data yet when the side effect file is not there', async ({ 
 })
 
 test('says the side effects could not load when the network fails', async ({ page, context }) => {
-  await context.route('**/data/side_effects.json', (route) => route.abort())
+  await context.route('**/data/side_effects.json*', (route) => route.abort())
   await add(page, 'Combiflam')
   await expect(effects(page)).toContainText('could not be loaded')
   await expect(effects(page)).not.toContainText('no side effect data')
@@ -123,10 +131,10 @@ test('shows side effects in Hindi', async ({ page }) => {
 })
 
 
-test('does not promise common effects when there are none listed', async ({ page, context }) => {
+test('does not promise common effects when there are none listed', async ({ page }) => {
   const { paracetamol } = FIXTURE.items
   const json = { ...FIXTURE, items: { paracetamol: { ...paracetamol, common: [], careful: ['test_ache'] } } }
-  await context.route('**/data/side_effects.json', (route) => route.fulfill({ json }))
+  await standIn(page, json)
   await add(page, 'Dolo 650')
   const fx = effects(page)
   await expect(fx).not.toContainText('Common side effects')

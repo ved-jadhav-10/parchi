@@ -13,4 +13,6 @@ h1, h2, h3 { text-wrap: balance; }
 .btn-primary { background: var(--color-accent-strong); border-color: var(--color-accent-strong); color: var(--color-on-accent); }
 .btn-primary:hover { background: var(--color-ink); border-color: var(--color-ink); }
 .btn-quiet { border-color: transparent; background: transparent; color: var(--color-ink-muted); text-decoration: underline; text-underline-offset: 3px; padding-inline: var(--space-2); flex: none; }
+/* where the system sets the colours, what is chosen is still shown by one */
+@media (forced-colors: active) { [aria-pressed='true'], [role='option'][aria-selected='true'] { forced-color-adjust: none; color: HighlightText !important; background: Highlight !important; } [role='option'][aria-selected='true'] * { color: inherit; } .mark path, .mark circle { stroke: CanvasText; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

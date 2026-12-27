@@ -3,6 +3,7 @@ import { formName, useI18n } from '../../shared/i18n'
 import { ayurvedicName, type Reference } from '../composition'
 import type { Suggestion } from '../identify'
 import { getMatcher } from './client'
+import { Mixed } from '../../shared/ui/Mixed'
 import { describeChoice } from './describe'
 
 interface Props {
@@ -138,11 +139,13 @@ export function Combobox({ reference, onSubmit, onPick }: Props) {
               onClick={() => choose(s)}
             >
               <span className="combo-name">
-                <span>{ayurvedicName(lang, s, reference?.ayurveda ?? null)}</span>
+                <span>
+                  <Mixed text={ayurvedicName(lang, s, reference?.ayurveda ?? null)} />
+                </span>
                 {s.form && <span className="combo-form">{formName(lang, s.form)}</span>}
               </span>
               <span className="combo-comp">
-                {reference ? describeChoice(lang, s, reference) : ''}
+                <Mixed text={reference ? describeChoice(lang, s, reference) : ''} />
               </span>
             </li>
           ))}

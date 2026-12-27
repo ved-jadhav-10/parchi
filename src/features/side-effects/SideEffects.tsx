@@ -6,6 +6,7 @@ import { Sources } from '../../shared/ui/Sources'
 import { ingredientName, isAyurvedic, type Reference } from '../composition'
 import { useSideEffects } from './useSideEffects'
 import { herbalView, medicineView, type Effect, type HerbGroup, type Notice, type SideEffectsView } from './view'
+import { Mixed } from '../../shared/ui/Mixed'
 import './side-effects.css'
 
 /** Names shown before "and N more". */
@@ -18,8 +19,12 @@ function EffectText({ effect, markLimited = true }: { effect: Effect; markLimite
   const { t } = useI18n()
   return (
     <>
-      {effect.text}
-      {effect.from && <span className="fx-aside">{t('fxFrom', { names: effect.from.join(', ') })}</span>}
+      <Mixed text={effect.text} />
+      {effect.from && (
+        <span className="fx-aside">
+          <Mixed text={t('fxFrom', { names: effect.from.join(', ') })} />
+        </span>
+      )}
       {markLimited && effect.limited && <span className="fx-aside">{t('fxLimited')}</span>}
     </>
   )
@@ -74,7 +79,7 @@ function Hazards({ hazards }: { hazards: Notice[] }) {
       {hazards.map((h) => (
         <div key={h.id} className="fx-notice">
           <p>
-            {h.text}
+            <Mixed text={h.text} />
             {h.limited && <span className="fx-aside">{t('fxLimited')}</span>}
           </p>
           <Sources sources={h.sources} />
@@ -112,7 +117,11 @@ function NoData({ names, all = false, medicine = false }: { names: string[]; all
       ? names.join(', ')
       : t('fxAndMore', { names: names.slice(0, NAMED).join(', '), count: names.length - NAMED })
   const key = medicine ? (names.length > 1 ? 'fxNoDataYetMany' : 'fxNoDataYet') : names.length > 1 ? 'fxNoDataMany' : 'fxNoData'
-  return <p className="fx-none">{t(key, { name: shown })}</p>
+  return (
+    <p className="fx-none">
+      <Mixed text={t(key, { name: shown })} />
+    </p>
+  )
 }
 
 function Disclosure({ title, children }: { title: string; children: ReactNode }) {
@@ -168,7 +177,9 @@ function Group({ group, withCommon }: { group: HerbGroup; withCommon: boolean })
   if (!shown) return null
   return (
     <div className="fx-group">
-      <h5 className="fx-herb">{group.name}</h5>
+      <h5 className="fx-herb">
+        <Mixed text={group.name} />
+      </h5>
       {group.serious.length > 0 && (
         <>
           <p className="fx-sub fx-sub-serious">

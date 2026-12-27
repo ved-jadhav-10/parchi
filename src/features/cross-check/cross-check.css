@@ -1,4 +1,5 @@
 .xc { margin-block: var(--space-4) var(--space-2); padding: var(--space-3) var(--space-4) var(--space-4); border: 1.5px solid var(--color-ink); border-radius: var(--radius-sm); background: var(--color-panel); overflow-wrap: anywhere; }
+.xc .xc-skip { display: inline-block; margin-top: var(--space-1); padding-inline: 0; color: var(--color-accent-strong); }
 .xc h3 { margin: 0; font-size: var(--text-lg); line-height: var(--leading-lg); }
 .xc p { margin: var(--space-2) 0 0; }
 .xc-list { list-style: none; margin: 0; padding: 0; }
@@ -10,7 +11,7 @@
 .is-note h4 { color: var(--tier-inform); }
 .xc p.xc-items { font-size: var(--text-lg); line-height: var(--leading-lg); font-weight: 700; }
 .xc-finding > .xc-items:first-child { margin-top: 0; }
-.xc-items span { display: inline-block; }
+.xc-items > span { display: inline-block; }
 .xc p.xc-parts { margin-top: 0; color: var(--color-ink-muted); }
 .xc p.xc-advice { margin-top: var(--space-3); font-weight: 700; }
 .xc p.xc-quiet, .xc p.xc-credit { color: var(--color-ink-muted); }

@@ -1,4 +1,5 @@
-import { Fragment, useRef, type ReactNode } from 'react'
+import { Fragment, useEffect, useRef, useState, type ReactNode } from 'react'
+import type { Localized } from '../../shared/types'
 import { className, useI18n, type MessageKey } from '../../shared/i18n'
 import { Mark } from '../../shared/ui/Mark'
 import { Sources } from '../../shared/ui/Sources'
@@ -6,6 +7,7 @@ import { findingTexts } from './texts'
 import type { CrossCheckData } from './types'
 import { useCrossCheck } from './useCrossCheck'
 import { isShown, togetherView, type Gap, type ListedItem, type Shown, type TogetherView } from './view'
+import { Mixed } from '../../shared/ui/Mixed'
 import './cross-check.css'
 
 const DDINTER_URL = 'https://ddinter2.scbdd.com/'
@@ -26,9 +28,31 @@ function useNames(entries: ListedItem[], data: CrossCheckData) {
 }
 type Names = ReturnType<typeof useNames>
 
+/** The herb findings' advice, once for all of them. Where one asks about timing too, its wording covers the rest. */
+function herbAdvice(list: Shown[], data: CrossCheckData): Localized[] {
+  const all = list.flatMap((s) => (s.finding.code === 'herb_interaction' ? findingTexts(s.finding, data).advice : []))
+  return all.length ? [all.reduce((a, b) => (b.en.length > a.en.length ? b : a))] : []
+}
+
+function HerbAdvice({ advice }: { advice: Localized[] }) {
+  const { lang } = useI18n()
+  return advice.map((a) => (
+    <p key={a.en} className="xc-advice">
+      {a[lang]}
+    </p>
+  ))
+}
+
+/** To the start of the list itself; focus alone may leave a tall list where it is. */
+function goToList() {
+  const list = document.getElementById('slip-list')
+  list?.scrollIntoView()
+  list?.focus({ preventScroll: true })
+}
+
 function FindingBody({ shown: { finding, keys }, data, names }: { shown: Shown; data: CrossCheckData; names: Names }) {
   const { lang, t } = useI18n()
-  const { effects, advice } = findingTexts(finding, data)
+  const { effects } = findingTexts(finding, data)
   const parts = [...finding.herbs.map(names.herb), ...finding.ingredients.map(names.ingredient)]
   return (
     <>
@@ -36,15 +60,25 @@ function FindingBody({ shown: { finding, keys }, data, names }: { shown: Shown; 
         {names.items(keys).map((name, i) => (
           <Fragment key={i}>
             {i > 0 && ' + '}
-            <span>{name}</span>
+            <span>
+              <Mixed text={name} />
+            </span>
           </Fragment>
         ))}
       </p>
-      {finding.code !== 'duplicate_ingredient' && finding.code !== 'same_class' && <p className="xc-parts">{names.list(parts)}</p>}
+      {finding.code !== 'duplicate_ingredient' && finding.code !== 'same_class' && <p className="xc-parts">
+        <Mixed text={names.list(parts)} />
+      </p>}
 
-      {finding.code === 'duplicate_ingredient' && <p>{t('xcDuplicate', { ingredient: parts[0] })}</p>}
+      {finding.code === 'duplicate_ingredient' && (
+        <p>
+          <Mixed text={t('xcDuplicate', { ingredient: parts[0] })} />
+        </p>
+      )}
       {finding.code === 'same_class' && (
-        <p>{t('xcSameClass', { ingredients: names.list(parts), kind: className(lang, finding.classId) })}</p>
+        <p>
+          <Mixed text={t('xcSameClass', { ingredients: names.list(parts), kind: className(lang, finding.classId) })} />
+        </p>
       )}
       {finding.code === 'banned_combination' && (
         <>
@@ -53,15 +87,14 @@ function FindingBody({ shown: { finding, keys }, data, names }: { shown: Shown; 
         </>
       )}
       {effects.map((e) => (
-        <p key={e.en}>{e[lang]}</p>
+        <p key={e.en}>
+          <Mixed text={e[lang]} />
+        </p>
       ))}
       {finding.code === 'interaction' && finding.evidence === 'database' && (
         <p>{t(finding.severity === 'major' ? 'xcDatabaseMajor' : 'xcDatabaseModerate')}</p>
       )}
       {finding.code === 'interaction' && finding.classId && <p>{t('xcAlsoSameClass', { kind: className(lang, finding.classId) })}</p>}
-      {advice.map((a) => (
-        <p key={a.en}>{a[lang]}</p>
-      ))}
       {finding.evidence === 'limited' && <p className="xc-quiet">{t('xcLimited')}</p>}
       {finding.code === 'herb_interaction' && finding.smallAmountPossible && <p className="xc-quiet">{t('xcSmallAmount')}</p>}
       <Sources sources={finding.sources} />
@@ -104,7 +137,9 @@ function Gaps({ gaps, names, print }: { gaps: Gap[]; names: Names; print?: boole
   const list = (
     <ul className="xc-gaps">
       {gaps.map((g) => (
-        <li key={g.code}>{line(g)}</li>
+        <li key={g.code}>
+          <Mixed text={line(g)} />
+        </li>
       ))}
     </ul>
   )
@@ -137,6 +172,9 @@ function Result({ view, data, names, retry, print }: ResultProps) {
   const open = [...view.important, ...view.notes]
   const all = [...open, ...view.moderate]
   const alone = all.length > 0 && all.every((s) => s.keys.length === 1)
+  const openAdvice = herbAdvice(open, data)
+  // a fuller line already on show is not repeated, or followed by a shorter one, among the folded findings
+  const foldedAdvice = openAdvice.length ? herbAdvice(all, data).filter((a) => a.en.length > openAdvice[0].en.length) : herbAdvice(view.moderate, data)
   const moderate = (
     <>
       <ul className="xc-list">
@@ -147,6 +185,7 @@ function Result({ view, data, names, retry, print }: ResultProps) {
         ))}
       </ul>
       {open.length === 0 && <p className="xc-advice">{t('xcAdvice')}</p>}
+      <HerbAdvice advice={foldedAdvice} />
     </>
   )
   const moderateTitle = view.moderate.length === 1 ? t('xcModerateOne') : t('xcModerate', { count: view.moderate.length })
@@ -170,6 +209,7 @@ function Result({ view, data, names, retry, print }: ResultProps) {
       {view.status === 'nothing' && <p className="xc-status">{t('xcNothing')}</p>}
       {view.status === 'too_few' && <p className="xc-status">{t('xcTooFew')}</p>}
       {open.length > 0 && <p className="xc-advice">{t(alone ? 'xcAdviceOne' : 'xcAdvice')}</p>}
+      <HerbAdvice advice={openAdvice} />
       {view.moderate.length > 0 &&
         (print ? (
           <div className="xc-more">
@@ -182,8 +222,12 @@ function Result({ view, data, names, retry, print }: ResultProps) {
             {moderate}
           </details>
         ))}
-      {view.unconfirmed.length > 0 && <p className="xc-unchecked">{t('xcUnconfirmed', { names: names.items(view.unconfirmed).join(', ') })}</p>}
-      {view.unknown.length > 0 && <p className="xc-unchecked">{t('xcUnknown', { names: names.items(view.unknown).join(', ') })}</p>}
+      {view.unconfirmed.length > 0 && <p className="xc-unchecked">
+        <Mixed text={t('xcUnconfirmed', { names: names.items(view.unconfirmed).join(', ') })} />
+      </p>}
+      {view.unknown.length > 0 && <p className="xc-unchecked">
+        <Mixed text={t('xcUnknown', { names: names.items(view.unknown).join(', ') })} />
+      </p>}
       <Gaps gaps={view.gaps} names={names} print={print} />
       {view.usesDdi && (
         <p className="xc-credit">
@@ -237,6 +281,21 @@ export function CrossCheck({ entries }: { entries: ListedItem[] }) {
 
   const heading = useRef<HTMLHeadingElement>(null)
   const said = useRef('')
+  const section = useRef<HTMLElement>(null)
+  const [long, setLong] = useState(false)
+  useEffect(() => {
+    const part = section.current
+    if (!part) return setLong(false)
+    // most of a screen or more
+    const measure = () => setLong(part.offsetHeight > window.innerHeight * 0.75)
+    const watch = new ResizeObserver(measure)
+    watch.observe(part)
+    addEventListener('resize', measure)
+    return () => {
+      watch.disconnect()
+      removeEventListener('resize', measure)
+    }
+  }, [shown])
 
   // Short, and only different when the result is: a screen reader is not read the whole list.
   // While a check runs the last words stay, so an unchanged result is not read out again.
@@ -266,8 +325,13 @@ export function CrossCheck({ entries }: { entries: ListedItem[] }) {
         {announcement}
       </p>
       {shown && (
-        <section className="xc" aria-labelledby="xc-title" aria-busy={pending}>
+        <section ref={section} className="xc" aria-labelledby="xc-title" aria-busy={pending}>
           <h3 id="xc-title" ref={heading} tabIndex={-1}>{t('xcTitle')}</h3>
+          {long && (
+            <button type="button" className="btn btn-quiet xc-skip" onClick={goToList}>
+              {t('goToList')}
+            </button>
+          )}
           {pending && <p className="xc-status">{t('xcChecking')}</p>}
           {!pending && checked && !outcome && (
             <div className="xc-problem">

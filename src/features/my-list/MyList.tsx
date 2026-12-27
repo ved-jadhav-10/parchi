@@ -1,9 +1,10 @@
-import { useCallback, useEffect, useRef } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { useI18n } from '../../shared/i18n'
 import type { IdentifiedItem } from '../../shared/types'
 import { ayurvedicName } from '../composition'
 import { CrossCheck } from '../cross-check'
 import { ScanButton } from '../scan'
+import { Mixed } from '../../shared/ui/Mixed'
 import { getMatcher } from './client'
 import { Combobox } from './Combobox'
 import { describeChoice } from './describe'
@@ -29,6 +30,18 @@ export function MyList({ active }: { active: boolean }) {
   const announced = notice && entries.find((e) => e.key === notice.key)
   const undoButton = useRef<HTMLButtonElement>(null)
 
+  // A pasted or scanned list is announced once, when all of it has been looked up, not name by name.
+  const waiting = entries.filter((e) => !e.item && !e.saved).map((e) => e.key)
+  const [batch, setBatch] = useState<{ keys: number[]; seq: number | null }>({ keys: [], seq: null })
+  if (waiting.some((key) => !batch.keys.includes(key))) {
+    setBatch({ keys: [...(batch.seq === null ? batch.keys : []), ...waiting.filter((k) => batch.seq !== null || !batch.keys.includes(k))], seq: null })
+  } else if (!waiting.length && batch.keys.length && batch.seq === null && notice) {
+    setBatch({ ...batch, seq: notice.seq })
+  }
+  const added = entries.filter((e) => batch.keys.includes(e.key))
+  const several = batch.keys.length > 1 && batch.seq === notice?.seq
+  const unsure = added.filter((e) => e.item?.status !== 'sure').length
+
   // The control that was used has gone; put keyboard users somewhere sensible.
   useEffect(() => {
     if (!notice) return
@@ -53,7 +66,9 @@ export function MyList({ active }: { active: boolean }) {
 
   const undoRow = removed && (
     <li key="undo" className="undo">
-      <span>{t('removed', { name: nameOf(removed.entry) })}</span>
+      <span>
+        <Mixed text={t('removed', { name: nameOf(removed.entry) })} />
+      </span>
       <button ref={undoButton} type="button" className="btn" onClick={() => dispatch({ type: 'undo' })}>
         {t('undo')}
       </button>
@@ -114,7 +129,19 @@ export function MyList({ active }: { active: boolean }) {
           </div>
         )}
         <p className={notice?.type === 'duplicate' ? 'announce' : 'visually-hidden'} role="status">
-          {notice && notice.type !== 'removed' ? <span key={notice.seq}>{t(notice.type, { name: announced ? nameOf(announced) : notice.name })}</span> : ''}
+          {waiting.length || !notice || notice.type === 'removed' ? (
+            ''
+          ) : (
+            <span key={notice.seq}>
+              <Mixed
+                text={
+                  several
+                    ? t('addedMany', { count: added.length }) + (unsure ? ` ${t('addedToCheck', { count: unsure })}` : '')
+                    : t(notice.type, { name: announced ? nameOf(announced) : notice.name })
+                }
+              />
+            </span>
+          )}
         </p>
       </div>
 
@@ -141,7 +168,9 @@ export function MyList({ active }: { active: boolean }) {
               </ul>
             </div>
           ) : (
-            <ul className="items">{rows}</ul>
+            <ul id="slip-list" tabIndex={-1} aria-labelledby="slip-title" className="items">
+              {rows}
+            </ul>
           )}
         </div>
         <div className="slip-tear" aria-hidden="true" />
