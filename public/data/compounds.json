@@ -1,0 +1,7251 @@
+{
+ "schema": 1,
+ "source": {
+  "name": "PubChem",
+  "url": "https://pubchem.ncbi.nlm.nih.gov/",
+  "licence": "Public domain",
+  "fetched_on": "2026-12-27"
+ },
+ "compounds": {
+  "abacavir": {
+   "cid": 441300,
+   "formula": "C14H18N6O",
+   "weight": 286.33,
+   "kind": "compound"
+  },
+  "abemaciclib": {
+   "cid": 46220502,
+   "formula": "C27H32F2N8",
+   "weight": 506.6,
+   "kind": "compound"
+  },
+  "abiraterone": {
+   "cid": 132971,
+   "formula": "C24H31NO",
+   "weight": 349.5,
+   "kind": "compound"
+  },
+  "acamprosate": {
+   "cid": 71158,
+   "formula": "C5H11NO4S",
+   "weight": 181.21,
+   "kind": "compound"
+  },
+  "acarbose": {
+   "cid": 9811704,
+   "formula": "C25H43NO18",
+   "weight": 645.6,
+   "kind": "compound"
+  },
+  "acebrophylline": {
+   "cid": 176595,
+   "formula": "C22H28Br2N6O5",
+   "weight": 616.3,
+   "kind": "compound"
+  },
+  "aceclofenac": {
+   "cid": 71771,
+   "formula": "C16H13Cl2NO4",
+   "weight": 354.2,
+   "kind": "compound"
+  },
+  "acenocoumarol": {
+   "cid": 54676537,
+   "formula": "C19H15NO6",
+   "weight": 353.3,
+   "kind": "compound"
+  },
+  "acetazolamide": {
+   "cid": 1986,
+   "formula": "C4H6N4O3S2",
+   "weight": 222.3,
+   "kind": "compound"
+  },
+  "acetic_acid": {
+   "cid": 176,
+   "formula": "C2H4O2",
+   "weight": 60.05,
+   "kind": "compound"
+  },
+  "acetylcysteine": {
+   "cid": 12035,
+   "formula": "C5H9NO3S",
+   "weight": 163.2,
+   "kind": "compound"
+  },
+  "aciclovir": {
+   "cid": 135398513,
+   "formula": "C8H11N5O3",
+   "weight": 225.2,
+   "kind": "compound"
+  },
+  "acitretin": {
+   "cid": 5284513,
+   "formula": "C21H26O3",
+   "weight": 326.4,
+   "kind": "compound"
+  },
+  "acotiamide": {
+   "cid": 5282338,
+   "formula": "C21H30N4O5S",
+   "weight": 450.6,
+   "kind": "compound"
+  },
+  "adalimumab": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "adapalene": {
+   "cid": 60164,
+   "formula": "C28H28O3",
+   "weight": 412.5,
+   "kind": "compound"
+  },
+  "ademetionine": {
+   "cid": 34755,
+   "formula": "C15H22N6O5S",
+   "weight": 398.4,
+   "kind": "compound"
+  },
+  "adenosine": {
+   "cid": 60961,
+   "formula": "C10H13N5O4",
+   "weight": 267.24,
+   "kind": "compound"
+  },
+  "ado_trastuzumab_emtansine": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "adrenochrome_monosemicarbazone": {
+   "cid": 2557,
+   "formula": "C10H12N4O3",
+   "weight": 236.23,
+   "kind": "compound"
+  },
+  "afatinib_dimaleate": {
+   "cid": 15606394,
+   "formula": "C32H33ClFN5O11",
+   "weight": 718.1,
+   "kind": "compound"
+  },
+  "aflapin": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "aflibercept": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "agomelatine": {
+   "cid": 82148,
+   "formula": "C15H17NO2",
+   "weight": 243.3,
+   "kind": "compound"
+  },
+  "albendazole": {
+   "cid": 2082,
+   "formula": "C12H15N3O2S",
+   "weight": 265.33,
+   "kind": "compound"
+  },
+  "albumin": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "alcaftadine": {
+   "cid": 19371515,
+   "formula": "C19H21N3O",
+   "weight": 307.4,
+   "kind": "compound"
+  },
+  "alcohol": {
+   "cid": 702,
+   "formula": "C2H6O",
+   "weight": 46.07,
+   "kind": "compound"
+  },
+  "alendronic_acid": {
+   "cid": 2088,
+   "formula": "C4H13NO7P2",
+   "weight": 249.1,
+   "kind": "compound"
+  },
+  "alfacalcidol": {
+   "cid": 5282181,
+   "formula": "C27H44O2",
+   "weight": 400.6,
+   "kind": "compound"
+  },
+  "alfuzosin": {
+   "cid": 2092,
+   "formula": "C19H27N5O4",
+   "weight": 389.4,
+   "kind": "compound"
+  },
+  "alginic_acid": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "allantoin": {
+   "cid": 204,
+   "formula": "C4H6N4O3",
+   "weight": 158.12,
+   "kind": "compound"
+  },
+  "allium_cepa": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "allopurinol": {
+   "cid": 135401907,
+   "formula": "C5H4N4O",
+   "weight": 136.11,
+   "kind": "compound"
+  },
+  "allylestrenol": {
+   "cid": 235905,
+   "formula": "C21H32O",
+   "weight": 300.5,
+   "kind": "compound"
+  },
+  "almagate": {
+   "cid": 71749,
+   "formula": "CH11AlMg3O12",
+   "weight": 314.99,
+   "kind": "compound"
+  },
+  "aloe_vera": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "alogliptin": {
+   "cid": 11450633,
+   "formula": "C18H21N5O2",
+   "weight": 339.4,
+   "kind": "compound"
+  },
+  "alpha_beta_arteether": {
+   "kind": "mixture",
+   "reason": "Mixture of two or more related compounds"
+  },
+  "alpha_glycerylphosphorylcholine": {
+   "cid": 657272,
+   "formula": "C8H20NO6P",
+   "weight": 257.22,
+   "kind": "compound"
+  },
+  "alpha_ketoanalogue": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "alprazolam": {
+   "cid": 2118,
+   "formula": "C17H13ClN4",
+   "weight": 308.8,
+   "kind": "compound"
+  },
+  "alprostadil": {
+   "cid": 5280723,
+   "formula": "C20H34O5",
+   "weight": 354.5,
+   "kind": "compound"
+  },
+  "alteplase": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "aluminium_hydroxide": {
+   "cid": 10176082,
+   "formula": "AlH3O3",
+   "weight": 78.004,
+   "kind": "compound"
+  },
+  "amantadine": {
+   "cid": 2130,
+   "formula": "C10H17N",
+   "weight": 151.25,
+   "kind": "compound"
+  },
+  "ambrisentan": {
+   "cid": 6918493,
+   "formula": "C22H22N2O4",
+   "weight": 378.4,
+   "kind": "compound"
+  },
+  "ambroxol": {
+   "cid": 2132,
+   "formula": "C13H18Br2N2O",
+   "weight": 378.1,
+   "kind": "compound"
+  },
+  "amikacin": {
+   "cid": 37768,
+   "formula": "C22H43N5O13",
+   "weight": 585.6,
+   "kind": "compound"
+  },
+  "amiloride": {
+   "cid": 16231,
+   "formula": "C6H8ClN7O",
+   "weight": 229.63,
+   "kind": "compound"
+  },
+  "aminexil": {
+   "cid": 10197687,
+   "formula": "C4H6N4O",
+   "weight": 126.12,
+   "kind": "compound"
+  },
+  "amino_acids": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "aminobenzoic_acid": {
+   "cid": 978,
+   "formula": "C7H7NO2",
+   "weight": 137.14,
+   "kind": "compound"
+  },
+  "aminophylline": {
+   "cid": 9433,
+   "formula": "C16H24N10O4",
+   "weight": 420.43,
+   "kind": "compound"
+  },
+  "amiodarone": {
+   "cid": 2157,
+   "formula": "C25H29I2NO3",
+   "weight": 645.3,
+   "kind": "compound"
+  },
+  "amisulpride": {
+   "cid": 2159,
+   "formula": "C17H27N3O4S",
+   "weight": 369.5,
+   "kind": "compound"
+  },
+  "amitriptyline": {
+   "cid": 2160,
+   "formula": "C20H23N",
+   "weight": 277.4,
+   "kind": "compound"
+  },
+  "amlexanox": {
+   "cid": 2161,
+   "formula": "C16H14N2O4",
+   "weight": 298.29,
+   "kind": "compound"
+  },
+  "amlodipine": {
+   "cid": 2162,
+   "formula": "C20H25ClN2O5",
+   "weight": 408.9,
+   "kind": "compound"
+  },
+  "ammonium_chloride": {
+   "cid": 25517,
+   "formula": "ClH4N",
+   "weight": 53.49,
+   "kind": "compound"
+  },
+  "ammonium_lactate": {
+   "cid": 62358,
+   "formula": "C3H9NO3",
+   "weight": 107.11,
+   "kind": "compound"
+  },
+  "amorolfine": {
+   "cid": 54260,
+   "formula": "C21H35NO",
+   "weight": 317.5,
+   "kind": "compound"
+  },
+  "amoxapine": {
+   "cid": 2170,
+   "formula": "C17H16ClN3O",
+   "weight": 313.8,
+   "kind": "compound"
+  },
+  "amoxicillin": {
+   "cid": 33613,
+   "formula": "C16H19N3O5S",
+   "weight": 365.4,
+   "kind": "compound"
+  },
+  "amphotericin_b": {
+   "cid": 5280965,
+   "formula": "C47H73NO17",
+   "weight": 924.1,
+   "kind": "compound"
+  },
+  "ampicillin": {
+   "cid": 6249,
+   "formula": "C16H19N3O4S",
+   "weight": 349.4,
+   "kind": "compound"
+  },
+  "amylmetacresol": {
+   "cid": 14759,
+   "formula": "C12H18O",
+   "weight": 178.27,
+   "kind": "compound"
+  },
+  "anastrozole": {
+   "cid": 2187,
+   "formula": "C17H19N5",
+   "weight": 293.4,
+   "kind": "compound"
+  },
+  "anidulafungin": {
+   "cid": 166548,
+   "formula": "C58H73N7O17",
+   "weight": 1140.2,
+   "kind": "compound"
+  },
+  "anti_rh_d_immunoglobulin": {
+   "kind": "biologic",
+   "reason": "Immunoglobulin or antiserum (protein mixture)"
+  },
+  "antithymocyte_immunoglobulins": {
+   "kind": "biologic",
+   "reason": "Immunoglobulin or antiserum (protein mixture)"
+  },
+  "apixaban": {
+   "cid": 10182969,
+   "formula": "C25H25N5O4",
+   "weight": 459.5,
+   "kind": "compound"
+  },
+  "apremilast": {
+   "cid": 11561674,
+   "formula": "C22H24N2O7S",
+   "weight": 460.5,
+   "kind": "compound"
+  },
+  "aprepitant": {
+   "cid": 135413536,
+   "formula": "C23H21F7N4O3",
+   "weight": 534.4,
+   "kind": "compound"
+  },
+  "arformoterol": {
+   "cid": 3083544,
+   "formula": "C19H24N2O4",
+   "weight": 344.4,
+   "kind": "compound"
+  },
+  "aripiprazole": {
+   "cid": 60795,
+   "formula": "C23H27Cl2N3O2",
+   "weight": 448.4,
+   "kind": "compound"
+  },
+  "armodafinil": {
+   "cid": 9690109,
+   "formula": "C15H15NO2S",
+   "weight": 273.4,
+   "kind": "compound"
+  },
+  "arteether": {
+   "cid": 3000469,
+   "formula": "C17H28O5",
+   "weight": 312.4,
+   "kind": "compound"
+  },
+  "artemether": {
+   "cid": 68911,
+   "formula": "C16H26O5",
+   "weight": 298.37,
+   "kind": "compound"
+  },
+  "arterolane": {
+   "cid": 10475633,
+   "formula": "C22H36N2O4",
+   "weight": 392.5,
+   "kind": "compound"
+  },
+  "artesunate": {
+   "cid": 6917864,
+   "formula": "C19H28O8",
+   "weight": 384.4,
+   "kind": "compound"
+  },
+  "ascorbic_acid": {
+   "cid": 54670067,
+   "formula": "C6H8O6",
+   "weight": 176.12,
+   "kind": "compound"
+  },
+  "aspirin": {
+   "cid": 2244,
+   "formula": "C9H8O4",
+   "weight": 180.16,
+   "kind": "compound"
+  },
+  "astaxanthin": {
+   "cid": 5281224,
+   "formula": "C40H52O4",
+   "weight": 596.8,
+   "kind": "compound"
+  },
+  "astemizole": {
+   "cid": 2247,
+   "formula": "C28H31FN4O",
+   "weight": 458.6,
+   "kind": "compound"
+  },
+  "atenolol": {
+   "cid": 2249,
+   "formula": "C14H22N2O3",
+   "weight": 266.34,
+   "kind": "compound"
+  },
+  "atomoxetine": {
+   "cid": 54841,
+   "formula": "C17H21NO",
+   "weight": 255.35,
+   "kind": "compound"
+  },
+  "atorvastatin": {
+   "cid": 60823,
+   "formula": "C33H35FN2O5",
+   "weight": 558.6,
+   "kind": "compound"
+  },
+  "atracurium": {
+   "cid": 47319,
+   "formula": "C53H72N2O12+2",
+   "weight": 929.1,
+   "kind": "compound"
+  },
+  "atropine": {
+   "cid": 174174,
+   "formula": "C17H23NO3",
+   "weight": 289.4,
+   "kind": "compound"
+  },
+  "avanafil": {
+   "cid": 9869929,
+   "formula": "C23H26ClN7O3",
+   "weight": 483.9,
+   "kind": "compound"
+  },
+  "avibactam": {
+   "cid": 9835049,
+   "formula": "C7H11N3O6S",
+   "weight": 265.25,
+   "kind": "compound"
+  },
+  "azacitidine": {
+   "cid": 9444,
+   "formula": "C8H12N4O5",
+   "weight": 244.2,
+   "kind": "compound"
+  },
+  "azathioprine": {
+   "cid": 2265,
+   "formula": "C9H7N7O2S",
+   "weight": 277.27,
+   "kind": "compound"
+  },
+  "azelaic_acid": {
+   "cid": 2266,
+   "formula": "C9H16O4",
+   "weight": 188.22,
+   "kind": "compound"
+  },
+  "azelastine": {
+   "cid": 2267,
+   "formula": "C22H24ClN3O",
+   "weight": 381.9,
+   "kind": "compound"
+  },
+  "azelnidipine": {
+   "cid": 65948,
+   "formula": "C33H34N4O6",
+   "weight": 582.6,
+   "kind": "compound"
+  },
+  "azilsartan": {
+   "cid": 135415867,
+   "formula": "C25H20N4O5",
+   "weight": 456.4,
+   "kind": "compound"
+  },
+  "azithromycin": {
+   "cid": 447043,
+   "formula": "C38H72N2O12",
+   "weight": 749,
+   "kind": "compound"
+  },
+  "aztreonam": {
+   "cid": 5742832,
+   "formula": "C13H17N5O8S2",
+   "weight": 435.4,
+   "kind": "compound"
+  },
+  "bacillus_calmette_guerin_strain": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "bacillus_clausii": {
+   "kind": "biologic",
+   "reason": "Live microorganism or bacterial preparation"
+  },
+  "bacitracin": {
+   "kind": "mixture",
+   "reason": "Antibiotic made of several related compounds"
+  },
+  "baclofen": {
+   "cid": 2284,
+   "formula": "C10H12ClNO2",
+   "weight": 213.66,
+   "kind": "compound"
+  },
+  "bacterial_lysate": {
+   "kind": "biologic",
+   "reason": "Live microorganism or bacterial preparation"
+  },
+  "balofloxacin": {
+   "cid": 65958,
+   "formula": "C20H24FN3O4",
+   "weight": 389.4,
+   "kind": "compound"
+  },
+  "bambuterol": {
+   "cid": 54766,
+   "formula": "C18H29N3O5",
+   "weight": 367.4,
+   "kind": "compound"
+  },
+  "baricitinib": {
+   "cid": 44205240,
+   "formula": "C16H17N7O2S",
+   "weight": 371.4,
+   "kind": "compound"
+  },
+  "becaplermin": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "beclometasone": {
+   "cid": 20469,
+   "formula": "C22H29ClO5",
+   "weight": 408.9,
+   "kind": "compound"
+  },
+  "bemiparin": {
+   "kind": "mixture",
+   "reason": "Heparin-type mixture of polysaccharide chains"
+  },
+  "bempedoic_acid": {
+   "cid": 10472693,
+   "formula": "C19H36O5",
+   "weight": 344.5,
+   "kind": "compound"
+  },
+  "benazepril": {
+   "cid": 5362124,
+   "formula": "C24H28N2O5",
+   "weight": 424.5,
+   "kind": "compound"
+  },
+  "bendamustine": {
+   "cid": 65628,
+   "formula": "C16H21Cl2N3O2",
+   "weight": 358.3,
+   "kind": "compound"
+  },
+  "benfotiamine": {
+   "cid": 3032771,
+   "formula": "C19H23N4O6PS",
+   "weight": 466.4,
+   "kind": "compound"
+  },
+  "benidipine": {
+   "cid": 656668,
+   "formula": "C28H31N3O6",
+   "weight": 505.6,
+   "kind": "compound"
+  },
+  "benzathine_penicillin_g": {
+   "cid": 15232,
+   "formula": "C48H56N6O8S2",
+   "weight": 909.1,
+   "kind": "compound"
+  },
+  "benzocaine": {
+   "cid": 2337,
+   "formula": "C9H11NO2",
+   "weight": 165.19,
+   "kind": "compound"
+  },
+  "benzoic_acid": {
+   "cid": 243,
+   "formula": "C7H6O2",
+   "weight": 122.12,
+   "kind": "compound"
+  },
+  "benzoin": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "benzonatate": {
+   "cid": 7699,
+   "formula": "C30H53NO11",
+   "weight": 603.7,
+   "kind": "compound"
+  },
+  "benzoxonium_chloride": {
+   "cid": 29563,
+   "formula": "C23H42ClNO2",
+   "weight": 400,
+   "kind": "compound"
+  },
+  "benzoyl_peroxide": {
+   "cid": 7187,
+   "formula": "C14H10O4",
+   "weight": 242.23,
+   "kind": "compound"
+  },
+  "benzthiazide": {
+   "cid": 2343,
+   "formula": "C15H14ClN3O4S3",
+   "weight": 431.9,
+   "kind": "compound"
+  },
+  "benzydamine": {
+   "cid": 12555,
+   "formula": "C19H23N3O",
+   "weight": 309.4,
+   "kind": "compound"
+  },
+  "benzyl_nicotinate": {
+   "cid": 7191,
+   "formula": "C13H11NO2",
+   "weight": 213.23,
+   "kind": "compound"
+  },
+  "bepotastine": {
+   "cid": 164522,
+   "formula": "C21H25ClN2O3",
+   "weight": 388.9,
+   "kind": "compound"
+  },
+  "besifloxacin": {
+   "cid": 10178705,
+   "formula": "C19H21ClFN3O3",
+   "weight": 393.8,
+   "kind": "compound"
+  },
+  "beta_cyclodextrin": {
+   "cid": 444041,
+   "formula": "C42H70O35",
+   "weight": 1135,
+   "kind": "compound"
+  },
+  "betahistine": {
+   "cid": 2366,
+   "formula": "C8H12N2",
+   "weight": 136.19,
+   "kind": "compound"
+  },
+  "betamethasone": {
+   "cid": 9782,
+   "formula": "C22H29FO5",
+   "weight": 392.5,
+   "kind": "compound"
+  },
+  "betaxolol": {
+   "cid": 2369,
+   "formula": "C18H29NO3",
+   "weight": 307.4,
+   "kind": "compound"
+  },
+  "bethanechol": {
+   "cid": 2370,
+   "formula": "C7H17N2O2+",
+   "weight": 161.22,
+   "kind": "compound"
+  },
+  "bevacizumab": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "bicalutamide": {
+   "cid": 2375,
+   "formula": "C18H14F4N2O4S",
+   "weight": 430.4,
+   "kind": "compound"
+  },
+  "bifonazole": {
+   "cid": 2378,
+   "formula": "C22H18N2",
+   "weight": 310.4,
+   "kind": "compound"
+  },
+  "bilastine": {
+   "cid": 185460,
+   "formula": "C28H37N3O3",
+   "weight": 463.6,
+   "kind": "compound"
+  },
+  "bile_constituents": {
+   "kind": "mixture",
+   "reason": "Animal-derived extract or preparation"
+  },
+  "bimatoprost": {
+   "cid": 5311027,
+   "formula": "C25H37NO4",
+   "weight": 415.6,
+   "kind": "compound"
+  },
+  "biotin": {
+   "cid": 171548,
+   "formula": "C10H16N2O3S",
+   "weight": 244.31,
+   "kind": "compound"
+  },
+  "bisacodyl": {
+   "cid": 2391,
+   "formula": "C22H19NO4",
+   "weight": 361.4,
+   "kind": "compound"
+  },
+  "bismuth_subcitrate": {
+   "cid": 10101269,
+   "formula": "C12H10BiK3O14",
+   "weight": 704.47,
+   "kind": "compound"
+  },
+  "bisoprolol": {
+   "cid": 2405,
+   "formula": "C18H31NO4",
+   "weight": 325.4,
+   "kind": "compound"
+  },
+  "bleomycin": {
+   "kind": "mixture",
+   "reason": "Antibiotic made of several related compounds"
+  },
+  "blonanserin": {
+   "cid": 125564,
+   "formula": "C23H30FN3",
+   "weight": 367.5,
+   "kind": "compound"
+  },
+  "boric_acid": {
+   "cid": 7628,
+   "formula": "BH3O3",
+   "weight": 61.84,
+   "kind": "compound"
+  },
+  "bortezomib": {
+   "cid": 387447,
+   "formula": "C19H25BN4O4",
+   "weight": 384.2,
+   "kind": "compound"
+  },
+  "bosentan": {
+   "cid": 104865,
+   "formula": "C27H29N5O6S",
+   "weight": 551.6,
+   "kind": "compound"
+  },
+  "brimonidine": {
+   "cid": 2435,
+   "formula": "C11H10BrN5",
+   "weight": 292.13,
+   "kind": "compound"
+  },
+  "brinzolamide": {
+   "cid": 68844,
+   "formula": "C12H21N3O5S3",
+   "weight": 383.5,
+   "kind": "compound"
+  },
+  "brivaracetam": {
+   "cid": 9837243,
+   "formula": "C11H20N2O2",
+   "weight": 212.29,
+   "kind": "compound"
+  },
+  "bromelain": {
+   "kind": "biologic",
+   "reason": "Enzyme (protein)"
+  },
+  "bromfenac": {
+   "cid": 60726,
+   "formula": "C15H12BrNO3",
+   "weight": 334.16,
+   "kind": "compound"
+  },
+  "bromhexine": {
+   "cid": 2442,
+   "formula": "C14H20Br2N2",
+   "weight": 376.13,
+   "kind": "compound"
+  },
+  "bromocriptine": {
+   "cid": 31101,
+   "formula": "C32H40BrN5O5",
+   "weight": 654.6,
+   "kind": "compound"
+  },
+  "buclizine": {
+   "cid": 6729,
+   "formula": "C28H33ClN2",
+   "weight": 433,
+   "kind": "compound"
+  },
+  "budesonide": {
+   "cid": 5281004,
+   "formula": "C25H34O6",
+   "weight": 430.5,
+   "kind": "compound"
+  },
+  "bupivacaine": {
+   "cid": 2474,
+   "formula": "C18H28N2O",
+   "weight": 288.4,
+   "kind": "compound"
+  },
+  "buprenorphine": {
+   "cid": 644073,
+   "formula": "C29H41NO4",
+   "weight": 467.6,
+   "kind": "compound"
+  },
+  "bupropion": {
+   "cid": 444,
+   "formula": "C13H18ClNO",
+   "weight": 239.74,
+   "kind": "compound"
+  },
+  "buserelin": {
+   "cid": 50225,
+   "formula": "C60H86N16O13",
+   "weight": 1239.4,
+   "kind": "compound"
+  },
+  "buspirone": {
+   "cid": 2477,
+   "formula": "C21H31N5O2",
+   "weight": 385.5,
+   "kind": "compound"
+  },
+  "butenafine": {
+   "cid": 2484,
+   "formula": "C23H27N",
+   "weight": 317.5,
+   "kind": "compound"
+  },
+  "butorphanol": {
+   "cid": 5361092,
+   "formula": "C21H29NO2",
+   "weight": 327.5,
+   "kind": "compound"
+  },
+  "butyl_alcohol": {
+   "cid": 263,
+   "formula": "C4H10O",
+   "weight": 74.12,
+   "kind": "compound"
+  },
+  "butylscopolamine": {
+   "cid": 6852391,
+   "formula": "C21H30BrNO4",
+   "weight": 440.4,
+   "kind": "compound"
+  },
+  "cabazitaxel": {
+   "cid": 9854073,
+   "formula": "C45H57NO14",
+   "weight": 835.9,
+   "kind": "compound"
+  },
+  "cabergoline": {
+   "cid": 54746,
+   "formula": "C26H37N5O2",
+   "weight": 451.6,
+   "kind": "compound"
+  },
+  "cadexomer_iodine": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "caffeine": {
+   "cid": 2519,
+   "formula": "C8H10N4O2",
+   "weight": 194.19,
+   "kind": "compound"
+  },
+  "calamine": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "calcipotriol": {
+   "cid": 5288783,
+   "formula": "C27H40O3",
+   "weight": 412.6,
+   "kind": "compound"
+  },
+  "calcitonin": {
+   "kind": "biologic",
+   "reason": "Peptide hormone whose source species, and so formula, is not stated"
+  },
+  "calcitriol": {
+   "cid": 5280453,
+   "formula": "C27H44O3",
+   "weight": 416.6,
+   "kind": "compound"
+  },
+  "calcium": {
+   "cid": 5460341,
+   "formula": "Ca",
+   "weight": 40.08,
+   "kind": "compound"
+  },
+  "calcium_acetate": {
+   "cid": 6116,
+   "formula": "C4H6CaO4",
+   "weight": 158.17,
+   "kind": "compound"
+  },
+  "calcium_carbonate": {
+   "cid": 10112,
+   "formula": "CCaO3",
+   "weight": 100.09,
+   "kind": "compound"
+  },
+  "calcium_chloride": {
+   "cid": 5284359,
+   "formula": "CaCl2",
+   "weight": 110.98,
+   "kind": "compound"
+  },
+  "calcium_citrate": {
+   "cid": 13136,
+   "formula": "C12H10Ca3O14",
+   "weight": 498.4,
+   "kind": "compound"
+  },
+  "calcium_citrate_malate": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "calcium_dobesilate": {
+   "cid": 29963,
+   "formula": "C12H10CaO10S2",
+   "weight": 418.4,
+   "kind": "compound"
+  },
+  "calcium_gluconate": {
+   "cid": 9290,
+   "formula": "C12H22CaO14",
+   "weight": 430.37,
+   "kind": "compound"
+  },
+  "calcium_lactobionate": {
+   "cid": 11954336,
+   "formula": "C24H46CaO26",
+   "weight": 790.7,
+   "kind": "compound"
+  },
+  "calcium_leucovorin": {
+   "cid": 135403647,
+   "formula": "C20H21CaN7O7",
+   "weight": 511.5,
+   "kind": "compound"
+  },
+  "calcium_phosphate": {
+   "kind": "mixture",
+   "reason": "Group name that covers several different compounds"
+  },
+  "calcium_polystyrene_sulfonate": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "camphor": {
+   "cid": 2537,
+   "formula": "C10H16O",
+   "weight": 152.23,
+   "kind": "compound"
+  },
+  "camylofin": {
+   "cid": 5902,
+   "formula": "C19H32N2O2",
+   "weight": 320.5,
+   "kind": "compound"
+  },
+  "canagliflozin": {
+   "cid": 24812758,
+   "formula": "C24H25FO5S",
+   "weight": 444.5,
+   "kind": "compound"
+  },
+  "capecitabine": {
+   "cid": 60953,
+   "formula": "C15H22FN3O6",
+   "weight": 359.35,
+   "kind": "compound"
+  },
+  "capsaicin_based_rubefacients": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "carbamazepine": {
+   "cid": 2554,
+   "formula": "C15H12N2O",
+   "weight": 236.27,
+   "kind": "compound"
+  },
+  "carbazochrome": {
+   "cid": 2557,
+   "formula": "C10H12N4O3",
+   "weight": 236.23,
+   "kind": "compound"
+  },
+  "carbetocin": {
+   "cid": 16681432,
+   "formula": "C45H69N11O12S",
+   "weight": 988.2,
+   "kind": "compound"
+  },
+  "carbidopa": {
+   "cid": 34359,
+   "formula": "C10H14N2O4",
+   "weight": 226.23,
+   "kind": "compound"
+  },
+  "carbimazole": {
+   "cid": 31072,
+   "formula": "C7H10N2O2S",
+   "weight": 186.23,
+   "kind": "compound"
+  },
+  "carbomer": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "carboplatin": {
+   "cid": 426756,
+   "formula": "C6H12N2O4Pt",
+   "weight": 371.25,
+   "kind": "compound"
+  },
+  "carboprost": {
+   "cid": 5281075,
+   "formula": "C21H36O5",
+   "weight": 368.5,
+   "kind": "compound"
+  },
+  "carboxymethylcellulose": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "carfilzomib": {
+   "cid": 11556711,
+   "formula": "C40H57N5O7",
+   "weight": 719.9,
+   "kind": "compound"
+  },
+  "cariprazine": {
+   "cid": 11154555,
+   "formula": "C21H32Cl2N4O",
+   "weight": 427.4,
+   "kind": "compound"
+  },
+  "carisoprodol": {
+   "cid": 2576,
+   "formula": "C12H24N2O4",
+   "weight": 260.33,
+   "kind": "compound"
+  },
+  "caroverine": {
+   "cid": 65709,
+   "formula": "C22H27N3O2",
+   "weight": 365.5,
+   "kind": "compound"
+  },
+  "carvedilol": {
+   "cid": 2585,
+   "formula": "C24H26N2O4",
+   "weight": 406.5,
+   "kind": "compound"
+  },
+  "caspofungin": {
+   "cid": 16119814,
+   "formula": "C52H88N10O15",
+   "weight": 1093.3,
+   "kind": "compound"
+  },
+  "cefaclor": {
+   "cid": 51039,
+   "formula": "C15H14ClN3O4S",
+   "weight": 367.8,
+   "kind": "compound"
+  },
+  "cefadroxil": {
+   "cid": 47965,
+   "formula": "C16H17N3O5S",
+   "weight": 363.4,
+   "kind": "compound"
+  },
+  "cefalexin": {
+   "cid": 27447,
+   "formula": "C16H17N3O4S",
+   "weight": 347.4,
+   "kind": "compound"
+  },
+  "cefdinir": {
+   "cid": 6915944,
+   "formula": "C14H13N5O5S2",
+   "weight": 395.4,
+   "kind": "compound"
+  },
+  "cefditoren": {
+   "cid": 9870843,
+   "formula": "C19H18N6O5S3",
+   "weight": 506.6,
+   "kind": "compound"
+  },
+  "cefepime": {
+   "cid": 5479537,
+   "formula": "C19H24N6O5S2",
+   "weight": 480.6,
+   "kind": "compound"
+  },
+  "cefetamet": {
+   "cid": 5487888,
+   "formula": "C14H15N5O5S2",
+   "weight": 397.4,
+   "kind": "compound"
+  },
+  "cefixime": {
+   "cid": 5362065,
+   "formula": "C16H15N5O7S2",
+   "weight": 453.5,
+   "kind": "compound"
+  },
+  "cefoperazone": {
+   "cid": 44187,
+   "formula": "C25H27N9O8S2",
+   "weight": 645.7,
+   "kind": "compound"
+  },
+  "cefotaxime": {
+   "cid": 5742673,
+   "formula": "C16H17N5O7S2",
+   "weight": 455.5,
+   "kind": "compound"
+  },
+  "cefpodoxime": {
+   "cid": 6335986,
+   "formula": "C15H17N5O6S2",
+   "weight": 427.5,
+   "kind": "compound"
+  },
+  "cefprozil": {
+   "cid": 62977,
+   "formula": "C18H19N3O5S",
+   "weight": 389.4,
+   "kind": "compound"
+  },
+  "ceftazidime": {
+   "cid": 5481173,
+   "formula": "C22H22N6O7S2",
+   "weight": 546.6,
+   "kind": "compound"
+  },
+  "ceftizoxime": {
+   "cid": 6533629,
+   "formula": "C13H13N5O5S2",
+   "weight": 383.4,
+   "kind": "compound"
+  },
+  "ceftriaxone": {
+   "cid": 5479530,
+   "formula": "C18H18N8O7S3",
+   "weight": 554.6,
+   "kind": "compound"
+  },
+  "cefuroxime": {
+   "cid": 5479529,
+   "formula": "C16H16N4O8S",
+   "weight": 424.4,
+   "kind": "compound"
+  },
+  "celecoxib": {
+   "cid": 2662,
+   "formula": "C17H14F3N3O2S",
+   "weight": 381.4,
+   "kind": "compound"
+  },
+  "centbucridine": {
+   "cid": 135328,
+   "formula": "C17H22N2",
+   "weight": 254.37,
+   "kind": "compound"
+  },
+  "centchroman": {
+   "cid": 35805,
+   "formula": "C30H35NO3",
+   "weight": 457.6,
+   "kind": "compound"
+  },
+  "cerebroprotein_hydrolysate": {
+   "kind": "mixture",
+   "reason": "Animal-derived extract or preparation"
+  },
+  "cetilistat": {
+   "cid": 9952916,
+   "formula": "C25H39NO3",
+   "weight": 401.6,
+   "kind": "compound"
+  },
+  "cetirizine": {
+   "cid": 2678,
+   "formula": "C21H25ClN2O3",
+   "weight": 388.9,
+   "kind": "compound"
+  },
+  "cetrimide": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "cetrorelix": {
+   "cid": 25074887,
+   "formula": "C70H92ClN17O14",
+   "weight": 1431,
+   "kind": "compound"
+  },
+  "cetyl_alcohol": {
+   "cid": 2682,
+   "formula": "C16H34O",
+   "weight": 242.44,
+   "kind": "compound"
+  },
+  "chloramphenicol": {
+   "cid": 5959,
+   "formula": "C11H12Cl2N2O5",
+   "weight": 323.13,
+   "kind": "compound"
+  },
+  "chlorbutol": {
+   "cid": 5977,
+   "formula": "C4H7Cl3O",
+   "weight": 177.45,
+   "kind": "compound"
+  },
+  "chlordiazepoxide": {
+   "cid": 2712,
+   "formula": "C16H14ClN3O",
+   "weight": 299.75,
+   "kind": "compound"
+  },
+  "chlorhexidine": {
+   "cid": 9552079,
+   "formula": "C22H30Cl2N10",
+   "weight": 505.4,
+   "kind": "compound"
+  },
+  "chlorocresol": {
+   "cid": 1732,
+   "formula": "C7H7ClO",
+   "weight": 142.58,
+   "kind": "compound"
+  },
+  "chloroquine": {
+   "cid": 2719,
+   "formula": "C18H26ClN3",
+   "weight": 319.9,
+   "kind": "compound"
+  },
+  "chlorphenamine": {
+   "cid": 2725,
+   "formula": "C16H19ClN2",
+   "weight": 274.79,
+   "kind": "compound"
+  },
+  "chlorpromazine": {
+   "cid": 2726,
+   "formula": "C17H19ClN2S",
+   "weight": 318.9,
+   "kind": "compound"
+  },
+  "chlortalidone": {
+   "cid": 2732,
+   "formula": "C14H11ClN2O4S",
+   "weight": 338.8,
+   "kind": "compound"
+  },
+  "chlorzoxazone": {
+   "cid": 2733,
+   "formula": "C7H4ClNO2",
+   "weight": 169.56,
+   "kind": "compound"
+  },
+  "cholestyramine": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "choline_fenofibrate": {
+   "cid": 11350701,
+   "formula": "C22H28ClNO5",
+   "weight": 421.9,
+   "kind": "compound"
+  },
+  "choline_salicylate": {
+   "cid": 54686350,
+   "formula": "C12H19NO4",
+   "weight": 241.28,
+   "kind": "compound"
+  },
+  "choline_theophyllinate": {
+   "cid": 656652,
+   "formula": "C12H21N5O3",
+   "weight": 283.33,
+   "kind": "compound"
+  },
+  "chondroitin_sulfate": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "chorionic_gonadotrophin": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "chromium": {
+   "cid": 23976,
+   "formula": "Cr",
+   "weight": 51.996,
+   "kind": "compound"
+  },
+  "chromium_picolinate": {
+   "cid": 151932,
+   "formula": "C18H12CrN3O6",
+   "weight": 418.3,
+   "kind": "compound"
+  },
+  "ciclesonide": {
+   "cid": 6918155,
+   "formula": "C32H44O7",
+   "weight": 540.7,
+   "kind": "compound"
+  },
+  "ciclopirox": {
+   "cid": 2749,
+   "formula": "C12H17NO2",
+   "weight": 207.27,
+   "kind": "compound"
+  },
+  "ciclosporin": {
+   "cid": 5284373,
+   "formula": "C62H111N11O12",
+   "weight": 1202.6,
+   "kind": "compound"
+  },
+  "cilastatin": {
+   "cid": 6435415,
+   "formula": "C16H26N2O5S",
+   "weight": 358.5,
+   "kind": "compound"
+  },
+  "cilnidipine": {
+   "cid": 5282138,
+   "formula": "C27H28N2O7",
+   "weight": 492.5,
+   "kind": "compound"
+  },
+  "cilostazol": {
+   "cid": 2754,
+   "formula": "C20H27N5O2",
+   "weight": 369.5,
+   "kind": "compound"
+  },
+  "cinacalcet": {
+   "cid": 156419,
+   "formula": "C22H22F3N",
+   "weight": 357.4,
+   "kind": "compound"
+  },
+  "cinitapride": {
+   "cid": 68867,
+   "formula": "C21H30N4O4",
+   "weight": 402.5,
+   "kind": "compound"
+  },
+  "cinnarizine": {
+   "cid": 1547484,
+   "formula": "C26H28N2",
+   "weight": 368.5,
+   "kind": "compound"
+  },
+  "ciprofloxacin": {
+   "cid": 2764,
+   "formula": "C17H18FN3O3",
+   "weight": 331.34,
+   "kind": "compound"
+  },
+  "cisapride": {
+   "cid": 6917698,
+   "formula": "C23H29ClFN3O4",
+   "weight": 465.9,
+   "kind": "compound"
+  },
+  "cisplatin": {
+   "cid": 5702198,
+   "formula": "Cl2H6N2Pt",
+   "weight": 300.05,
+   "kind": "compound"
+  },
+  "citicoline": {
+   "cid": 13804,
+   "formula": "C14H26N4O11P2",
+   "weight": 488.32,
+   "kind": "compound"
+  },
+  "citric_acid": {
+   "cid": 311,
+   "formula": "C6H8O7",
+   "weight": 192.12,
+   "kind": "compound"
+  },
+  "citrus_bioflavonoid": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "clarithromycin": {
+   "cid": 84029,
+   "formula": "C38H69NO13",
+   "weight": 748,
+   "kind": "compound"
+  },
+  "clavulanic_acid": {
+   "cid": 5280980,
+   "formula": "C8H9NO5",
+   "weight": 199.16,
+   "kind": "compound"
+  },
+  "clidinium": {
+   "cid": 2784,
+   "formula": "C22H26NO3+",
+   "weight": 352.4,
+   "kind": "compound"
+  },
+  "climbazole": {
+   "cid": 37907,
+   "formula": "C15H17ClN2O2",
+   "weight": 292.76,
+   "kind": "compound"
+  },
+  "clindamycin": {
+   "cid": 446598,
+   "formula": "C18H33ClN2O5S",
+   "weight": 425,
+   "kind": "compound"
+  },
+  "clioquinol": {
+   "cid": 2788,
+   "formula": "C9H5ClINO",
+   "weight": 305.5,
+   "kind": "compound"
+  },
+  "clobazam": {
+   "cid": 2789,
+   "formula": "C16H13ClN2O2",
+   "weight": 300.74,
+   "kind": "compound"
+  },
+  "clobetasol": {
+   "cid": 5311051,
+   "formula": "C22H28ClFO4",
+   "weight": 410.9,
+   "kind": "compound"
+  },
+  "clobetasone": {
+   "cid": 71387,
+   "formula": "C22H26ClFO4",
+   "weight": 408.9,
+   "kind": "compound"
+  },
+  "clofazimine": {
+   "cid": 2794,
+   "formula": "C27H22Cl2N4",
+   "weight": 473.4,
+   "kind": "compound"
+  },
+  "clomifene": {
+   "cid": 2800,
+   "formula": "C26H28ClNO",
+   "weight": 406,
+   "kind": "compound"
+  },
+  "clomipramine": {
+   "cid": 2801,
+   "formula": "C19H23ClN2",
+   "weight": 314.9,
+   "kind": "compound"
+  },
+  "clonazepam": {
+   "cid": 2802,
+   "formula": "C15H10ClN3O3",
+   "weight": 315.71,
+   "kind": "compound"
+  },
+  "clonidine": {
+   "cid": 2803,
+   "formula": "C9H9Cl2N3",
+   "weight": 230.09,
+   "kind": "compound"
+  },
+  "clopidogrel": {
+   "cid": 60606,
+   "formula": "C16H16ClNO2S",
+   "weight": 321.8,
+   "kind": "compound"
+  },
+  "clotrimazole": {
+   "cid": 2812,
+   "formula": "C22H17ClN2",
+   "weight": 344.8,
+   "kind": "compound"
+  },
+  "cloxacillin": {
+   "cid": 6098,
+   "formula": "C19H18ClN3O5S",
+   "weight": 435.9,
+   "kind": "compound"
+  },
+  "clozapine": {
+   "cid": 135398737,
+   "formula": "C18H19ClN4",
+   "weight": 326.8,
+   "kind": "compound"
+  },
+  "co_trimoxazole": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "coal_tar": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "codeine": {
+   "cid": 5284371,
+   "formula": "C18H21NO3",
+   "weight": 299.4,
+   "kind": "compound"
+  },
+  "codergocrine": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "coenzyme_q10": {
+   "cid": 5281915,
+   "formula": "C59H90O4",
+   "weight": 863.3,
+   "kind": "compound"
+  },
+  "colchicine": {
+   "cid": 6167,
+   "formula": "C22H25NO6",
+   "weight": 399.4,
+   "kind": "compound"
+  },
+  "colecalciferol": {
+   "cid": 5280795,
+   "formula": "C27H44O",
+   "weight": 384.6,
+   "kind": "compound"
+  },
+  "colistimethate": {
+   "kind": "mixture",
+   "reason": "Antibiotic made of several related compounds"
+  },
+  "colistin": {
+   "kind": "mixture",
+   "reason": "Antibiotic made of several related compounds"
+  },
+  "collagen_peptide": {
+   "kind": "mixture",
+   "reason": "Animal-derived extract or preparation"
+  },
+  "colostrum": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "conjugated_estrogens": {
+   "kind": "mixture",
+   "reason": "Mixture of two or more related compounds"
+  },
+  "copper": {
+   "cid": 23978,
+   "formula": "Cu",
+   "weight": 63.55,
+   "kind": "compound"
+  },
+  "crotamiton": {
+   "cid": 2883,
+   "formula": "C13H17NO",
+   "weight": 203.28,
+   "kind": "compound"
+  },
+  "cyanocobalamin": {
+   "cid": 166596686,
+   "formula": "C63H88CoN14O14P",
+   "weight": 1355.4,
+   "kind": "compound"
+  },
+  "cyclobenzaprine": {
+   "cid": 2895,
+   "formula": "C20H21N",
+   "weight": 275.4,
+   "kind": "compound"
+  },
+  "cyclopentolate": {
+   "cid": 2905,
+   "formula": "C17H25NO3",
+   "weight": 291.4,
+   "kind": "compound"
+  },
+  "cyclophosphamide": {
+   "cid": 2907,
+   "formula": "C7H15Cl2N2O2P",
+   "weight": 261.08,
+   "kind": "compound"
+  },
+  "cyproheptadine": {
+   "cid": 2913,
+   "formula": "C21H21N",
+   "weight": 287.4,
+   "kind": "compound"
+  },
+  "cyproterone": {
+   "cid": 5284537,
+   "formula": "C22H27ClO3",
+   "weight": 374.9,
+   "kind": "compound"
+  },
+  "d_chiro_inositol": {
+   "cid": 892,
+   "formula": "C6H12O6",
+   "weight": 180.16,
+   "kind": "compound"
+  },
+  "dabigatran_etexilate": {
+   "cid": 135565674,
+   "formula": "C34H41N7O5",
+   "weight": 627.7,
+   "kind": "compound"
+  },
+  "daclatasvir": {
+   "cid": 25154714,
+   "formula": "C40H50N8O6",
+   "weight": 738.9,
+   "kind": "compound"
+  },
+  "dalfampridine": {
+   "cid": 1727,
+   "formula": "C5H6N2",
+   "weight": 94.11,
+   "kind": "compound"
+  },
+  "dalteparin": {
+   "kind": "mixture",
+   "reason": "Heparin-type mixture of polysaccharide chains"
+  },
+  "danazol": {
+   "cid": 28417,
+   "formula": "C22H27NO2",
+   "weight": 337.5,
+   "kind": "compound"
+  },
+  "dapagliflozin": {
+   "cid": 9887712,
+   "formula": "C21H25ClO6",
+   "weight": 408.9,
+   "kind": "compound"
+  },
+  "dapoxetine": {
+   "cid": 71353,
+   "formula": "C21H23NO",
+   "weight": 305.4,
+   "kind": "compound"
+  },
+  "dapsone": {
+   "cid": 2955,
+   "formula": "C12H12N2O2S",
+   "weight": 248.3,
+   "kind": "compound"
+  },
+  "daratumumab": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "darbepoetin_alfa": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "darifenacin": {
+   "cid": 444031,
+   "formula": "C28H30N2O2",
+   "weight": 426.5,
+   "kind": "compound"
+  },
+  "deca_peptide": {
+   "kind": "not_found",
+   "reason": "Name does not say which peptide this is"
+  },
+  "decitabine": {
+   "cid": 451668,
+   "formula": "C8H12N4O4",
+   "weight": 228.21,
+   "kind": "compound"
+  },
+  "deferasirox": {
+   "cid": 214348,
+   "formula": "C21H15N3O4",
+   "weight": 373.4,
+   "kind": "compound"
+  },
+  "deferiprone": {
+   "cid": 2972,
+   "formula": "C7H9NO2",
+   "weight": 139.15,
+   "kind": "compound"
+  },
+  "deferoxamine": {
+   "cid": 2973,
+   "formula": "C25H48N6O8",
+   "weight": 560.7,
+   "kind": "compound"
+  },
+  "deflazacort": {
+   "cid": 189821,
+   "formula": "C25H31NO6",
+   "weight": 441.5,
+   "kind": "compound"
+  },
+  "degarelix": {
+   "cid": 16136245,
+   "formula": "C82H103ClN18O16",
+   "weight": 1632.3,
+   "kind": "compound"
+  },
+  "dehydroepiandrosterone": {
+   "cid": 5881,
+   "formula": "C19H28O2",
+   "weight": 288.4,
+   "kind": "compound"
+  },
+  "denosumab": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "desidustat": {
+   "cid": 75593290,
+   "formula": "C16H16N2O6",
+   "weight": 332.31,
+   "kind": "compound"
+  },
+  "desloratadine": {
+   "cid": 124087,
+   "formula": "C19H19ClN2",
+   "weight": 310.8,
+   "kind": "compound"
+  },
+  "desmopressin": {
+   "cid": 5311065,
+   "formula": "C46H64N14O12S2",
+   "weight": 1069.2,
+   "kind": "compound"
+  },
+  "desogestrel": {
+   "cid": 40973,
+   "formula": "C22H30O",
+   "weight": 310.5,
+   "kind": "compound"
+  },
+  "desonide": {
+   "cid": 5311066,
+   "formula": "C24H32O6",
+   "weight": 416.5,
+   "kind": "compound"
+  },
+  "desoximetasone": {
+   "cid": 5311067,
+   "formula": "C22H29FO4",
+   "weight": 376.5,
+   "kind": "compound"
+  },
+  "desvenlafaxine": {
+   "cid": 125017,
+   "formula": "C16H25NO2",
+   "weight": 263.37,
+   "kind": "compound"
+  },
+  "dexamethasone": {
+   "cid": 5743,
+   "formula": "C22H29FO5",
+   "weight": 392.5,
+   "kind": "compound"
+  },
+  "dexamethasone_intravitreal_implant": {
+   "cid": 5743,
+   "formula": "C22H29FO5",
+   "weight": 392.5,
+   "kind": "compound"
+  },
+  "dexchlorphenamine": {
+   "cid": 33036,
+   "formula": "C16H19ClN2",
+   "weight": 274.79,
+   "kind": "compound"
+  },
+  "dexketoprofen": {
+   "cid": 667550,
+   "formula": "C16H14O3",
+   "weight": 254.28,
+   "kind": "compound"
+  },
+  "dexlansoprazole": {
+   "cid": 9578005,
+   "formula": "C16H14F3N3O2S",
+   "weight": 369.4,
+   "kind": "compound"
+  },
+  "dexmedetomidine": {
+   "cid": 5311068,
+   "formula": "C13H16N2",
+   "weight": 200.28,
+   "kind": "compound"
+  },
+  "dexpanthenol": {
+   "cid": 131204,
+   "formula": "C9H19NO4",
+   "weight": 205.25,
+   "kind": "compound"
+  },
+  "dextran_70": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "dextromethorphan": {
+   "cid": 5360696,
+   "formula": "C18H25NO",
+   "weight": 271.4,
+   "kind": "compound"
+  },
+  "dextropropoxyphene": {
+   "cid": 10100,
+   "formula": "C22H29NO2",
+   "weight": 339.5,
+   "kind": "compound"
+  },
+  "dextrose": {
+   "cid": 5793,
+   "formula": "C6H12O6",
+   "weight": 180.16,
+   "kind": "compound"
+  },
+  "di_iodohydroxyquinoline": {
+   "cid": 3728,
+   "formula": "C9H5I2NO",
+   "weight": 396.95,
+   "kind": "compound"
+  },
+  "diacerein": {
+   "cid": 26248,
+   "formula": "C19H12O8",
+   "weight": 368.3,
+   "kind": "compound"
+  },
+  "diastase": {
+   "kind": "biologic",
+   "reason": "Enzyme (protein)"
+  },
+  "diatrizoic_acid": {
+   "cid": 2140,
+   "formula": "C11H9I3N2O4",
+   "weight": 613.91,
+   "kind": "compound"
+  },
+  "diazepam": {
+   "cid": 3016,
+   "formula": "C16H13ClN2O",
+   "weight": 284.74,
+   "kind": "compound"
+  },
+  "diazoxide": {
+   "cid": 3019,
+   "formula": "C8H7ClN2O2S",
+   "weight": 230.67,
+   "kind": "compound"
+  },
+  "dibucaine": {
+   "cid": 3025,
+   "formula": "C20H29N3O2",
+   "weight": 343.5,
+   "kind": "compound"
+  },
+  "diclofenac": {
+   "cid": 3033,
+   "formula": "C14H11Cl2NO2",
+   "weight": 296.1,
+   "kind": "compound"
+  },
+  "dicloxacillin": {
+   "cid": 18381,
+   "formula": "C19H17Cl2N3O5S",
+   "weight": 470.3,
+   "kind": "compound"
+  },
+  "dicycloverine": {
+   "cid": 3042,
+   "formula": "C19H35NO2",
+   "weight": 309.5,
+   "kind": "compound"
+  },
+  "dienogest": {
+   "cid": 68861,
+   "formula": "C20H25NO2",
+   "weight": 311.4,
+   "kind": "compound"
+  },
+  "diethylcarbamazine": {
+   "cid": 3052,
+   "formula": "C10H21N3O",
+   "weight": 199.29,
+   "kind": "compound"
+  },
+  "difluprednate": {
+   "cid": 443936,
+   "formula": "C27H34F2O7",
+   "weight": 508.5,
+   "kind": "compound"
+  },
+  "digoxin": {
+   "cid": 2724385,
+   "formula": "C41H64O14",
+   "weight": 780.9,
+   "kind": "compound"
+  },
+  "dihydralazine": {
+   "cid": 10230,
+   "formula": "C8H10N6",
+   "weight": 190.21,
+   "kind": "compound"
+  },
+  "dill_oil": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "diloxanide": {
+   "cid": 11367,
+   "formula": "C9H9Cl2NO2",
+   "weight": 234.08,
+   "kind": "compound"
+  },
+  "diltiazem": {
+   "cid": 39186,
+   "formula": "C22H26N2O4S",
+   "weight": 414.5,
+   "kind": "compound"
+  },
+  "dimenhydrinate": {
+   "cid": 10660,
+   "formula": "C24H28ClN5O3",
+   "weight": 470,
+   "kind": "compound"
+  },
+  "dimethicone": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "dimethindene": {
+   "cid": 21855,
+   "formula": "C20H24N2",
+   "weight": 292.4,
+   "kind": "compound"
+  },
+  "dimethyl": {
+   "kind": "not_found",
+   "reason": "Name in the source data is incomplete, so the substance cannot be identified"
+  },
+  "dinoprostone": {
+   "cid": 5280360,
+   "formula": "C20H32O5",
+   "weight": 352.5,
+   "kind": "compound"
+  },
+  "dioctyl_sodium_sulfosuccinate": {
+   "cid": 517065,
+   "formula": "C20H37NaO7S",
+   "weight": 444.6,
+   "kind": "compound"
+  },
+  "diosmin": {
+   "cid": 5281613,
+   "formula": "C28H32O15",
+   "weight": 608.5,
+   "kind": "compound"
+  },
+  "diphenhydramine": {
+   "cid": 3100,
+   "formula": "C17H21NO",
+   "weight": 255.35,
+   "kind": "compound"
+  },
+  "diphenoxylate": {
+   "cid": 13505,
+   "formula": "C30H32N2O2",
+   "weight": 452.6,
+   "kind": "compound"
+  },
+  "diphtheria_immune_globulin": {
+   "kind": "biologic",
+   "reason": "Immunoglobulin or antiserum (protein mixture)"
+  },
+  "diphtheria_toxoid": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "disodium_edetate": {
+   "cid": 636371,
+   "formula": "C10H18N2Na2O10",
+   "weight": 372.24,
+   "kind": "compound"
+  },
+  "disodium_hydrogen": {
+   "kind": "not_found",
+   "reason": "Name in the source data is incomplete, so the substance cannot be identified"
+  },
+  "disopyramide": {
+   "cid": 3114,
+   "formula": "C21H29N3O",
+   "weight": 339.5,
+   "kind": "compound"
+  },
+  "disulfiram": {
+   "cid": 3117,
+   "formula": "C10H20N2S4",
+   "weight": 296.5,
+   "kind": "compound"
+  },
+  "dithranol": {
+   "cid": 2202,
+   "formula": "C14H10O3",
+   "weight": 226.23,
+   "kind": "compound"
+  },
+  "dobutamine": {
+   "cid": 36811,
+   "formula": "C18H23NO3",
+   "weight": 301.4,
+   "kind": "compound"
+  },
+  "docosahexaenoic_acid": {
+   "cid": 45934466,
+   "formula": "C22H32O2",
+   "weight": 328.5,
+   "kind": "compound"
+  },
+  "docosahexanoic_acid": {
+   "cid": 445580,
+   "formula": "C22H32O2",
+   "weight": 328.5,
+   "kind": "compound"
+  },
+  "docusate": {
+   "cid": 11339,
+   "formula": "C20H38O7S",
+   "weight": 422.6,
+   "kind": "compound"
+  },
+  "dolutegravir": {
+   "cid": 54726191,
+   "formula": "C20H19F2N3O5",
+   "weight": 419.4,
+   "kind": "compound"
+  },
+  "domperidone": {
+   "cid": 3151,
+   "formula": "C22H24ClN5O2",
+   "weight": 425.9,
+   "kind": "compound"
+  },
+  "donepezil": {
+   "cid": 3152,
+   "formula": "C24H29NO3",
+   "weight": 379.5,
+   "kind": "compound"
+  },
+  "dopamine": {
+   "cid": 681,
+   "formula": "C8H11NO2",
+   "weight": 153.18,
+   "kind": "compound"
+  },
+  "dorzolamide": {
+   "cid": 5284549,
+   "formula": "C10H16N2O4S3",
+   "weight": 324.4,
+   "kind": "compound"
+  },
+  "dosulepin": {
+   "cid": 5284550,
+   "formula": "C19H21NS",
+   "weight": 295.4,
+   "kind": "compound"
+  },
+  "doxepin": {
+   "cid": 3158,
+   "formula": "C19H21NO",
+   "weight": 279.4,
+   "kind": "compound"
+  },
+  "doxofylline": {
+   "cid": 50942,
+   "formula": "C11H14N4O4",
+   "weight": 266.25,
+   "kind": "compound"
+  },
+  "doxorubicin": {
+   "cid": 31703,
+   "formula": "C27H29NO11",
+   "weight": 543.5,
+   "kind": "compound"
+  },
+  "doxycycline": {
+   "cid": 54671203,
+   "formula": "C22H24N2O8",
+   "weight": 444.4,
+   "kind": "compound"
+  },
+  "doxylamine": {
+   "cid": 3162,
+   "formula": "C17H22N2O",
+   "weight": 270.37,
+   "kind": "compound"
+  },
+  "drospirenone": {
+   "cid": 68873,
+   "formula": "C24H30O3",
+   "weight": 366.5,
+   "kind": "compound"
+  },
+  "drotaverine": {
+   "cid": 1712095,
+   "formula": "C24H31NO4",
+   "weight": 397.5,
+   "kind": "compound"
+  },
+  "dulaglutide": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "duloxetine": {
+   "cid": 60835,
+   "formula": "C18H19NOS",
+   "weight": 297.4,
+   "kind": "compound"
+  },
+  "durvalumab": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "dutasteride": {
+   "cid": 6918296,
+   "formula": "C27H30F6N2O2",
+   "weight": 528.5,
+   "kind": "compound"
+  },
+  "dydrogesterone": {
+   "cid": 9051,
+   "formula": "C21H28O2",
+   "weight": 312.4,
+   "kind": "compound"
+  },
+  "ebastine": {
+   "cid": 3191,
+   "formula": "C32H39NO2",
+   "weight": 469.7,
+   "kind": "compound"
+  },
+  "eberconazole": {
+   "cid": 72051,
+   "formula": "C18H14Cl2N2",
+   "weight": 329.2,
+   "kind": "compound"
+  },
+  "edaravone": {
+   "cid": 4021,
+   "formula": "C10H10N2O",
+   "weight": 174.2,
+   "kind": "compound"
+  },
+  "efavirenz": {
+   "cid": 64139,
+   "formula": "C14H9ClF3NO2",
+   "weight": 315.67,
+   "kind": "compound"
+  },
+  "eflornithine": {
+   "cid": 3009,
+   "formula": "C6H12F2N2O2",
+   "weight": 182.17,
+   "kind": "compound"
+  },
+  "efonidipine": {
+   "cid": 119171,
+   "formula": "C34H38N3O7P",
+   "weight": 631.7,
+   "kind": "compound"
+  },
+  "eicosapentaenoic_acid": {
+   "cid": 5282847,
+   "formula": "C20H30O2",
+   "weight": 302.5,
+   "kind": "compound"
+  },
+  "electrolytes": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "elemental_iron": {
+   "cid": 23925,
+   "formula": "Fe",
+   "weight": 55.84,
+   "kind": "compound"
+  },
+  "eltrombopag": {
+   "cid": 135449332,
+   "formula": "C25H22N4O4",
+   "weight": 442.5,
+   "kind": "compound"
+  },
+  "empagliflozin": {
+   "cid": 11949646,
+   "formula": "C23H27ClO7",
+   "weight": 450.9,
+   "kind": "compound"
+  },
+  "emtricitabine": {
+   "cid": 60877,
+   "formula": "C8H10FN3O3S",
+   "weight": 247.25,
+   "kind": "compound"
+  },
+  "enalapril": {
+   "cid": 5388962,
+   "formula": "C20H28N2O5",
+   "weight": 376.4,
+   "kind": "compound"
+  },
+  "enalaprilat": {
+   "cid": 5462501,
+   "formula": "C18H24N2O5",
+   "weight": 348.4,
+   "kind": "compound"
+  },
+  "enclomiphene": {
+   "cid": 1548953,
+   "formula": "C26H28ClNO",
+   "weight": 406,
+   "kind": "compound"
+  },
+  "endoxifen": {
+   "cid": 10090750,
+   "formula": "C25H27NO2",
+   "weight": 373.5,
+   "kind": "compound"
+  },
+  "enoxaparin": {
+   "kind": "mixture",
+   "reason": "Heparin-type mixture of polysaccharide chains"
+  },
+  "entacapone": {
+   "cid": 5281081,
+   "formula": "C14H15N3O5",
+   "weight": 305.29,
+   "kind": "compound"
+  },
+  "entecavir": {
+   "cid": 135398508,
+   "formula": "C12H15N5O3",
+   "weight": 277.28,
+   "kind": "compound"
+  },
+  "enzalutamide": {
+   "cid": 15951529,
+   "formula": "C21H16F4N4O2S",
+   "weight": 464.4,
+   "kind": "compound"
+  },
+  "epalrestat": {
+   "cid": 1549120,
+   "formula": "C15H13NO3S2",
+   "weight": 319.4,
+   "kind": "compound"
+  },
+  "eperisone": {
+   "cid": 3236,
+   "formula": "C17H25NO",
+   "weight": 259.4,
+   "kind": "compound"
+  },
+  "ephedrine": {
+   "cid": 9294,
+   "formula": "C10H15NO",
+   "weight": 165.23,
+   "kind": "compound"
+  },
+  "epinephrine": {
+   "cid": 5816,
+   "formula": "C9H13NO3",
+   "weight": 183.2,
+   "kind": "compound"
+  },
+  "eplerenone": {
+   "cid": 443872,
+   "formula": "C24H30O6",
+   "weight": 414.5,
+   "kind": "compound"
+  },
+  "epsilon_aminocaproic_acid": {
+   "cid": 564,
+   "formula": "C6H13NO2",
+   "weight": 131.17,
+   "kind": "compound"
+  },
+  "eptifibatide": {
+   "cid": 448812,
+   "formula": "C35H49N11O9S2",
+   "weight": 832,
+   "kind": "compound"
+  },
+  "equine_rabies_immunoglobulin": {
+   "kind": "biologic",
+   "reason": "Immunoglobulin or antiserum (protein mixture)"
+  },
+  "ergotamine": {
+   "cid": 8223,
+   "formula": "C33H35N5O5",
+   "weight": 581.7,
+   "kind": "compound"
+  },
+  "eribulin": {
+   "cid": 11354606,
+   "formula": "C40H59NO11",
+   "weight": 729.9,
+   "kind": "compound"
+  },
+  "erlotinib": {
+   "cid": 176870,
+   "formula": "C22H23N3O4",
+   "weight": 393.4,
+   "kind": "compound"
+  },
+  "ertapenem": {
+   "cid": 150610,
+   "formula": "C22H25N3O7S",
+   "weight": 475.5,
+   "kind": "compound"
+  },
+  "erythromycin": {
+   "cid": 12560,
+   "formula": "C37H67NO13",
+   "weight": 733.9,
+   "kind": "compound"
+  },
+  "escitalopram": {
+   "cid": 146570,
+   "formula": "C20H21FN2O",
+   "weight": 324.4,
+   "kind": "compound"
+  },
+  "eslicarbazepine": {
+   "cid": 9881504,
+   "formula": "C15H14N2O2",
+   "weight": 254.28,
+   "kind": "compound"
+  },
+  "esomeprazole": {
+   "cid": 9568614,
+   "formula": "C17H19N3O3S",
+   "weight": 345.4,
+   "kind": "compound"
+  },
+  "estradiol": {
+   "cid": 5757,
+   "formula": "C18H24O2",
+   "weight": 272.4,
+   "kind": "compound"
+  },
+  "estramustine": {
+   "cid": 259331,
+   "formula": "C23H31Cl2NO3",
+   "weight": 440.4,
+   "kind": "compound"
+  },
+  "estriol": {
+   "cid": 5756,
+   "formula": "C18H24O3",
+   "weight": 288.4,
+   "kind": "compound"
+  },
+  "eszopiclone": {
+   "cid": 969472,
+   "formula": "C17H17ClN6O3",
+   "weight": 388.8,
+   "kind": "compound"
+  },
+  "etamsylate": {
+   "cid": 17506,
+   "formula": "C10H17NO5S",
+   "weight": 263.31,
+   "kind": "compound"
+  },
+  "etanercept": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "ethambutol": {
+   "cid": 14052,
+   "formula": "C10H24N2O2",
+   "weight": 204.31,
+   "kind": "compound"
+  },
+  "ethinylestradiol": {
+   "cid": 5991,
+   "formula": "C20H24O2",
+   "weight": 296.4,
+   "kind": "compound"
+  },
+  "ethionamide": {
+   "cid": 2761171,
+   "formula": "C8H10N2S",
+   "weight": 166.25,
+   "kind": "compound"
+  },
+  "ethylmorphine": {
+   "cid": 5359271,
+   "formula": "C19H23NO3",
+   "weight": 313.4,
+   "kind": "compound"
+  },
+  "etizolam": {
+   "cid": 3307,
+   "formula": "C17H15ClN4S",
+   "weight": 342.8,
+   "kind": "compound"
+  },
+  "etodolac": {
+   "cid": 3308,
+   "formula": "C17H21NO3",
+   "weight": 287.35,
+   "kind": "compound"
+  },
+  "etofylline": {
+   "cid": 1892,
+   "formula": "C9H12N4O3",
+   "weight": 224.22,
+   "kind": "compound"
+  },
+  "etomidate": {
+   "cid": 667484,
+   "formula": "C14H16N2O2",
+   "weight": 244.29,
+   "kind": "compound"
+  },
+  "etoposide": {
+   "cid": 36462,
+   "formula": "C29H32O13",
+   "weight": 588.6,
+   "kind": "compound"
+  },
+  "etoricoxib": {
+   "cid": 123619,
+   "formula": "C18H15ClN2O2S",
+   "weight": 358.8,
+   "kind": "compound"
+  },
+  "euphorbia_prostrata_extract": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "everolimus": {
+   "cid": 6442177,
+   "formula": "C53H83NO14",
+   "weight": 958.2,
+   "kind": "compound"
+  },
+  "evogliptin": {
+   "cid": 25022354,
+   "formula": "C19H26F3N3O3",
+   "weight": 401.4,
+   "kind": "compound"
+  },
+  "exemestane": {
+   "cid": 60198,
+   "formula": "C20H24O2",
+   "weight": 296.4,
+   "kind": "compound"
+  },
+  "extractum_cepae_cepalin": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "ezetimibe": {
+   "cid": 150311,
+   "formula": "C24H21F2NO3",
+   "weight": 409.4,
+   "kind": "compound"
+  },
+  "famciclovir": {
+   "cid": 3324,
+   "formula": "C14H19N5O4",
+   "weight": 321.33,
+   "kind": "compound"
+  },
+  "famotidine": {
+   "cid": 5702160,
+   "formula": "C8H15N7O2S3",
+   "weight": 337.5,
+   "kind": "compound"
+  },
+  "faropenem": {
+   "cid": 65894,
+   "formula": "C12H15NO5S",
+   "weight": 285.32,
+   "kind": "compound"
+  },
+  "favipiravir": {
+   "cid": 492405,
+   "formula": "C5H4FN3O2",
+   "weight": 157.1,
+   "kind": "compound"
+  },
+  "febuxostat": {
+   "cid": 134018,
+   "formula": "C16H16N2O3S",
+   "weight": 316.4,
+   "kind": "compound"
+  },
+  "fennel_oil": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "fenofibrate": {
+   "cid": 3339,
+   "formula": "C20H21ClO4",
+   "weight": 360.8,
+   "kind": "compound"
+  },
+  "fenoverine": {
+   "cid": 72098,
+   "formula": "C26H25N3O3S",
+   "weight": 459.6,
+   "kind": "compound"
+  },
+  "fentanyl": {
+   "cid": 3345,
+   "formula": "C22H28N2O",
+   "weight": 336.5,
+   "kind": "compound"
+  },
+  "fenticonazole": {
+   "cid": 51755,
+   "formula": "C24H20Cl2N2OS",
+   "weight": 455.4,
+   "kind": "compound"
+  },
+  "feracrylum": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "ferric_carboxymaltose": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "ferrous_ascorbate": {
+   "cid": 86763295,
+   "formula": "C12H14FeO12",
+   "weight": 406.08,
+   "kind": "compound"
+  },
+  "ferrous_bisglycinate": {
+   "cid": 9837124,
+   "formula": "C4H8FeN2O4",
+   "weight": 203.96,
+   "kind": "compound"
+  },
+  "ferrous_fumarate": {
+   "cid": 6433164,
+   "formula": "C4H2FeO4",
+   "weight": 169.9,
+   "kind": "compound"
+  },
+  "fexofenadine": {
+   "cid": 3348,
+   "formula": "C32H39NO4",
+   "weight": 501.7,
+   "kind": "compound"
+  },
+  "filgrastim": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "finasteride": {
+   "cid": 57363,
+   "formula": "C23H36N2O2",
+   "weight": 372.5,
+   "kind": "compound"
+  },
+  "finerenone": {
+   "cid": 60150535,
+   "formula": "C21H22N4O3",
+   "weight": 378.4,
+   "kind": "compound"
+  },
+  "fingolimod": {
+   "cid": 107970,
+   "formula": "C19H33NO2",
+   "weight": 307.5,
+   "kind": "compound"
+  },
+  "flavoxate": {
+   "cid": 3354,
+   "formula": "C24H25NO4",
+   "weight": 391.5,
+   "kind": "compound"
+  },
+  "flecainide": {
+   "cid": 3356,
+   "formula": "C17H20F6N2O3",
+   "weight": 414.34,
+   "kind": "compound"
+  },
+  "flucloxacillin": {
+   "cid": 21319,
+   "formula": "C19H17ClFN3O5S",
+   "weight": 453.9,
+   "kind": "compound"
+  },
+  "fluconazole": {
+   "cid": 3365,
+   "formula": "C13H12F2N6O",
+   "weight": 306.27,
+   "kind": "compound"
+  },
+  "fludrocortisone": {
+   "cid": 31378,
+   "formula": "C21H29FO5",
+   "weight": 380.4,
+   "kind": "compound"
+  },
+  "flumazenil": {
+   "cid": 3373,
+   "formula": "C15H14FN3O3",
+   "weight": 303.29,
+   "kind": "compound"
+  },
+  "flunarizine": {
+   "cid": 941361,
+   "formula": "C26H26F2N2",
+   "weight": 404.5,
+   "kind": "compound"
+  },
+  "fluocinolone": {
+   "cid": 91488,
+   "formula": "C21H26F2O6",
+   "weight": 412.4,
+   "kind": "compound"
+  },
+  "fluorometholone": {
+   "cid": 9878,
+   "formula": "C22H29FO4",
+   "weight": 376.5,
+   "kind": "compound"
+  },
+  "fluorouracil": {
+   "cid": 3385,
+   "formula": "C4H3FN2O2",
+   "weight": 130.08,
+   "kind": "compound"
+  },
+  "fluoxetine": {
+   "cid": 3386,
+   "formula": "C17H18F3NO",
+   "weight": 309.33,
+   "kind": "compound"
+  },
+  "flupenthixol": {
+   "cid": 53627486,
+   "formula": "C23H27F3N2OS",
+   "weight": 436.5,
+   "kind": "compound"
+  },
+  "fluphenazine": {
+   "cid": 3372,
+   "formula": "C22H26F3N3OS",
+   "weight": 437.5,
+   "kind": "compound"
+  },
+  "flupirtine": {
+   "cid": 53276,
+   "formula": "C15H17FN4O2",
+   "weight": 304.32,
+   "kind": "compound"
+  },
+  "flurbiprofen": {
+   "cid": 3394,
+   "formula": "C15H13FO2",
+   "weight": 244.26,
+   "kind": "compound"
+  },
+  "flutamide": {
+   "cid": 3397,
+   "formula": "C11H11F3N2O3",
+   "weight": 276.21,
+   "kind": "compound"
+  },
+  "fluticasone": {
+   "cid": 5311101,
+   "formula": "C22H27F3O4S",
+   "weight": 444.5,
+   "kind": "compound"
+  },
+  "fluvoxamine": {
+   "cid": 5324346,
+   "formula": "C15H21F3N2O2",
+   "weight": 318.33,
+   "kind": "compound"
+  },
+  "folic_acid": {
+   "cid": 135398658,
+   "formula": "C19H19N7O6",
+   "weight": 441.4,
+   "kind": "compound"
+  },
+  "fondaparinux": {
+   "cid": 5282448,
+   "formula": "C31H53N3O49S8",
+   "weight": 1508.3,
+   "kind": "compound"
+  },
+  "formoterol": {
+   "cid": 3410,
+   "formula": "C19H24N2O4",
+   "weight": 344.4,
+   "kind": "compound"
+  },
+  "fosaprepitant": {
+   "cid": 135413538,
+   "formula": "C23H22F7N4O6P",
+   "weight": 614.4,
+   "kind": "compound"
+  },
+  "fosfestrol": {
+   "cid": 3032325,
+   "formula": "C18H22O8P2",
+   "weight": 428.3,
+   "kind": "compound"
+  },
+  "fosfomycin": {
+   "cid": 446987,
+   "formula": "C3H7O4P",
+   "weight": 138.06,
+   "kind": "compound"
+  },
+  "fosphenytoin": {
+   "cid": 56339,
+   "formula": "C16H15N2O6P",
+   "weight": 362.27,
+   "kind": "compound"
+  },
+  "framycetin": {
+   "cid": 8378,
+   "formula": "C23H46N6O13",
+   "weight": 614.6,
+   "kind": "compound"
+  },
+  "freeze_dried_live_attenuated_hepatitis_a_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "fructo_oligosaccharide": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "fulvestrant": {
+   "cid": 104741,
+   "formula": "C32H47F5O3S",
+   "weight": 606.8,
+   "kind": "compound"
+  },
+  "furazolidone": {
+   "cid": 5323714,
+   "formula": "C8H7N3O5",
+   "weight": 225.16,
+   "kind": "compound"
+  },
+  "furosemide": {
+   "cid": 3440,
+   "formula": "C12H11ClN2O5S",
+   "weight": 330.74,
+   "kind": "compound"
+  },
+  "fusidic_acid": {
+   "cid": 3000226,
+   "formula": "C31H48O6",
+   "weight": 516.7,
+   "kind": "compound"
+  },
+  "gabapentin": {
+   "cid": 3446,
+   "formula": "C9H17NO2",
+   "weight": 171.24,
+   "kind": "compound"
+  },
+  "galantamine": {
+   "cid": 9651,
+   "formula": "C17H21NO3",
+   "weight": 287.35,
+   "kind": "compound"
+  },
+  "gamma_benzene_hexachloride": {
+   "cid": 727,
+   "formula": "C6H6Cl6",
+   "weight": 290.8,
+   "kind": "compound"
+  },
+  "ganciclovir": {
+   "cid": 135398740,
+   "formula": "C9H13N5O4",
+   "weight": 255.23,
+   "kind": "compound"
+  },
+  "garenoxacin": {
+   "cid": 124093,
+   "formula": "C23H20F2N2O4",
+   "weight": 426.4,
+   "kind": "compound"
+  },
+  "gatifloxacin": {
+   "cid": 5379,
+   "formula": "C19H22FN3O4",
+   "weight": 375.4,
+   "kind": "compound"
+  },
+  "gefitinib": {
+   "cid": 123631,
+   "formula": "C22H24ClFN4O3",
+   "weight": 446.9,
+   "kind": "compound"
+  },
+  "gemcitabine": {
+   "cid": 60750,
+   "formula": "C9H11F2N3O4",
+   "weight": 263.2,
+   "kind": "compound"
+  },
+  "gemfibrozil": {
+   "cid": 3463,
+   "formula": "C15H22O3",
+   "weight": 250.33,
+   "kind": "compound"
+  },
+  "gemifloxacin": {
+   "cid": 9571107,
+   "formula": "C18H20FN5O4",
+   "weight": 389.4,
+   "kind": "compound"
+  },
+  "gentamicin": {
+   "kind": "mixture",
+   "reason": "Antibiotic made of several related compounds"
+  },
+  "gestodene": {
+   "cid": 3033968,
+   "formula": "C21H26O2",
+   "weight": 310.4,
+   "kind": "compound"
+  },
+  "ginkgo_biloba": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "ginkgo_biloba_extract": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "glibenclamide": {
+   "cid": 3488,
+   "formula": "C23H28ClN3O5S",
+   "weight": 494,
+   "kind": "compound"
+  },
+  "gliclazide": {
+   "cid": 3475,
+   "formula": "C15H21N3O3S",
+   "weight": 323.4,
+   "kind": "compound"
+  },
+  "glimepiride": {
+   "cid": 3476,
+   "formula": "C24H34N4O5S",
+   "weight": 490.6,
+   "kind": "compound"
+  },
+  "glipizide": {
+   "cid": 3478,
+   "formula": "C21H27N5O4S",
+   "weight": 445.5,
+   "kind": "compound"
+  },
+  "glucagon": {
+   "cid": 16132283,
+   "formula": "C153H225N43O49S",
+   "weight": 3482.7,
+   "kind": "compound"
+  },
+  "glucosamine": {
+   "cid": 439213,
+   "formula": "C6H13NO5",
+   "weight": 179.17,
+   "kind": "compound"
+  },
+  "glutathione": {
+   "cid": 124886,
+   "formula": "C10H17N3O6S",
+   "weight": 307.33,
+   "kind": "compound"
+  },
+  "glycerin": {
+   "cid": 753,
+   "formula": "C3H8O3",
+   "weight": 92.09,
+   "kind": "compound"
+  },
+  "glycine": {
+   "cid": 750,
+   "formula": "C2H5NO2",
+   "weight": 75.07,
+   "kind": "compound"
+  },
+  "glycolic_acid": {
+   "cid": 757,
+   "formula": "C2H4O3",
+   "weight": 76.05,
+   "kind": "compound"
+  },
+  "glycopyrronium": {
+   "cid": 3494,
+   "formula": "C19H28NO3+",
+   "weight": 318.4,
+   "kind": "compound"
+  },
+  "goserelin": {
+   "cid": 5311128,
+   "formula": "C59H84N18O14",
+   "weight": 1269.4,
+   "kind": "compound"
+  },
+  "gramicidin": {
+   "kind": "mixture",
+   "reason": "Antibiotic made of several related compounds"
+  },
+  "granisetron": {
+   "cid": 5284566,
+   "formula": "C18H24N4O",
+   "weight": 312.4,
+   "kind": "compound"
+  },
+  "griseofulvin": {
+   "cid": 441140,
+   "formula": "C17H17ClO6",
+   "weight": 352.8,
+   "kind": "compound"
+  },
+  "guaifenesin": {
+   "cid": 3516,
+   "formula": "C10H14O4",
+   "weight": 198.22,
+   "kind": "compound"
+  },
+  "haemophilus_influenzae_type_b_capsular_polysaccharide": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "haemophilus_type_b_conjugate_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "halobetasol": {
+   "cid": 5311167,
+   "formula": "C22H27ClF2O4",
+   "weight": 428.9,
+   "kind": "compound"
+  },
+  "halometasone": {
+   "cid": 9846332,
+   "formula": "C22H27ClF2O5",
+   "weight": 444.9,
+   "kind": "compound"
+  },
+  "haloperidol": {
+   "cid": 3559,
+   "formula": "C21H23ClFNO2",
+   "weight": 375.9,
+   "kind": "compound"
+  },
+  "halothane": {
+   "cid": 3562,
+   "formula": "C2HBrClF3",
+   "weight": 197.38,
+   "kind": "compound"
+  },
+  "hemocoagulase": {
+   "kind": "biologic",
+   "reason": "Enzyme (protein)"
+  },
+  "heparin": {
+   "kind": "mixture",
+   "reason": "Heparin-type mixture of polysaccharide chains"
+  },
+  "hepatitis_b_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "hesperidin": {
+   "cid": 10621,
+   "formula": "C28H34O15",
+   "weight": 610.6,
+   "kind": "compound"
+  },
+  "histamine": {
+   "cid": 774,
+   "formula": "C5H9N3",
+   "weight": 111.15,
+   "kind": "compound"
+  },
+  "homatropine": {
+   "cid": 5282593,
+   "formula": "C16H21NO3",
+   "weight": 275.34,
+   "kind": "compound"
+  },
+  "homotaurine": {
+   "cid": 1646,
+   "formula": "C3H9NO3S",
+   "weight": 139.18,
+   "kind": "compound"
+  },
+  "human_gamma_globulin": {
+   "kind": "biologic",
+   "reason": "Immunoglobulin or antiserum (protein mixture)"
+  },
+  "human_hepatitis_b_immunoglobulin": {
+   "kind": "biologic",
+   "reason": "Immunoglobulin or antiserum (protein mixture)"
+  },
+  "human_insulin": {
+   "kind": "biologic",
+   "reason": "Insulin preparation (protein); formula not shown"
+  },
+  "human_insulin_soluble_insulin": {
+   "kind": "biologic",
+   "reason": "Insulin preparation (protein); formula not shown"
+  },
+  "human_normal_immunoglobulin": {
+   "kind": "biologic",
+   "reason": "Immunoglobulin or antiserum (protein mixture)"
+  },
+  "human_papillomavirus_bivalent_vaccine_recombinant": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "human_papillomavirus_quadrivalent_vaccine_recombinant": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "human_premix": {
+   "kind": "biologic",
+   "reason": "Insulin preparation (protein); formula not shown"
+  },
+  "human_rabies_immunoglobulin": {
+   "kind": "biologic",
+   "reason": "Immunoglobulin or antiserum (protein mixture)"
+  },
+  "hyaluronic_acid": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "hyaluronidase": {
+   "kind": "biologic",
+   "reason": "Enzyme (protein)"
+  },
+  "hydralazine": {
+   "cid": 3637,
+   "formula": "C8H8N4",
+   "weight": 160.18,
+   "kind": "compound"
+  },
+  "hydrochlorothiazide": {
+   "cid": 3639,
+   "formula": "C7H8ClN3O4S2",
+   "weight": 297.7,
+   "kind": "compound"
+  },
+  "hydrocortisone": {
+   "cid": 5754,
+   "formula": "C21H30O5",
+   "weight": 362.5,
+   "kind": "compound"
+  },
+  "hydrogen_peroxide": {
+   "cid": 784,
+   "formula": "H2O2",
+   "weight": 34.015,
+   "kind": "compound"
+  },
+  "hydroquinone": {
+   "cid": 785,
+   "formula": "C6H6O2",
+   "weight": 110.11,
+   "kind": "compound"
+  },
+  "hydroxocobalamin": {
+   "cid": 44475014,
+   "formula": "C62H89CoN13O15P",
+   "weight": 1346.4,
+   "kind": "compound"
+  },
+  "hydroxychloroquine": {
+   "cid": 3652,
+   "formula": "C18H26ClN3O",
+   "weight": 335.9,
+   "kind": "compound"
+  },
+  "hydroxyethyl_starch": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "hydroxyprogesterone": {
+   "cid": 6238,
+   "formula": "C21H30O3",
+   "weight": 330.5,
+   "kind": "compound"
+  },
+  "hydroxypropylmethylcellulose": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "hydroxyquinolines": {
+   "kind": "mixture",
+   "reason": "Group name that covers several different compounds"
+  },
+  "hydroxyurea": {
+   "cid": 3657,
+   "formula": "CH4N2O2",
+   "weight": 76.055,
+   "kind": "compound"
+  },
+  "hydroxyzine": {
+   "cid": 3658,
+   "formula": "C21H27ClN2O2",
+   "weight": 374.9,
+   "kind": "compound"
+  },
+  "hyoscyamine": {
+   "cid": 154417,
+   "formula": "C17H23NO3",
+   "weight": 289.4,
+   "kind": "compound"
+  },
+  "ibandronic_acid": {
+   "cid": 60852,
+   "formula": "C9H23NO7P2",
+   "weight": 319.23,
+   "kind": "compound"
+  },
+  "ibrutinib": {
+   "cid": 24821094,
+   "formula": "C25H24N6O2",
+   "weight": 440.5,
+   "kind": "compound"
+  },
+  "ibuprofen": {
+   "cid": 3672,
+   "formula": "C13H18O2",
+   "weight": 206.28,
+   "kind": "compound"
+  },
+  "ibutilide": {
+   "cid": 60753,
+   "formula": "C20H36N2O3S",
+   "weight": 384.6,
+   "kind": "compound"
+  },
+  "ichthyol_pale": {
+   "kind": "mixture",
+   "reason": "Mixture of two or more related compounds"
+  },
+  "idebenone": {
+   "cid": 3686,
+   "formula": "C19H30O5",
+   "weight": 338.4,
+   "kind": "compound"
+  },
+  "ifosfamide": {
+   "cid": 3690,
+   "formula": "C7H15Cl2N2O2P",
+   "weight": 261.08,
+   "kind": "compound"
+  },
+  "iguratimod": {
+   "cid": 124246,
+   "formula": "C17H14N2O6S",
+   "weight": 374.4,
+   "kind": "compound"
+  },
+  "ilaprazole": {
+   "cid": 214351,
+   "formula": "C19H18N4O2S",
+   "weight": 366.4,
+   "kind": "compound"
+  },
+  "iloperidone": {
+   "cid": 71360,
+   "formula": "C24H27FN2O4",
+   "weight": 426.5,
+   "kind": "compound"
+  },
+  "imatinib": {
+   "cid": 5291,
+   "formula": "C29H31N7O",
+   "weight": 493.6,
+   "kind": "compound"
+  },
+  "imipenem": {
+   "cid": 104838,
+   "formula": "C12H17N3O4S",
+   "weight": 299.35,
+   "kind": "compound"
+  },
+  "imipramine": {
+   "cid": 3696,
+   "formula": "C19H24N2",
+   "weight": 280.4,
+   "kind": "compound"
+  },
+  "imiquimod": {
+   "cid": 57469,
+   "formula": "C14H16N4",
+   "weight": 240.3,
+   "kind": "compound"
+  },
+  "inactivated_hepatitis_a_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "inactivated_influenza_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "inactivated_japanese_encephalitis_virus_protein": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "indacaterol": {
+   "cid": 6918554,
+   "formula": "C24H28N2O3",
+   "weight": 392.5,
+   "kind": "compound"
+  },
+  "indapamide": {
+   "cid": 3702,
+   "formula": "C16H16ClN3O3S",
+   "weight": 365.8,
+   "kind": "compound"
+  },
+  "indometacin": {
+   "cid": 3715,
+   "formula": "C19H16ClNO4",
+   "weight": 357.8,
+   "kind": "compound"
+  },
+  "infliximab": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "insulin_aspart": {
+   "kind": "biologic",
+   "reason": "Insulin preparation (protein); formula not shown"
+  },
+  "insulin_aspart_protamine": {
+   "kind": "biologic",
+   "reason": "Insulin preparation (protein); formula not shown"
+  },
+  "insulin_degludec": {
+   "kind": "biologic",
+   "reason": "Insulin preparation (protein); formula not shown"
+  },
+  "insulin_detemir": {
+   "kind": "biologic",
+   "reason": "Insulin preparation (protein); formula not shown"
+  },
+  "insulin_glargine": {
+   "kind": "biologic",
+   "reason": "Insulin preparation (protein); formula not shown"
+  },
+  "insulin_glulisine": {
+   "kind": "biologic",
+   "reason": "Insulin preparation (protein); formula not shown"
+  },
+  "insulin_isophane": {
+   "kind": "biologic",
+   "reason": "Insulin preparation (protein); formula not shown"
+  },
+  "insulin_isophane_nph": {
+   "kind": "biologic",
+   "reason": "Insulin preparation (protein); formula not shown"
+  },
+  "insulin_lispro": {
+   "kind": "biologic",
+   "reason": "Insulin preparation (protein); formula not shown"
+  },
+  "insulin_lispro_protamine": {
+   "kind": "biologic",
+   "reason": "Insulin preparation (protein); formula not shown"
+  },
+  "interferon_alpha_2b": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "invert_sugar": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "iohexol": {
+   "cid": 3730,
+   "formula": "C19H26I3N3O9",
+   "weight": 821.1,
+   "kind": "compound"
+  },
+  "iopromide": {
+   "cid": 3736,
+   "formula": "C18H24I3N3O8",
+   "weight": 791.1,
+   "kind": "compound"
+  },
+  "ipratropium": {
+   "cid": 657309,
+   "formula": "C20H30NO3+",
+   "weight": 332.5,
+   "kind": "compound"
+  },
+  "irbesartan": {
+   "cid": 3749,
+   "formula": "C25H28N6O",
+   "weight": 428.5,
+   "kind": "compound"
+  },
+  "irinotecan": {
+   "cid": 60838,
+   "formula": "C33H38N4O6",
+   "weight": 586.7,
+   "kind": "compound"
+  },
+  "iron": {
+   "cid": 23925,
+   "formula": "Fe",
+   "weight": 55.84,
+   "kind": "compound"
+  },
+  "iron_isomaltoside": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "iron_sucrose": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "isoflurane": {
+   "cid": 3763,
+   "formula": "C3H2ClF5O",
+   "weight": 184.49,
+   "kind": "compound"
+  },
+  "isoniazid": {
+   "cid": 3767,
+   "formula": "C6H7N3O",
+   "weight": 137.14,
+   "kind": "compound"
+  },
+  "isoprenaline": {
+   "cid": 3779,
+   "formula": "C11H17NO3",
+   "weight": 211.26,
+   "kind": "compound"
+  },
+  "isopropamide": {
+   "cid": 3775,
+   "formula": "C23H33N2O+",
+   "weight": 353.5,
+   "kind": "compound"
+  },
+  "isosorbide_dinitrate": {
+   "cid": 6883,
+   "formula": "C6H8N2O8",
+   "weight": 236.14,
+   "kind": "compound"
+  },
+  "isosorbide_mononitrate": {
+   "cid": 27661,
+   "formula": "C6H9NO6",
+   "weight": 191.14,
+   "kind": "compound"
+  },
+  "isotretinoin": {
+   "cid": 5282379,
+   "formula": "C20H28O2",
+   "weight": 300.4,
+   "kind": "compound"
+  },
+  "isoxsuprine": {
+   "cid": 11779629,
+   "formula": "C18H23NO3",
+   "weight": 301.4,
+   "kind": "compound"
+  },
+  "ispaghula": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "itopride": {
+   "cid": 3792,
+   "formula": "C20H26N2O4",
+   "weight": 358.4,
+   "kind": "compound"
+  },
+  "itraconazole": {
+   "cid": 55283,
+   "formula": "C35H38Cl2N8O4",
+   "weight": 705.6,
+   "kind": "compound"
+  },
+  "ivabradine": {
+   "cid": 132999,
+   "formula": "C27H36N2O5",
+   "weight": 468.6,
+   "kind": "compound"
+  },
+  "ivermectin": {
+   "kind": "mixture",
+   "reason": "Mixture of two or more related compounds"
+  },
+  "kalmegh_dry_extract": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "kanamycin": {
+   "cid": 6032,
+   "formula": "C18H36N4O11",
+   "weight": 484.5,
+   "kind": "compound"
+  },
+  "ketamine": {
+   "cid": 3821,
+   "formula": "C13H16ClNO",
+   "weight": 237.72,
+   "kind": "compound"
+  },
+  "ketoconazole": {
+   "cid": 47576,
+   "formula": "C26H28Cl2N4O4",
+   "weight": 531.4,
+   "kind": "compound"
+  },
+  "ketoprofen": {
+   "cid": 3825,
+   "formula": "C16H14O3",
+   "weight": 254.28,
+   "kind": "compound"
+  },
+  "ketorolac": {
+   "cid": 3826,
+   "formula": "C15H13NO3",
+   "weight": 255.27,
+   "kind": "compound"
+  },
+  "ketotifen": {
+   "cid": 3827,
+   "formula": "C19H19NOS",
+   "weight": 309.4,
+   "kind": "compound"
+  },
+  "kojic_acid": {
+   "cid": 3840,
+   "formula": "C6H6O4",
+   "weight": 142.11,
+   "kind": "compound"
+  },
+  "l_alanyl_l_glutamine": {
+   "cid": 123935,
+   "formula": "C8H15N3O4",
+   "weight": 217.22,
+   "kind": "compound"
+  },
+  "l_arginine": {
+   "cid": 6322,
+   "formula": "C6H14N4O2",
+   "weight": 174.2,
+   "kind": "compound"
+  },
+  "l_carnitine_l_tartrate": {
+   "cid": 57349413,
+   "formula": "C18H36N2O12",
+   "weight": 472.5,
+   "kind": "compound"
+  },
+  "l_glutathione_reduced": {
+   "cid": 124886,
+   "formula": "C10H17N3O6S",
+   "weight": 307.33,
+   "kind": "compound"
+  },
+  "l_isoleucine": {
+   "cid": 6306,
+   "formula": "C6H13NO2",
+   "weight": 131.17,
+   "kind": "compound"
+  },
+  "l_leucine": {
+   "cid": 6106,
+   "formula": "C6H13NO2",
+   "weight": 131.17,
+   "kind": "compound"
+  },
+  "l_methyl_folate": {
+   "cid": 135398561,
+   "formula": "C20H25N7O6",
+   "weight": 459.5,
+   "kind": "compound"
+  },
+  "l_ornithine_l_aspartate": {
+   "cid": 10220941,
+   "formula": "C9H19N3O6",
+   "weight": 265.26,
+   "kind": "compound"
+  },
+  "labetalol": {
+   "cid": 3869,
+   "formula": "C19H24N2O3",
+   "weight": 328.4,
+   "kind": "compound"
+  },
+  "lacosamide": {
+   "cid": 219078,
+   "formula": "C13H18N2O3",
+   "weight": 250.29,
+   "kind": "compound"
+  },
+  "lactic_acid": {
+   "cid": 612,
+   "formula": "C3H6O3",
+   "weight": 90.08,
+   "kind": "compound"
+  },
+  "lactic_acid_bacillus": {
+   "kind": "biologic",
+   "reason": "Live microorganism or bacterial preparation"
+  },
+  "lactitol": {
+   "cid": 157355,
+   "formula": "C12H24O11",
+   "weight": 344.31,
+   "kind": "compound"
+  },
+  "lacto_bacillus_rhamnosus": {
+   "kind": "biologic",
+   "reason": "Live microorganism or bacterial preparation"
+  },
+  "lactobacillus_brevis": {
+   "kind": "biologic",
+   "reason": "Live microorganism or bacterial preparation"
+  },
+  "lactobacillus_salivarius": {
+   "kind": "biologic",
+   "reason": "Live microorganism or bacterial preparation"
+  },
+  "lactulose": {
+   "cid": 11333,
+   "formula": "C12H22O11",
+   "weight": 342.3,
+   "kind": "compound"
+  },
+  "lafutidine": {
+   "cid": 5282136,
+   "formula": "C22H29N3O4S",
+   "weight": 431.6,
+   "kind": "compound"
+  },
+  "lamivudine": {
+   "cid": 60825,
+   "formula": "C8H11N3O3S",
+   "weight": 229.26,
+   "kind": "compound"
+  },
+  "lamotrigine": {
+   "cid": 3878,
+   "formula": "C9H7Cl2N5",
+   "weight": 256.09,
+   "kind": "compound"
+  },
+  "lanolin": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "lansoprazole": {
+   "cid": 3883,
+   "formula": "C16H14F3N3O2S",
+   "weight": 369.4,
+   "kind": "compound"
+  },
+  "lanthanum_carbonate": {
+   "cid": 168924,
+   "formula": "C3La2O9",
+   "weight": 457.84,
+   "kind": "compound"
+  },
+  "lapatinib": {
+   "cid": 208908,
+   "formula": "C29H26ClFN4O4S",
+   "weight": 581.1,
+   "kind": "compound"
+  },
+  "latanoprost": {
+   "cid": 5311221,
+   "formula": "C26H40O5",
+   "weight": 432.6,
+   "kind": "compound"
+  },
+  "lecithin": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "ledipasvir": {
+   "cid": 67505836,
+   "formula": "C49H54F2N8O6",
+   "weight": 889,
+   "kind": "compound"
+  },
+  "leflunomide": {
+   "cid": 3899,
+   "formula": "C12H9F3N2O2",
+   "weight": 270.21,
+   "kind": "compound"
+  },
+  "lenalidomide": {
+   "cid": 216326,
+   "formula": "C13H13N3O3",
+   "weight": 259.26,
+   "kind": "compound"
+  },
+  "lenvatinib": {
+   "cid": 9823820,
+   "formula": "C21H19ClN4O4",
+   "weight": 426.9,
+   "kind": "compound"
+  },
+  "lercanidipine": {
+   "cid": 65866,
+   "formula": "C36H41N3O6",
+   "weight": 611.7,
+   "kind": "compound"
+  },
+  "letrozole": {
+   "cid": 3902,
+   "formula": "C17H11N5",
+   "weight": 285.3,
+   "kind": "compound"
+  },
+  "leuprolide": {
+   "cid": 657181,
+   "formula": "C59H84N16O12",
+   "weight": 1209.4,
+   "kind": "compound"
+  },
+  "levamisole": {
+   "cid": 26879,
+   "formula": "C11H12N2S",
+   "weight": 204.29,
+   "kind": "compound"
+  },
+  "levamlodipine": {
+   "cid": 9822750,
+   "formula": "C20H25ClN2O5",
+   "weight": 408.9,
+   "kind": "compound"
+  },
+  "levetiracetam": {
+   "cid": 5284583,
+   "formula": "C8H14N2O2",
+   "weight": 170.21,
+   "kind": "compound"
+  },
+  "levocarnitine": {
+   "cid": 10917,
+   "formula": "C7H15NO3",
+   "weight": 161.2,
+   "kind": "compound"
+  },
+  "levocetirizine": {
+   "cid": 1549000,
+   "formula": "C21H25ClN2O3",
+   "weight": 388.9,
+   "kind": "compound"
+  },
+  "levocloperastine": {
+   "cid": 688420,
+   "formula": "C20H24ClNO",
+   "weight": 329.9,
+   "kind": "compound"
+  },
+  "levodopa": {
+   "cid": 6047,
+   "formula": "C9H11NO4",
+   "weight": 197.19,
+   "kind": "compound"
+  },
+  "levodropropizine": {
+   "cid": 65859,
+   "formula": "C13H20N2O2",
+   "weight": 236.31,
+   "kind": "compound"
+  },
+  "levofloxacin": {
+   "cid": 149096,
+   "formula": "C18H20FN3O4",
+   "weight": 361.4,
+   "kind": "compound"
+  },
+  "levomilnacipran": {
+   "cid": 6917779,
+   "formula": "C15H22N2O",
+   "weight": 246.35,
+   "kind": "compound"
+  },
+  "levonadifloxacin": {
+   "cid": 9850038,
+   "formula": "C19H21FN2O4",
+   "weight": 360.4,
+   "kind": "compound"
+  },
+  "levonorgestrel": {
+   "cid": 13109,
+   "formula": "C21H28O2",
+   "weight": 312.4,
+   "kind": "compound"
+  },
+  "levosalbutamol": {
+   "cid": 123600,
+   "formula": "C13H21NO3",
+   "weight": 239.31,
+   "kind": "compound"
+  },
+  "levosulpiride": {
+   "cid": 688272,
+   "formula": "C15H23N3O4S",
+   "weight": 341.4,
+   "kind": "compound"
+  },
+  "levothyroxine": {
+   "cid": 5819,
+   "formula": "C15H11I4NO4",
+   "weight": 776.87,
+   "kind": "compound"
+  },
+  "lidocaine": {
+   "cid": 3676,
+   "formula": "C14H22N2O",
+   "weight": 234.34,
+   "kind": "compound"
+  },
+  "linagliptin": {
+   "cid": 10096344,
+   "formula": "C25H28N8O2",
+   "weight": 472.5,
+   "kind": "compound"
+  },
+  "lincomycin": {
+   "cid": 3000540,
+   "formula": "C18H34N2O6S",
+   "weight": 406.5,
+   "kind": "compound"
+  },
+  "lindane": {
+   "cid": 727,
+   "formula": "C6H6Cl6",
+   "weight": 290.8,
+   "kind": "compound"
+  },
+  "linezolid": {
+   "cid": 441401,
+   "formula": "C16H20FN3O4",
+   "weight": 337.35,
+   "kind": "compound"
+  },
+  "linseed_oil": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "liposomal_amphotericin_b": {
+   "cid": 5280965,
+   "formula": "C47H73NO17",
+   "weight": 924.1,
+   "kind": "compound"
+  },
+  "liquid_paraffin": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "liraglutide": {
+   "cid": 16134956,
+   "formula": "C172H265N43O51",
+   "weight": 3751,
+   "kind": "compound"
+  },
+  "lisinopril": {
+   "cid": 5362119,
+   "formula": "C21H31N3O5",
+   "weight": 405.5,
+   "kind": "compound"
+  },
+  "lithium_carbonate": {
+   "cid": 11125,
+   "formula": "CLi2O3",
+   "weight": 73.9,
+   "kind": "compound"
+  },
+  "live_attenuated_varicella_zoster_virus": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "live_freeze_dried_lactic_acid_bacteria_and_bifidobacteria": {
+   "kind": "biologic",
+   "reason": "Live microorganism or bacterial preparation"
+  },
+  "liver_extract": {
+   "kind": "mixture",
+   "reason": "Animal-derived extract or preparation"
+  },
+  "liver_fraction_2_derived": {
+   "kind": "mixture",
+   "reason": "Animal-derived extract or preparation"
+  },
+  "loperamide": {
+   "cid": 3955,
+   "formula": "C29H33ClN2O2",
+   "weight": 477,
+   "kind": "compound"
+  },
+  "loratadine": {
+   "cid": 3957,
+   "formula": "C22H23ClN2O2",
+   "weight": 382.9,
+   "kind": "compound"
+  },
+  "lorazepam": {
+   "cid": 3958,
+   "formula": "C15H10Cl2N2O2",
+   "weight": 321.2,
+   "kind": "compound"
+  },
+  "lornoxicam": {
+   "cid": 54690031,
+   "formula": "C13H10ClN3O4S2",
+   "weight": 371.8,
+   "kind": "compound"
+  },
+  "losartan": {
+   "cid": 3961,
+   "formula": "C22H23ClN6O",
+   "weight": 422.9,
+   "kind": "compound"
+  },
+  "loteprednol_etabonate": {
+   "cid": 444025,
+   "formula": "C24H31ClO7",
+   "weight": 466.9,
+   "kind": "compound"
+  },
+  "lovastatin": {
+   "cid": 53232,
+   "formula": "C24H36O5",
+   "weight": 404.5,
+   "kind": "compound"
+  },
+  "lubiprostone": {
+   "cid": 157920,
+   "formula": "C20H32F2O5",
+   "weight": 390.5,
+   "kind": "compound"
+  },
+  "luliconazole": {
+   "cid": 3003141,
+   "formula": "C14H9Cl2N3S2",
+   "weight": 354.3,
+   "kind": "compound"
+  },
+  "lumefantrine": {
+   "cid": 6437380,
+   "formula": "C30H32Cl3NO",
+   "weight": 528.9,
+   "kind": "compound"
+  },
+  "lurasidone": {
+   "cid": 213046,
+   "formula": "C28H36N4O2S",
+   "weight": 492.7,
+   "kind": "compound"
+  },
+  "lycopene": {
+   "cid": 446925,
+   "formula": "C40H56",
+   "weight": 536.9,
+   "kind": "compound"
+  },
+  "lymecycline": {
+   "cid": 54707177,
+   "formula": "C29H38N4O10",
+   "weight": 602.6,
+   "kind": "compound"
+  },
+  "lysine": {
+   "cid": 5962,
+   "formula": "C6H14N2O2",
+   "weight": 146.19,
+   "kind": "compound"
+  },
+  "macitentan": {
+   "cid": 16004692,
+   "formula": "C19H20Br2N6O4S",
+   "weight": 588.3,
+   "kind": "compound"
+  },
+  "magaldrate": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "magnesium": {
+   "cid": 5462224,
+   "formula": "Mg",
+   "weight": 24.305,
+   "kind": "compound"
+  },
+  "magnesium_bisglycinate": {
+   "cid": 84645,
+   "formula": "C4H8MgN2O4",
+   "weight": 172.42,
+   "kind": "compound"
+  },
+  "magnesium_citrate": {
+   "cid": 6099959,
+   "formula": "C12H10Mg3O14",
+   "weight": 451.12,
+   "kind": "compound"
+  },
+  "magnesium_hydroxide": {
+   "cid": 73981,
+   "formula": "H2MgO2",
+   "weight": 58.32,
+   "kind": "compound"
+  },
+  "magnesium_sulfate": {
+   "cid": 24083,
+   "formula": "MgO4S",
+   "weight": 120.37,
+   "kind": "compound"
+  },
+  "magnesium_trisilicate": {
+   "cid": 5311266,
+   "formula": "Mg2O8Si3",
+   "weight": 260.86,
+   "kind": "compound"
+  },
+  "manganese": {
+   "cid": 23930,
+   "formula": "Mn",
+   "weight": 54.93804,
+   "kind": "compound"
+  },
+  "mannitol": {
+   "cid": 6251,
+   "formula": "C6H14O6",
+   "weight": 182.17,
+   "kind": "compound"
+  },
+  "measles_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "mebendazole": {
+   "cid": 4030,
+   "formula": "C16H13N3O3",
+   "weight": 295.29,
+   "kind": "compound"
+  },
+  "mebeverine": {
+   "cid": 4031,
+   "formula": "C25H35NO5",
+   "weight": 429.5,
+   "kind": "compound"
+  },
+  "meclizine": {
+   "cid": 4034,
+   "formula": "C25H27ClN2",
+   "weight": 390.9,
+   "kind": "compound"
+  },
+  "mecobalamin": {
+   "cid": 73415798,
+   "formula": "C63H91CoN13O14P",
+   "weight": 1344.4,
+   "kind": "compound"
+  },
+  "medroxyprogesterone": {
+   "cid": 10631,
+   "formula": "C22H32O3",
+   "weight": 344.5,
+   "kind": "compound"
+  },
+  "mefenamic_acid": {
+   "cid": 4044,
+   "formula": "C15H15NO2",
+   "weight": 241.28,
+   "kind": "compound"
+  },
+  "mefloquine": {
+   "cid": 4046,
+   "formula": "C17H16F6N2O",
+   "weight": 378.31,
+   "kind": "compound"
+  },
+  "megestrol": {
+   "cid": 19090,
+   "formula": "C22H30O3",
+   "weight": 342.5,
+   "kind": "compound"
+  },
+  "melatonin": {
+   "cid": 896,
+   "formula": "C13H16N2O2",
+   "weight": 232.28,
+   "kind": "compound"
+  },
+  "melitracen": {
+   "cid": 25382,
+   "formula": "C21H25N",
+   "weight": 291.4,
+   "kind": "compound"
+  },
+  "meloxicam": {
+   "cid": 54677470,
+   "formula": "C14H13N3O4S2",
+   "weight": 351.4,
+   "kind": "compound"
+  },
+  "memantine": {
+   "cid": 4054,
+   "formula": "C12H21N",
+   "weight": 179.3,
+   "kind": "compound"
+  },
+  "menadione": {
+   "cid": 4055,
+   "formula": "C11H8O2",
+   "weight": 172.18,
+   "kind": "compound"
+  },
+  "menadione_sodium_bisulfite": {
+   "cid": 23665888,
+   "formula": "C11H9NaO5S",
+   "weight": 276.24,
+   "kind": "compound"
+  },
+  "meningococcal_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "menotrophin": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "menthol": {
+   "cid": 1254,
+   "formula": "C10H20O",
+   "weight": 156.26,
+   "kind": "compound"
+  },
+  "mephenesin": {
+   "cid": 4059,
+   "formula": "C10H14O3",
+   "weight": 182.22,
+   "kind": "compound"
+  },
+  "mephentermine": {
+   "cid": 3677,
+   "formula": "C11H17N",
+   "weight": 163.26,
+   "kind": "compound"
+  },
+  "meropenem": {
+   "cid": 441130,
+   "formula": "C17H25N3O5S",
+   "weight": 383.5,
+   "kind": "compound"
+  },
+  "mesalazine": {
+   "cid": 4075,
+   "formula": "C7H7NO3",
+   "weight": 153.14,
+   "kind": "compound"
+  },
+  "mesna": {
+   "cid": 23662354,
+   "formula": "C2H5NaO3S2",
+   "weight": 164.18,
+   "kind": "compound"
+  },
+  "mesterolone": {
+   "cid": 15020,
+   "formula": "C20H32O2",
+   "weight": 304.5,
+   "kind": "compound"
+  },
+  "metadoxine": {
+   "cid": 115198,
+   "formula": "C13H18N2O6",
+   "weight": 298.29,
+   "kind": "compound"
+  },
+  "metamizole": {
+   "cid": 3111,
+   "formula": "C13H17N3O4S",
+   "weight": 311.36,
+   "kind": "compound"
+  },
+  "metaxalone": {
+   "cid": 15459,
+   "formula": "C12H15NO3",
+   "weight": 221.25,
+   "kind": "compound"
+  },
+  "metformin": {
+   "cid": 4091,
+   "formula": "C4H11N5",
+   "weight": 129.16,
+   "kind": "compound"
+  },
+  "methdilazine": {
+   "cid": 14677,
+   "formula": "C18H20N2S",
+   "weight": 296.4,
+   "kind": "compound"
+  },
+  "methimazole": {
+   "cid": 1349907,
+   "formula": "C4H6N2S",
+   "weight": 114.17,
+   "kind": "compound"
+  },
+  "methocarbamol": {
+   "cid": 4107,
+   "formula": "C11H15NO5",
+   "weight": 241.24,
+   "kind": "compound"
+  },
+  "methotrexate": {
+   "cid": 126941,
+   "formula": "C20H22N8O5",
+   "weight": 454.4,
+   "kind": "compound"
+  },
+  "methoxsalen": {
+   "cid": 4114,
+   "formula": "C12H8O4",
+   "weight": 216.19,
+   "kind": "compound"
+  },
+  "methyl_salicylate": {
+   "cid": 4133,
+   "formula": "C8H8O3",
+   "weight": 152.15,
+   "kind": "compound"
+  },
+  "methylcellulose": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "methyldopa": {
+   "cid": 38853,
+   "formula": "C10H13NO4",
+   "weight": 211.21,
+   "kind": "compound"
+  },
+  "methylergometrine": {
+   "cid": 8226,
+   "formula": "C20H25N3O2",
+   "weight": 339.4,
+   "kind": "compound"
+  },
+  "methylphenidate": {
+   "cid": 4158,
+   "formula": "C14H19NO2",
+   "weight": 233.31,
+   "kind": "compound"
+  },
+  "methylprednisolone": {
+   "cid": 6741,
+   "formula": "C22H30O5",
+   "weight": 374.5,
+   "kind": "compound"
+  },
+  "methylsulfonylmethane": {
+   "cid": 6213,
+   "formula": "C2H6O2S",
+   "weight": 94.14,
+   "kind": "compound"
+  },
+  "metoclopramide": {
+   "cid": 4168,
+   "formula": "C14H22ClN3O2",
+   "weight": 299.79,
+   "kind": "compound"
+  },
+  "metolazone": {
+   "cid": 4170,
+   "formula": "C16H16ClN3O3S",
+   "weight": 365.8,
+   "kind": "compound"
+  },
+  "metoprolol": {
+   "cid": 4171,
+   "formula": "C15H25NO3",
+   "weight": 267.36,
+   "kind": "compound"
+  },
+  "metronidazole": {
+   "cid": 4173,
+   "formula": "C6H9N3O3",
+   "weight": 171.15,
+   "kind": "compound"
+  },
+  "mexiletine": {
+   "cid": 4178,
+   "formula": "C11H17NO",
+   "weight": 179.26,
+   "kind": "compound"
+  },
+  "miconazole": {
+   "cid": 4189,
+   "formula": "C18H14Cl4N2O",
+   "weight": 416.1,
+   "kind": "compound"
+  },
+  "midazolam": {
+   "cid": 4192,
+   "formula": "C18H13ClFN3",
+   "weight": 325.8,
+   "kind": "compound"
+  },
+  "midodrine": {
+   "cid": 4195,
+   "formula": "C12H18N2O4",
+   "weight": 254.28,
+   "kind": "compound"
+  },
+  "mifepristone": {
+   "cid": 55245,
+   "formula": "C29H35NO2",
+   "weight": 429.6,
+   "kind": "compound"
+  },
+  "milnacipran": {
+   "cid": 65833,
+   "formula": "C15H22N2O",
+   "weight": 246.35,
+   "kind": "compound"
+  },
+  "miltefosine": {
+   "cid": 3599,
+   "formula": "C21H46NO4P",
+   "weight": 407.6,
+   "kind": "compound"
+  },
+  "mineral_oil": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "minocycline": {
+   "cid": 54675783,
+   "formula": "C23H27N3O7",
+   "weight": 457.5,
+   "kind": "compound"
+  },
+  "minoxidil": {
+   "cid": 4201,
+   "formula": "C9H15N5O",
+   "weight": 209.25,
+   "kind": "compound"
+  },
+  "mirabegron": {
+   "cid": 9865528,
+   "formula": "C21H24N4O2S",
+   "weight": 396.5,
+   "kind": "compound"
+  },
+  "mirtazapine": {
+   "cid": 4205,
+   "formula": "C17H19N3",
+   "weight": 265.35,
+   "kind": "compound"
+  },
+  "misoprostol": {
+   "cid": 5282381,
+   "formula": "C22H38O5",
+   "weight": 382.5,
+   "kind": "compound"
+  },
+  "mizolastine": {
+   "cid": 65906,
+   "formula": "C24H25FN6O",
+   "weight": 432.5,
+   "kind": "compound"
+  },
+  "modafinil": {
+   "cid": 4236,
+   "formula": "C15H15NO2S",
+   "weight": 273.4,
+   "kind": "compound"
+  },
+  "mometasone": {
+   "cid": 441335,
+   "formula": "C22H28Cl2O4",
+   "weight": 427.4,
+   "kind": "compound"
+  },
+  "monobenzone": {
+   "cid": 7638,
+   "formula": "C13H12O2",
+   "weight": 200.23,
+   "kind": "compound"
+  },
+  "montelukast": {
+   "cid": 5281040,
+   "formula": "C35H36ClNO3S",
+   "weight": 586.2,
+   "kind": "compound"
+  },
+  "morphine": {
+   "cid": 5288826,
+   "formula": "C17H19NO3",
+   "weight": 285.34,
+   "kind": "compound"
+  },
+  "mosapride": {
+   "cid": 119584,
+   "formula": "C21H25ClFN3O3",
+   "weight": 421.9,
+   "kind": "compound"
+  },
+  "moxifloxacin": {
+   "cid": 152946,
+   "formula": "C21H24FN3O4",
+   "weight": 401.4,
+   "kind": "compound"
+  },
+  "moxonidine": {
+   "cid": 4810,
+   "formula": "C9H12ClN5O",
+   "weight": 241.68,
+   "kind": "compound"
+  },
+  "mucopolysaccharide_polysulfate": {
+   "kind": "mixture",
+   "reason": "Animal-derived extract or preparation"
+  },
+  "mumps_virus_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "mupirocin": {
+   "cid": 446596,
+   "formula": "C26H44O9",
+   "weight": 500.6,
+   "kind": "compound"
+  },
+  "mycophenolate": {
+   "cid": 446541,
+   "formula": "C17H20O6",
+   "weight": 320.3,
+   "kind": "compound"
+  },
+  "mycophenolate_mofetil": {
+   "cid": 5281078,
+   "formula": "C23H31NO7",
+   "weight": 433.5,
+   "kind": "compound"
+  },
+  "myo_inositol": {
+   "cid": 892,
+   "formula": "C6H12O6",
+   "weight": 180.16,
+   "kind": "compound"
+  },
+  "n_acetylcarnosine": {
+   "cid": 9903482,
+   "formula": "C11H16N4O4",
+   "weight": 268.27,
+   "kind": "compound"
+  },
+  "n_butyl_2_cyanoacrylate": {
+   "cid": 23087,
+   "formula": "C8H11NO2",
+   "weight": 153.18,
+   "kind": "compound"
+  },
+  "nadifloxacin": {
+   "cid": 4410,
+   "formula": "C19H21FN2O4",
+   "weight": 360.4,
+   "kind": "compound"
+  },
+  "naftopidil": {
+   "cid": 4418,
+   "formula": "C24H28N2O3",
+   "weight": 392.5,
+   "kind": "compound"
+  },
+  "nalbuphine": {
+   "cid": 5311304,
+   "formula": "C21H27NO4",
+   "weight": 357.4,
+   "kind": "compound"
+  },
+  "nalidixic_acid": {
+   "cid": 4421,
+   "formula": "C12H12N2O3",
+   "weight": 232.23,
+   "kind": "compound"
+  },
+  "naloxone": {
+   "cid": 5284596,
+   "formula": "C19H21NO4",
+   "weight": 327.4,
+   "kind": "compound"
+  },
+  "naltrexone": {
+   "cid": 5360515,
+   "formula": "C20H23NO4",
+   "weight": 341.4,
+   "kind": "compound"
+  },
+  "nandrolone": {
+   "cid": 9904,
+   "formula": "C18H26O2",
+   "weight": 274.4,
+   "kind": "compound"
+  },
+  "naphazoline": {
+   "cid": 4436,
+   "formula": "C14H14N2",
+   "weight": 210.27,
+   "kind": "compound"
+  },
+  "naproxen": {
+   "cid": 156391,
+   "formula": "C14H14O3",
+   "weight": 230.26,
+   "kind": "compound"
+  },
+  "natamycin": {
+   "cid": 5284447,
+   "formula": "C33H47NO13",
+   "weight": 665.7,
+   "kind": "compound"
+  },
+  "nebivolol": {
+   "cid": 71301,
+   "formula": "C22H25F2NO4",
+   "weight": 405.4,
+   "kind": "compound"
+  },
+  "nefopam": {
+   "cid": 4450,
+   "formula": "C17H19NO",
+   "weight": 253.34,
+   "kind": "compound"
+  },
+  "neomycin": {
+   "kind": "mixture",
+   "reason": "Antibiotic made of several related compounds"
+  },
+  "neostigmine": {
+   "cid": 4456,
+   "formula": "C12H19N2O2+",
+   "weight": 223.29,
+   "kind": "compound"
+  },
+  "nepafenac": {
+   "cid": 151075,
+   "formula": "C15H14N2O2",
+   "weight": 254.28,
+   "kind": "compound"
+  },
+  "netarsudil": {
+   "cid": 66599893,
+   "formula": "C28H27N3O3",
+   "weight": 453.5,
+   "kind": "compound"
+  },
+  "netilmicin": {
+   "cid": 441306,
+   "formula": "C21H41N5O7",
+   "weight": 475.6,
+   "kind": "compound"
+  },
+  "nevirapine": {
+   "cid": 4463,
+   "formula": "C15H14N4O",
+   "weight": 266.3,
+   "kind": "compound"
+  },
+  "nicergoline": {
+   "cid": 34040,
+   "formula": "C24H26BrN3O3",
+   "weight": 484.4,
+   "kind": "compound"
+  },
+  "niclosamide": {
+   "cid": 4477,
+   "formula": "C13H8Cl2N2O4",
+   "weight": 327.12,
+   "kind": "compound"
+  },
+  "nicorandil": {
+   "cid": 47528,
+   "formula": "C8H9N3O4",
+   "weight": 211.17,
+   "kind": "compound"
+  },
+  "nicotinamide": {
+   "cid": 936,
+   "formula": "C6H6N2O",
+   "weight": 122.12,
+   "kind": "compound"
+  },
+  "nicotine": {
+   "cid": 89594,
+   "formula": "C10H14N2",
+   "weight": 162.23,
+   "kind": "compound"
+  },
+  "nicotinic_acid": {
+   "cid": 938,
+   "formula": "C6H5NO2",
+   "weight": 123.11,
+   "kind": "compound"
+  },
+  "nifedipine": {
+   "cid": 4485,
+   "formula": "C17H18N2O6",
+   "weight": 346.3,
+   "kind": "compound"
+  },
+  "nimesulide": {
+   "cid": 4495,
+   "formula": "C13H12N2O5S",
+   "weight": 308.31,
+   "kind": "compound"
+  },
+  "nimodipine": {
+   "cid": 4497,
+   "formula": "C21H26N2O7",
+   "weight": 418.4,
+   "kind": "compound"
+  },
+  "nintedanib": {
+   "cid": 135423438,
+   "formula": "C31H33N5O4",
+   "weight": 539.6,
+   "kind": "compound"
+  },
+  "nirmatrelvir": {
+   "cid": 155903259,
+   "formula": "C23H32F3N5O4",
+   "weight": 499.5,
+   "kind": "compound"
+  },
+  "nitazoxanide": {
+   "cid": 41684,
+   "formula": "C12H9N3O5S",
+   "weight": 307.28,
+   "kind": "compound"
+  },
+  "nitrazepam": {
+   "cid": 4506,
+   "formula": "C15H11N3O3",
+   "weight": 281.27,
+   "kind": "compound"
+  },
+  "nitric_oxide": {
+   "cid": 145068,
+   "formula": "NO",
+   "weight": 30.006,
+   "kind": "compound"
+  },
+  "nitrofurantoin": {
+   "cid": 6604200,
+   "formula": "C8H6N4O5",
+   "weight": 238.16,
+   "kind": "compound"
+  },
+  "nitrofurazone": {
+   "cid": 5447130,
+   "formula": "C6H6N4O4",
+   "weight": 198.14,
+   "kind": "compound"
+  },
+  "nitroglycerin": {
+   "cid": 4510,
+   "formula": "C3H5N3O9",
+   "weight": 227.09,
+   "kind": "compound"
+  },
+  "nivolumab": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "norepinephrine": {
+   "cid": 439260,
+   "formula": "C8H11NO3",
+   "weight": 169.18,
+   "kind": "compound"
+  },
+  "norethisterone": {
+   "cid": 6230,
+   "formula": "C20H26O2",
+   "weight": 298.4,
+   "kind": "compound"
+  },
+  "norfloxacin": {
+   "cid": 4539,
+   "formula": "C16H18FN3O3",
+   "weight": 319.33,
+   "kind": "compound"
+  },
+  "norgestrel": {
+   "cid": 4542,
+   "formula": "C21H28O2",
+   "weight": 312.4,
+   "kind": "compound"
+  },
+  "nortriptyline": {
+   "cid": 4543,
+   "formula": "C19H21N",
+   "weight": 263.4,
+   "kind": "compound"
+  },
+  "noscapine": {
+   "cid": 275196,
+   "formula": "C22H23NO7",
+   "weight": 413.4,
+   "kind": "compound"
+  },
+  "obeticholic_acid": {
+   "cid": 447715,
+   "formula": "C26H44O4",
+   "weight": 420.6,
+   "kind": "compound"
+  },
+  "octenidine": {
+   "cid": 51167,
+   "formula": "C36H62N4",
+   "weight": 550.9,
+   "kind": "compound"
+  },
+  "octinoxate": {
+   "cid": 5355130,
+   "formula": "C18H26O3",
+   "weight": 290.4,
+   "kind": "compound"
+  },
+  "octreotide": {
+   "cid": 448601,
+   "formula": "C49H66N10O10S2",
+   "weight": 1019.2,
+   "kind": "compound"
+  },
+  "ofloxacin": {
+   "cid": 4583,
+   "formula": "C18H20FN3O4",
+   "weight": 361.4,
+   "kind": "compound"
+  },
+  "olanzapine": {
+   "cid": 135398745,
+   "formula": "C17H20N4S",
+   "weight": 312.4,
+   "kind": "compound"
+  },
+  "olaparib": {
+   "cid": 23725625,
+   "formula": "C24H23FN4O3",
+   "weight": 434.5,
+   "kind": "compound"
+  },
+  "olive_oil": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "olmesartan": {
+   "cid": 158781,
+   "formula": "C24H26N6O3",
+   "weight": 446.5,
+   "kind": "compound"
+  },
+  "olopatadine": {
+   "cid": 5281071,
+   "formula": "C21H23NO3",
+   "weight": 337.4,
+   "kind": "compound"
+  },
+  "omalizumab": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "omega_3_fatty_acid": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "omeprazole": {
+   "cid": 4594,
+   "formula": "C17H19N3O3S",
+   "weight": 345.4,
+   "kind": "compound"
+  },
+  "ondansetron": {
+   "cid": 4595,
+   "formula": "C18H19N3O",
+   "weight": 293.4,
+   "kind": "compound"
+  },
+  "opipramol": {
+   "cid": 9417,
+   "formula": "C23H29N3O",
+   "weight": 363.5,
+   "kind": "compound"
+  },
+  "orciprenaline": {
+   "cid": 4086,
+   "formula": "C11H17NO3",
+   "weight": 211.26,
+   "kind": "compound"
+  },
+  "orlistat": {
+   "cid": 3034010,
+   "formula": "C29H53NO5",
+   "weight": 495.7,
+   "kind": "compound"
+  },
+  "ornidazole": {
+   "cid": 28061,
+   "formula": "C7H10ClN3O3",
+   "weight": 219.62,
+   "kind": "compound"
+  },
+  "ornithine": {
+   "cid": 6262,
+   "formula": "C5H12N2O2",
+   "weight": 132.16,
+   "kind": "compound"
+  },
+  "oseltamivir": {
+   "cid": 65028,
+   "formula": "C16H28N2O4",
+   "weight": 312.4,
+   "kind": "compound"
+  },
+  "osimertinib": {
+   "cid": 71496458,
+   "formula": "C28H33N7O2",
+   "weight": 499.6,
+   "kind": "compound"
+  },
+  "otilonium": {
+   "cid": 72093,
+   "formula": "C29H43N2O4+",
+   "weight": 483.7,
+   "kind": "compound"
+  },
+  "oxaceprol": {
+   "cid": 65784,
+   "formula": "C7H11NO4",
+   "weight": 173.17,
+   "kind": "compound"
+  },
+  "oxaliplatin": {
+   "cid": 9887053,
+   "formula": "C8H14N2O4Pt",
+   "weight": 397.29,
+   "kind": "compound"
+  },
+  "oxcarbazepine": {
+   "cid": 34312,
+   "formula": "C15H12N2O2",
+   "weight": 252.27,
+   "kind": "compound"
+  },
+  "oxetacaine": {
+   "cid": 4621,
+   "formula": "C28H41N3O3",
+   "weight": 467.6,
+   "kind": "compound"
+  },
+  "oxiconazole": {
+   "cid": 5353853,
+   "formula": "C18H13Cl4N3O",
+   "weight": 429.1,
+   "kind": "compound"
+  },
+  "oxybutynin": {
+   "cid": 4634,
+   "formula": "C22H31NO3",
+   "weight": 357.5,
+   "kind": "compound"
+  },
+  "oxychloro_complex": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "oxymetazoline": {
+   "cid": 4636,
+   "formula": "C16H24N2O",
+   "weight": 260.37,
+   "kind": "compound"
+  },
+  "oxytetracycline": {
+   "cid": 54675779,
+   "formula": "C22H24N2O9",
+   "weight": 460.4,
+   "kind": "compound"
+  },
+  "oxytocics_and_prostaglandin_e1_e2_and_products_for_cervical_dilatation": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "oxytocin": {
+   "cid": 439302,
+   "formula": "C43H66N12O12S2",
+   "weight": 1007.2,
+   "kind": "compound"
+  },
+  "ozenoxacin": {
+   "cid": 9863827,
+   "formula": "C21H21N3O3",
+   "weight": 363.4,
+   "kind": "compound"
+  },
+  "paclitaxel": {
+   "cid": 36314,
+   "formula": "C47H51NO14",
+   "weight": 853.9,
+   "kind": "compound"
+  },
+  "paliperidone": {
+   "cid": 115237,
+   "formula": "C23H27FN4O3",
+   "weight": 426.5,
+   "kind": "compound"
+  },
+  "palonosetron": {
+   "cid": 6337614,
+   "formula": "C19H24N2O",
+   "weight": 296.4,
+   "kind": "compound"
+  },
+  "pamabrom": {
+   "cid": 11806,
+   "formula": "C11H18BrN5O3",
+   "weight": 348.2,
+   "kind": "compound"
+  },
+  "pancreatin": {
+   "kind": "biologic",
+   "reason": "Enzyme (protein)"
+  },
+  "pantoprazole": {
+   "cid": 4679,
+   "formula": "C16H15F2N3O4S",
+   "weight": 383.4,
+   "kind": "compound"
+  },
+  "pantothenic_acid": {
+   "cid": 6613,
+   "formula": "C9H17NO5",
+   "weight": 219.23,
+   "kind": "compound"
+  },
+  "papain": {
+   "kind": "biologic",
+   "reason": "Enzyme (protein)"
+  },
+  "papaverine": {
+   "cid": 4680,
+   "formula": "C20H21NO4",
+   "weight": 339.4,
+   "kind": "compound"
+  },
+  "paracetamol": {
+   "cid": 1983,
+   "formula": "C8H9NO2",
+   "weight": 151.16,
+   "kind": "compound"
+  },
+  "paradichlorobenzene": {
+   "cid": 4685,
+   "formula": "C6H4Cl2",
+   "weight": 147,
+   "kind": "compound"
+  },
+  "parecoxib": {
+   "cid": 119828,
+   "formula": "C19H18N2O4S",
+   "weight": 370.4,
+   "kind": "compound"
+  },
+  "paroxetine": {
+   "cid": 43815,
+   "formula": "C19H20FNO3",
+   "weight": 329.4,
+   "kind": "compound"
+  },
+  "pazopanib": {
+   "cid": 10113978,
+   "formula": "C21H23N7O2S",
+   "weight": 437.5,
+   "kind": "compound"
+  },
+  "pefloxacin": {
+   "cid": 51081,
+   "formula": "C17H20FN3O3",
+   "weight": 333.36,
+   "kind": "compound"
+  },
+  "pegaspargase": {
+   "kind": "biologic",
+   "reason": "Enzyme (protein)"
+  },
+  "pegfilgrastim": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "pegylated_recombinant_human_erythropoietin": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "pembrolizumab": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "penfluridol": {
+   "cid": 33630,
+   "formula": "C28H27ClF5NO",
+   "weight": 524,
+   "kind": "compound"
+  },
+  "penicillamine": {
+   "cid": 5852,
+   "formula": "C5H11NO2S",
+   "weight": 149.21,
+   "kind": "compound"
+  },
+  "penicillin_g": {
+   "cid": 5904,
+   "formula": "C16H18N2O4S",
+   "weight": 334.4,
+   "kind": "compound"
+  },
+  "penicillin_v": {
+   "cid": 6869,
+   "formula": "C16H18N2O5S",
+   "weight": 350.4,
+   "kind": "compound"
+  },
+  "pentazocine": {
+   "cid": 441278,
+   "formula": "C19H27NO",
+   "weight": 285.4,
+   "kind": "compound"
+  },
+  "pentosan_polysulfate": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "pentoxifylline": {
+   "cid": 4740,
+   "formula": "C13H18N4O3",
+   "weight": 278.31,
+   "kind": "compound"
+  },
+  "pepsin": {
+   "kind": "biologic",
+   "reason": "Enzyme (protein)"
+  },
+  "perampanel": {
+   "cid": 9924495,
+   "formula": "C23H15N3O",
+   "weight": 349.4,
+   "kind": "compound"
+  },
+  "perindopril_erbumine": {
+   "cid": 441313,
+   "formula": "C23H43N3O5",
+   "weight": 441.6,
+   "kind": "compound"
+  },
+  "permethrin": {
+   "cid": 40326,
+   "formula": "C21H20Cl2O3",
+   "weight": 391.3,
+   "kind": "compound"
+  },
+  "pertussis_toxoid": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "phenazone": {
+   "cid": 2206,
+   "formula": "C11H12N2O",
+   "weight": 188.23,
+   "kind": "compound"
+  },
+  "phenazopyridine": {
+   "cid": 4756,
+   "formula": "C11H11N5",
+   "weight": 213.24,
+   "kind": "compound"
+  },
+  "pheniramine": {
+   "cid": 4761,
+   "formula": "C16H20N2",
+   "weight": 240.34,
+   "kind": "compound"
+  },
+  "phenobarbital": {
+   "cid": 4763,
+   "formula": "C12H12N2O3",
+   "weight": 232.23,
+   "kind": "compound"
+  },
+  "phenolphthalein": {
+   "cid": 4764,
+   "formula": "C20H14O4",
+   "weight": 318.3,
+   "kind": "compound"
+  },
+  "phenoxyethanol": {
+   "cid": 31236,
+   "formula": "C8H10O2",
+   "weight": 138.16,
+   "kind": "compound"
+  },
+  "phenyl_mercuric": {
+   "kind": "not_found",
+   "reason": "No PubChem record with a formula under this name"
+  },
+  "phenylephrine": {
+   "cid": 6041,
+   "formula": "C9H13NO2",
+   "weight": 167.2,
+   "kind": "compound"
+  },
+  "phenylpropanolamine": {
+   "cid": 10297,
+   "formula": "C9H13NO",
+   "weight": 151.21,
+   "kind": "compound"
+  },
+  "phenytoin": {
+   "cid": 1775,
+   "formula": "C15H12N2O2",
+   "weight": 252.27,
+   "kind": "compound"
+  },
+  "pholcodine": {
+   "cid": 5311356,
+   "formula": "C23H30N2O4",
+   "weight": 398.5,
+   "kind": "compound"
+  },
+  "phytomenadione": {
+   "cid": 5284607,
+   "formula": "C31H46O2",
+   "weight": 450.7,
+   "kind": "compound"
+  },
+  "pidotimod": {
+   "cid": 65944,
+   "formula": "C9H12N2O4S",
+   "weight": 244.27,
+   "kind": "compound"
+  },
+  "pilocarpine": {
+   "cid": 5910,
+   "formula": "C11H16N2O2",
+   "weight": 208.26,
+   "kind": "compound"
+  },
+  "pimecrolimus": {
+   "cid": 6509979,
+   "formula": "C43H68ClNO11",
+   "weight": 810.4,
+   "kind": "compound"
+  },
+  "pinaverium": {
+   "cid": 40704,
+   "formula": "C26H41BrNO4+",
+   "weight": 511.5,
+   "kind": "compound"
+  },
+  "pine_bark_extract": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "pioglitazone": {
+   "cid": 4829,
+   "formula": "C19H20N2O3S",
+   "weight": 356.4,
+   "kind": "compound"
+  },
+  "piperacillin": {
+   "cid": 43672,
+   "formula": "C23H27N5O7S",
+   "weight": 517.6,
+   "kind": "compound"
+  },
+  "piperaquine": {
+   "cid": 122262,
+   "formula": "C29H32Cl2N6",
+   "weight": 535.5,
+   "kind": "compound"
+  },
+  "piperazine": {
+   "cid": 4837,
+   "formula": "C4H10N2",
+   "weight": 86.14,
+   "kind": "compound"
+  },
+  "piracetam": {
+   "cid": 4843,
+   "formula": "C6H10N2O2",
+   "weight": 142.16,
+   "kind": "compound"
+  },
+  "pirfenidone": {
+   "cid": 40632,
+   "formula": "C12H11NO",
+   "weight": 185.22,
+   "kind": "compound"
+  },
+  "piroctone_olamine": {
+   "cid": 50258,
+   "formula": "C16H30N2O3",
+   "weight": 298.42,
+   "kind": "compound"
+  },
+  "piroxicam": {
+   "cid": 54676228,
+   "formula": "C15H13N3O4S",
+   "weight": 331.3,
+   "kind": "compound"
+  },
+  "pitavastatin": {
+   "cid": 5282452,
+   "formula": "C25H24FNO4",
+   "weight": 421.5,
+   "kind": "compound"
+  },
+  "placenta_extracts": {
+   "kind": "mixture",
+   "reason": "Animal-derived extract or preparation"
+  },
+  "pneumococcal_13_valent_conjugate_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "pneumococcal_polysaccharide_conjugate_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "pneumococcal_polysaccharide_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "podophyllum_resin": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "polidocanol": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "polio_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "poliomyelitis_virus_type_1": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "poliomyelitis_virus_type_2": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "polyethylene_glycol": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "polymyxin_b": {
+   "kind": "mixture",
+   "reason": "Antibiotic made of several related compounds"
+  },
+  "polypodium_leucotomos_extract": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "polyvinyl_alcohol": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "posaconazole": {
+   "cid": 468595,
+   "formula": "C37H42F2N8O4",
+   "weight": 700.8,
+   "kind": "compound"
+  },
+  "potassium_chloride": {
+   "cid": 4873,
+   "formula": "ClK",
+   "weight": 74.55,
+   "kind": "compound"
+  },
+  "potassium_citrate": {
+   "cid": 2735208,
+   "formula": "C6H7K3O8",
+   "weight": 324.41,
+   "kind": "compound"
+  },
+  "potassium_magnesium_citrate": {
+   "cid": 10437763,
+   "formula": "C12H10K4MgO14",
+   "weight": 558.9,
+   "kind": "compound"
+  },
+  "potassium_nitrate": {
+   "cid": 24434,
+   "formula": "KNO3",
+   "weight": 101.103,
+   "kind": "compound"
+  },
+  "potassium_sulfate": {
+   "cid": 24507,
+   "formula": "K2O4S",
+   "weight": 174.26,
+   "kind": "compound"
+  },
+  "povidone_iodine": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "pralidoxime": {
+   "cid": 135398747,
+   "formula": "C7H9N2O+",
+   "weight": 137.16,
+   "kind": "compound"
+  },
+  "pramipexole": {
+   "cid": 119570,
+   "formula": "C10H17N3S",
+   "weight": 211.33,
+   "kind": "compound"
+  },
+  "pramoxine": {
+   "cid": 4886,
+   "formula": "C17H27NO3",
+   "weight": 293.4,
+   "kind": "compound"
+  },
+  "prasugrel": {
+   "cid": 6918456,
+   "formula": "C20H20FNO3S",
+   "weight": 373.4,
+   "kind": "compound"
+  },
+  "praziquantel": {
+   "cid": 4891,
+   "formula": "C19H24N2O2",
+   "weight": 312.4,
+   "kind": "compound"
+  },
+  "prazosin": {
+   "cid": 4893,
+   "formula": "C19H21N5O4",
+   "weight": 383.4,
+   "kind": "compound"
+  },
+  "prednisolone": {
+   "cid": 5755,
+   "formula": "C21H28O5",
+   "weight": 360.4,
+   "kind": "compound"
+  },
+  "pregabalin": {
+   "cid": 5486971,
+   "formula": "C8H17NO2",
+   "weight": 159.23,
+   "kind": "compound"
+  },
+  "prilocaine": {
+   "cid": 4906,
+   "formula": "C13H20N2O",
+   "weight": 220.31,
+   "kind": "compound"
+  },
+  "primaquine": {
+   "cid": 4908,
+   "formula": "C15H21N3O",
+   "weight": 259.35,
+   "kind": "compound"
+  },
+  "primidone": {
+   "cid": 4909,
+   "formula": "C12H14N2O2",
+   "weight": 218.25,
+   "kind": "compound"
+  },
+  "proanthocyanidin": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "probenecid": {
+   "cid": 4911,
+   "formula": "C13H19NO4S",
+   "weight": 285.36,
+   "kind": "compound"
+  },
+  "procaine": {
+   "cid": 4914,
+   "formula": "C13H20N2O2",
+   "weight": 236.31,
+   "kind": "compound"
+  },
+  "procarbazine": {
+   "cid": 4915,
+   "formula": "C12H19N3O",
+   "weight": 221.3,
+   "kind": "compound"
+  },
+  "prochlorperazine": {
+   "cid": 4917,
+   "formula": "C20H24ClN3S",
+   "weight": 373.9,
+   "kind": "compound"
+  },
+  "procyclidine": {
+   "cid": 4919,
+   "formula": "C19H29NO",
+   "weight": 287.4,
+   "kind": "compound"
+  },
+  "progesterone": {
+   "cid": 5994,
+   "formula": "C21H30O2",
+   "weight": 314.5,
+   "kind": "compound"
+  },
+  "proguanil": {
+   "cid": 6178111,
+   "formula": "C11H16ClN5",
+   "weight": 253.73,
+   "kind": "compound"
+  },
+  "promethazine": {
+   "cid": 4927,
+   "formula": "C17H20N2S",
+   "weight": 284.4,
+   "kind": "compound"
+  },
+  "proparacaine": {
+   "cid": 4935,
+   "formula": "C16H26N2O3",
+   "weight": 294.39,
+   "kind": "compound"
+  },
+  "propofol": {
+   "cid": 4943,
+   "formula": "C12H18O",
+   "weight": 178.27,
+   "kind": "compound"
+  },
+  "propranolol": {
+   "cid": 4946,
+   "formula": "C16H21NO2",
+   "weight": 259.34,
+   "kind": "compound"
+  },
+  "propyl_thiouracil": {
+   "cid": 657298,
+   "formula": "C7H10N2OS",
+   "weight": 170.23,
+   "kind": "compound"
+  },
+  "propylene_glycol": {
+   "cid": 1030,
+   "formula": "C3H8O2",
+   "weight": 76.09,
+   "kind": "compound"
+  },
+  "protamine": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "prucalopride": {
+   "cid": 3052762,
+   "formula": "C18H26ClN3O3",
+   "weight": 367.9,
+   "kind": "compound"
+  },
+  "prulifloxacin": {
+   "cid": 65947,
+   "formula": "C21H20FN3O6S",
+   "weight": 461.5,
+   "kind": "compound"
+  },
+  "pseudoephedrine": {
+   "cid": 7028,
+   "formula": "C10H15NO",
+   "weight": 165.23,
+   "kind": "compound"
+  },
+  "pyrantel": {
+   "cid": 708857,
+   "formula": "C11H14N2S",
+   "weight": 206.31,
+   "kind": "compound"
+  },
+  "pyrazinamide": {
+   "cid": 1046,
+   "formula": "C5H5N3O",
+   "weight": 123.11,
+   "kind": "compound"
+  },
+  "pyridostigmine": {
+   "cid": 4991,
+   "formula": "C9H13N2O2+",
+   "weight": 181.21,
+   "kind": "compound"
+  },
+  "pyridoxal_5_phasphate": {
+   "cid": 1051,
+   "formula": "C8H10NO6P",
+   "weight": 247.14,
+   "kind": "compound"
+  },
+  "pyridoxal_5_phosphate": {
+   "cid": 1051,
+   "formula": "C8H10NO6P",
+   "weight": 247.14,
+   "kind": "compound"
+  },
+  "pyridoxamine": {
+   "cid": 1052,
+   "formula": "C8H12N2O2",
+   "weight": 168.19,
+   "kind": "compound"
+  },
+  "pyridoxine": {
+   "cid": 1054,
+   "formula": "C8H11NO3",
+   "weight": 169.18,
+   "kind": "compound"
+  },
+  "pyrimethamine": {
+   "cid": 4993,
+   "formula": "C12H13ClN4",
+   "weight": 248.71,
+   "kind": "compound"
+  },
+  "pyritinol": {
+   "cid": 14190,
+   "formula": "C16H20N2O4S2",
+   "weight": 368.5,
+   "kind": "compound"
+  },
+  "quetiapine": {
+   "cid": 5002,
+   "formula": "C21H25N3O2S",
+   "weight": 383.5,
+   "kind": "compound"
+  },
+  "quinapril": {
+   "cid": 54892,
+   "formula": "C25H30N2O5",
+   "weight": 438.5,
+   "kind": "compound"
+  },
+  "quinine": {
+   "cid": 3034034,
+   "formula": "C20H24N2O2",
+   "weight": 324.4,
+   "kind": "compound"
+  },
+  "quiniodochlor": {
+   "cid": 2788,
+   "formula": "C9H5ClINO",
+   "weight": 305.5,
+   "kind": "compound"
+  },
+  "rabeprazole": {
+   "cid": 5029,
+   "formula": "C18H21N3O3S",
+   "weight": 359.4,
+   "kind": "compound"
+  },
+  "rabies_human_monoclonal_antibody": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "rabies_vaccine_human": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "racecadotril": {
+   "cid": 107751,
+   "formula": "C21H23NO4S",
+   "weight": 385.5,
+   "kind": "compound"
+  },
+  "racemethionine": {
+   "cid": 876,
+   "formula": "C5H11NO2S",
+   "weight": 149.21,
+   "kind": "compound"
+  },
+  "raloxifene": {
+   "cid": 5035,
+   "formula": "C28H27NO4S",
+   "weight": 473.6,
+   "kind": "compound"
+  },
+  "raltegravir": {
+   "cid": 54671008,
+   "formula": "C20H21FN6O5",
+   "weight": 444.4,
+   "kind": "compound"
+  },
+  "ramipril": {
+   "cid": 5362129,
+   "formula": "C23H32N2O5",
+   "weight": 416.5,
+   "kind": "compound"
+  },
+  "ramosetron": {
+   "cid": 108000,
+   "formula": "C17H17N3O",
+   "weight": 279.34,
+   "kind": "compound"
+  },
+  "ranibizumab": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "ranitidine": {
+   "cid": 3001055,
+   "formula": "C13H22N4O3S",
+   "weight": 314.41,
+   "kind": "compound"
+  },
+  "ranolazine": {
+   "cid": 56959,
+   "formula": "C24H33N3O4",
+   "weight": 427.5,
+   "kind": "compound"
+  },
+  "rasagiline": {
+   "cid": 3052776,
+   "formula": "C12H13N",
+   "weight": 171.24,
+   "kind": "compound"
+  },
+  "rebamipide": {
+   "cid": 5042,
+   "formula": "C19H15ClN2O4",
+   "weight": 370.8,
+   "kind": "compound"
+  },
+  "recombinant_follicle_stimulating_hormone": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "recombinant_human_epidermal_growth_factor": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "recombinant_human_erythropoietin_alfa": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "regorafenib": {
+   "cid": 11167602,
+   "formula": "C21H15ClF4N4O3",
+   "weight": 482.8,
+   "kind": "compound"
+  },
+  "remogliflozin_etabonate": {
+   "cid": 9871420,
+   "formula": "C26H38N2O9",
+   "weight": 522.6,
+   "kind": "compound"
+  },
+  "repaglinide": {
+   "cid": 65981,
+   "formula": "C27H36N2O4",
+   "weight": 452.6,
+   "kind": "compound"
+  },
+  "resveratrol": {
+   "cid": 445154,
+   "formula": "C14H12O3",
+   "weight": 228.24,
+   "kind": "compound"
+  },
+  "reteplase": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "retinol": {
+   "cid": 445354,
+   "formula": "C20H30O",
+   "weight": 286.5,
+   "kind": "compound"
+  },
+  "ribavirin": {
+   "cid": 37542,
+   "formula": "C8H12N4O5",
+   "weight": 244.2,
+   "kind": "compound"
+  },
+  "ribociclib": {
+   "cid": 44631912,
+   "formula": "C23H30N8O",
+   "weight": 434.5,
+   "kind": "compound"
+  },
+  "riboflavin": {
+   "cid": 493570,
+   "formula": "C17H20N4O6",
+   "weight": 376.4,
+   "kind": "compound"
+  },
+  "rifampicin": {
+   "cid": 135398735,
+   "formula": "C43H58N4O12",
+   "weight": 822.9,
+   "kind": "compound"
+  },
+  "rifaximin": {
+   "cid": 6436173,
+   "formula": "C43H51N3O11",
+   "weight": 785.9,
+   "kind": "compound"
+  },
+  "riluzole": {
+   "cid": 5070,
+   "formula": "C8H5F3N2OS",
+   "weight": 234.2,
+   "kind": "compound"
+  },
+  "ringer_s_lactate": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "riociguat": {
+   "cid": 11304743,
+   "formula": "C20H19FN8O2",
+   "weight": 422.4,
+   "kind": "compound"
+  },
+  "ripasudil": {
+   "cid": 9863672,
+   "formula": "C15H18FN3O2S",
+   "weight": 323.4,
+   "kind": "compound"
+  },
+  "risedronate": {
+   "cid": 5245,
+   "formula": "C7H11NO7P2",
+   "weight": 283.11,
+   "kind": "compound"
+  },
+  "risperidone": {
+   "cid": 5073,
+   "formula": "C23H27FN4O2",
+   "weight": 410.5,
+   "kind": "compound"
+  },
+  "ritodrine": {
+   "cid": 33572,
+   "formula": "C17H21NO3",
+   "weight": 287.35,
+   "kind": "compound"
+  },
+  "ritonavir": {
+   "cid": 392622,
+   "formula": "C37H48N6O5S2",
+   "weight": 720.9,
+   "kind": "compound"
+  },
+  "rituximab": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "rivaroxaban": {
+   "cid": 9875401,
+   "formula": "C19H18ClN3O5S",
+   "weight": 435.9,
+   "kind": "compound"
+  },
+  "rivastigmine": {
+   "cid": 77991,
+   "formula": "C14H22N2O2",
+   "weight": 250.34,
+   "kind": "compound"
+  },
+  "rizatriptan": {
+   "cid": 5078,
+   "formula": "C15H19N5",
+   "weight": 269.34,
+   "kind": "compound"
+  },
+  "rofecoxib": {
+   "cid": 5090,
+   "formula": "C17H14O4S",
+   "weight": 314.4,
+   "kind": "compound"
+  },
+  "roflumilast": {
+   "cid": 449193,
+   "formula": "C17H14Cl2F2N2O3",
+   "weight": 403.2,
+   "kind": "compound"
+  },
+  "romiplostim": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "ropinirole": {
+   "cid": 5095,
+   "formula": "C16H24N2O",
+   "weight": 260.37,
+   "kind": "compound"
+  },
+  "ropivacaine": {
+   "cid": 175805,
+   "formula": "C17H26N2O",
+   "weight": 274.4,
+   "kind": "compound"
+  },
+  "rosuvastatin": {
+   "cid": 446157,
+   "formula": "C22H28FN3O6S",
+   "weight": 481.5,
+   "kind": "compound"
+  },
+  "rotavirus_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "roxithromycin": {
+   "cid": 6915744,
+   "formula": "C41H76N2O15",
+   "weight": 837,
+   "kind": "compound"
+  },
+  "rubella_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "rucaparib": {
+   "cid": 9931954,
+   "formula": "C19H18FN3O",
+   "weight": 323.4,
+   "kind": "compound"
+  },
+  "rupatadine": {
+   "cid": 133017,
+   "formula": "C26H26ClN3",
+   "weight": 416,
+   "kind": "compound"
+  },
+  "rutin": {
+   "cid": 5280805,
+   "formula": "C27H30O16",
+   "weight": 610.5,
+   "kind": "compound"
+  },
+  "rutoside": {
+   "cid": 5280805,
+   "formula": "C27H30O16",
+   "weight": 610.5,
+   "kind": "compound"
+  },
+  "ruxolitinib": {
+   "cid": 25126798,
+   "formula": "C17H18N6",
+   "weight": 306.4,
+   "kind": "compound"
+  },
+  "s_adenosyl_l_methoinine_disulfate_tosylate": {
+   "cid": 45072193,
+   "formula": "C22H34N6O16S4",
+   "weight": 766.8,
+   "kind": "compound"
+  },
+  "s_etodolac": {
+   "cid": 688461,
+   "formula": "C17H21NO3",
+   "weight": 287.35,
+   "kind": "compound"
+  },
+  "s_metoprolol": {
+   "cid": 157716,
+   "formula": "C15H25NO3",
+   "weight": 267.36,
+   "kind": "compound"
+  },
+  "saccharomyces_boulardii": {
+   "kind": "biologic",
+   "reason": "Live microorganism or bacterial preparation"
+  },
+  "sacubitril": {
+   "cid": 9811834,
+   "formula": "C24H29NO5",
+   "weight": 411.5,
+   "kind": "compound"
+  },
+  "safinamide": {
+   "cid": 131682,
+   "formula": "C17H19FN2O2",
+   "weight": 302.34,
+   "kind": "compound"
+  },
+  "salbutamol": {
+   "cid": 2083,
+   "formula": "C13H21NO3",
+   "weight": 239.31,
+   "kind": "compound"
+  },
+  "salicylic_acid": {
+   "cid": 338,
+   "formula": "C7H6O3",
+   "weight": 138.12,
+   "kind": "compound"
+  },
+  "saline": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "salmeterol": {
+   "cid": 5152,
+   "formula": "C25H37NO4",
+   "weight": 415.6,
+   "kind": "compound"
+  },
+  "saroglitazar": {
+   "cid": 60151560,
+   "formula": "C25H29NO4S",
+   "weight": 439.6,
+   "kind": "compound"
+  },
+  "satranidazole": {
+   "cid": 41841,
+   "formula": "C8H11N5O5S",
+   "weight": 289.27,
+   "kind": "compound"
+  },
+  "saxagliptin": {
+   "cid": 11243969,
+   "formula": "C18H25N3O2",
+   "weight": 315.4,
+   "kind": "compound"
+  },
+  "secnidazole": {
+   "cid": 71815,
+   "formula": "C7H11N3O3",
+   "weight": 185.18,
+   "kind": "compound"
+  },
+  "selegiline": {
+   "cid": 26757,
+   "formula": "C13H17N",
+   "weight": 187.28,
+   "kind": "compound"
+  },
+  "selenium": {
+   "cid": 6326970,
+   "formula": "Se",
+   "weight": 78.97,
+   "kind": "compound"
+  },
+  "selexipag": {
+   "cid": 9913767,
+   "formula": "C26H32N4O4S",
+   "weight": 496.6,
+   "kind": "compound"
+  },
+  "semaglutide": {
+   "cid": 56843331,
+   "formula": "C187H291N45O59",
+   "weight": 4114,
+   "kind": "compound"
+  },
+  "seratrodast": {
+   "cid": 2449,
+   "formula": "C22H26O4",
+   "weight": 354.4,
+   "kind": "compound"
+  },
+  "serratiopeptidase": {
+   "kind": "biologic",
+   "reason": "Enzyme (protein)"
+  },
+  "sertaconazole": {
+   "cid": 65863,
+   "formula": "C20H15Cl3N2OS",
+   "weight": 437.8,
+   "kind": "compound"
+  },
+  "sertraline": {
+   "cid": 68617,
+   "formula": "C17H17Cl2N",
+   "weight": 306.2,
+   "kind": "compound"
+  },
+  "sevelamer": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "sildenafil": {
+   "cid": 135398744,
+   "formula": "C22H30N6O4S",
+   "weight": 474.6,
+   "kind": "compound"
+  },
+  "silodosin": {
+   "cid": 5312125,
+   "formula": "C25H32F3N3O4",
+   "weight": 495.5,
+   "kind": "compound"
+  },
+  "silver_colloid": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "silver_nano_particles": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "silver_nitrate": {
+   "cid": 24470,
+   "formula": "AgNO3",
+   "weight": 169.873,
+   "kind": "compound"
+  },
+  "silver_sulfadiazine": {
+   "cid": 441244,
+   "formula": "C10H9AgN4O2S",
+   "weight": 357.14,
+   "kind": "compound"
+  },
+  "silymarin": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "simeticone": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "simvastatin": {
+   "cid": 54454,
+   "formula": "C25H38O5",
+   "weight": 418.6,
+   "kind": "compound"
+  },
+  "sirolimus": {
+   "cid": 5284616,
+   "formula": "C51H79NO13",
+   "weight": 914.2,
+   "kind": "compound"
+  },
+  "sitagliptin": {
+   "cid": 4369359,
+   "formula": "C16H15F6N5O",
+   "weight": 407.31,
+   "kind": "compound"
+  },
+  "sodium_acid_phosphate": {
+   "cid": 23672064,
+   "formula": "H2NaO4P",
+   "weight": 119.977,
+   "kind": "compound"
+  },
+  "sodium_aminosalicylate": {
+   "cid": 16211148,
+   "formula": "C7H10NNaO5",
+   "weight": 211.15,
+   "kind": "compound"
+  },
+  "sodium_bicarbonate": {
+   "cid": 516892,
+   "formula": "CHNaO3",
+   "weight": 84.007,
+   "kind": "compound"
+  },
+  "sodium_chloride": {
+   "cid": 5234,
+   "formula": "ClNa",
+   "weight": 58.44,
+   "kind": "compound"
+  },
+  "sodium_citrate": {
+   "cid": 6224,
+   "formula": "C6H5Na3O7",
+   "weight": 258.07,
+   "kind": "compound"
+  },
+  "sodium_cromoglycate": {
+   "cid": 27503,
+   "formula": "C23H14Na2O11",
+   "weight": 512.3,
+   "kind": "compound"
+  },
+  "sodium_feredetate": {
+   "cid": 27461,
+   "formula": "C10H12FeN2NaO8",
+   "weight": 367.05,
+   "kind": "compound"
+  },
+  "sodium_fluoride": {
+   "cid": 5235,
+   "formula": "FNa",
+   "weight": 41.9881724,
+   "kind": "compound"
+  },
+  "sodium_fusidate": {
+   "cid": 23672955,
+   "formula": "C31H47NaO6",
+   "weight": 538.7,
+   "kind": "compound"
+  },
+  "sodium_hyaluronate": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
+  "sodium_lactate": {
+   "cid": 23666456,
+   "formula": "C3H5NaO3",
+   "weight": 112.06,
+   "kind": "compound"
+  },
+  "sodium_monofluorophosphate": {
+   "cid": 24266,
+   "formula": "FNa2O3P",
+   "weight": 143.95,
+   "kind": "compound"
+  },
+  "sodium_perborate_monohydrate": {
+   "cid": 23695970,
+   "formula": "BH2NaO4",
+   "weight": 99.82,
+   "kind": "compound"
+  },
+  "sodium_picosulfate": {
+   "cid": 68654,
+   "formula": "C18H13NNa2O8S2",
+   "weight": 481.4,
+   "kind": "compound"
+  },
+  "sodium_sulfate": {
+   "cid": 24436,
+   "formula": "Na2O4S",
+   "weight": 142.04,
+   "kind": "compound"
+  },
+  "sodium_tauroglycocholate": {
+   "cid": 23688469,
+   "formula": "C28H47N2NaO8S",
+   "weight": 594.7,
+   "kind": "compound"
+  },
+  "sofosbuvir": {
+   "cid": 45375808,
+   "formula": "C22H29FN3O9P",
+   "weight": 529.5,
+   "kind": "compound"
+  },
+  "solifenacin": {
+   "cid": 154059,
+   "formula": "C23H26N2O2",
+   "weight": 362.5,
+   "kind": "compound"
+  },
+  "somatostatin": {
+   "cid": 16129706,
+   "formula": "C76H104N18O19S2",
+   "weight": 1637.9,
+   "kind": "compound"
+  },
+  "somatropin": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "sorafenib": {
+   "cid": 216239,
+   "formula": "C21H16ClF3N4O3",
+   "weight": 464.8,
+   "kind": "compound"
+  },
+  "sorbitol": {
+   "cid": 5780,
+   "formula": "C6H14O6",
+   "weight": 182.17,
+   "kind": "compound"
+  },
+  "sotalol": {
+   "cid": 5253,
+   "formula": "C12H20N2O3S",
+   "weight": 272.37,
+   "kind": "compound"
+  },
+  "sparfloxacin": {
+   "cid": 60464,
+   "formula": "C19H22F2N4O3",
+   "weight": 392.4,
+   "kind": "compound"
+  },
+  "spiramycin": {
+   "kind": "mixture",
+   "reason": "Antibiotic made of several related compounds"
+  },
+  "spironolactone": {
+   "cid": 5833,
+   "formula": "C24H32O4S",
+   "weight": 416.6,
+   "kind": "compound"
+  },
+  "stabilized_oxychloro": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "standard_cobra_venom": {
+   "kind": "biologic",
+   "reason": "Immunoglobulin or antiserum (protein mixture)"
+  },
+  "standard_common_krait_venom": {
+   "kind": "biologic",
+   "reason": "Immunoglobulin or antiserum (protein mixture)"
+  },
+  "stanozolol": {
+   "cid": 25249,
+   "formula": "C21H32N2O",
+   "weight": 328.5,
+   "kind": "compound"
+  },
+  "sterile_water": {
+   "cid": 962,
+   "formula": "H2O",
+   "weight": 18.015,
+   "kind": "compound"
+  },
+  "streptokinase": {
+   "kind": "biologic",
+   "reason": "Enzyme (protein)"
+  },
+  "streptomycin": {
+   "cid": 19649,
+   "formula": "C21H39N7O12",
+   "weight": 581.6,
+   "kind": "compound"
+  },
+  "succinyl_choline_chloride": {
+   "cid": 22475,
+   "formula": "C14H30Cl2N2O4",
+   "weight": 361.3,
+   "kind": "compound"
+  },
+  "sucralfate": {
+   "kind": "not_found",
+   "reason": "PubChem has no compound record under this name"
+  },
+  "sucroferric_oxyhydroxide": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "sulbactam": {
+   "cid": 130313,
+   "formula": "C8H11NO5S",
+   "weight": 233.24,
+   "kind": "compound"
+  },
+  "sulfacetamide": {
+   "cid": 5320,
+   "formula": "C8H10N2O3S",
+   "weight": 214.24,
+   "kind": "compound"
+  },
+  "sulfadiazine": {
+   "cid": 5215,
+   "formula": "C10H10N4O2S",
+   "weight": 250.28,
+   "kind": "compound"
+  },
+  "sulfadoxine": {
+   "cid": 17134,
+   "formula": "C12H14N4O4S",
+   "weight": 310.33,
+   "kind": "compound"
+  },
+  "sulfamethoxazole": {
+   "cid": 5329,
+   "formula": "C10H11N3O3S",
+   "weight": 253.28,
+   "kind": "compound"
+  },
+  "sulfasalazine": {
+   "cid": 5339,
+   "formula": "C18H14N4O5S",
+   "weight": 398.4,
+   "kind": "compound"
+  },
+  "sultamicillin_tosilate": {
+   "cid": 444021,
+   "formula": "C32H38N4O12S3",
+   "weight": 766.9,
+   "kind": "compound"
+  },
+  "sumatriptan": {
+   "cid": 5358,
+   "formula": "C14H21N3O2S",
+   "weight": 295.4,
+   "kind": "compound"
+  },
+  "tacrolimus": {
+   "cid": 445643,
+   "formula": "C44H69NO12",
+   "weight": 804,
+   "kind": "compound"
+  },
+  "tadalafil": {
+   "cid": 110635,
+   "formula": "C22H19N3O4",
+   "weight": 389.4,
+   "kind": "compound"
+  },
+  "tafluprost": {
+   "cid": 9868491,
+   "formula": "C25H34F2O5",
+   "weight": 452.5,
+   "kind": "compound"
+  },
+  "tamoxifen": {
+   "cid": 2733526,
+   "formula": "C26H29NO",
+   "weight": 371.5,
+   "kind": "compound"
+  },
+  "tamsulosin": {
+   "cid": 129211,
+   "formula": "C20H28N2O5S",
+   "weight": 408.5,
+   "kind": "compound"
+  },
+  "tannic_acid": {
+   "kind": "mixture",
+   "reason": "Complex or preparation with variable composition"
+  },
+  "tapentadol": {
+   "cid": 9838022,
+   "formula": "C14H23NO",
+   "weight": 221.34,
+   "kind": "compound"
+  },
+  "taurine": {
+   "cid": 1123,
+   "formula": "C2H7NO3S",
+   "weight": 125.15,
+   "kind": "compound"
+  },
+  "tazarotene": {
+   "cid": 5381,
+   "formula": "C21H21NO2S",
+   "weight": 351.5,
+   "kind": "compound"
+  },
+  "tazobactam": {
+   "cid": 123630,
+   "formula": "C10H12N4O5S",
+   "weight": 300.29,
+   "kind": "compound"
+  },
+  "teicoplanin": {
+   "kind": "mixture",
+   "reason": "Antibiotic made of several related compounds"
+  },
+  "telmisartan": {
+   "cid": 65999,
+   "formula": "C33H30N4O2",
+   "weight": 514.6,
+   "kind": "compound"
+  },
+  "temozolomide": {
+   "cid": 5394,
+   "formula": "C6H6N6O2",
+   "weight": 194.15,
+   "kind": "compound"
+  },
+  "tenecteplase": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "teneligliptin": {
+   "cid": 11949652,
+   "formula": "C22H30N6OS",
+   "weight": 426.6,
+   "kind": "compound"
+  },
+  "tenofovir_alafenamide": {
+   "cid": 9574768,
+   "formula": "C21H29N6O5P",
+   "weight": 476.5,
+   "kind": "compound"
+  },
+  "tenofovir_disoproxil": {
+   "cid": 5481350,
+   "formula": "C19H30N5O10P",
+   "weight": 519.4,
+   "kind": "compound"
+  },
+  "terazosin": {
+   "cid": 5401,
+   "formula": "C19H25N5O4",
+   "weight": 387.4,
+   "kind": "compound"
+  },
+  "terbinafine": {
+   "cid": 1549008,
+   "formula": "C21H25N",
+   "weight": 291.4,
+   "kind": "compound"
+  },
+  "terbutaline": {
+   "cid": 5403,
+   "formula": "C12H19NO3",
+   "weight": 225.28,
+   "kind": "compound"
+  },
+  "teriparatide": {
+   "cid": 16133850,
+   "formula": "C181H291N55O51S2",
+   "weight": 4118,
+   "kind": "compound"
+  },
+  "terlipressin": {
+   "cid": 72081,
+   "formula": "C52H74N16O15S2",
+   "weight": 1227.4,
+   "kind": "compound"
+  },
+  "terpin": {
+   "cid": 6651,
+   "formula": "C10H20O2",
+   "weight": 172.26,
+   "kind": "compound"
+  },
+  "testosterone": {
+   "cid": 6013,
+   "formula": "C19H28O2",
+   "weight": 288.4,
+   "kind": "compound"
+  },
+  "testosterone_phenylpropionate": {
+   "cid": 14743,
+   "formula": "C28H36O3",
+   "weight": 420.6,
+   "kind": "compound"
+  },
+  "tetanus_immunoglobulin": {
+   "kind": "biologic",
+   "reason": "Immunoglobulin or antiserum (protein mixture)"
+  },
+  "tetanus_toxoid": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "tetrabenazine": {
+   "cid": 6018,
+   "formula": "C19H27NO3",
+   "weight": 317.4,
+   "kind": "compound"
+  },
+  "tetracaine": {
+   "cid": 5411,
+   "formula": "C15H24N2O2",
+   "weight": 264.36,
+   "kind": "compound"
+  },
+  "tetracycline": {
+   "cid": 54675776,
+   "formula": "C22H24N2O8",
+   "weight": 444.4,
+   "kind": "compound"
+  },
+  "tetrahydrozoline": {
+   "cid": 5419,
+   "formula": "C13H16N2",
+   "weight": 200.28,
+   "kind": "compound"
+  },
+  "thalidomide": {
+   "cid": 5426,
+   "formula": "C13H10N2O4",
+   "weight": 258.23,
+   "kind": "compound"
+  },
+  "theophylline": {
+   "cid": 2153,
+   "formula": "C7H8N4O2",
+   "weight": 180.16,
+   "kind": "compound"
+  },
+  "thiamine": {
+   "cid": 1130,
+   "formula": "C12H17N4OS+",
+   "weight": 265.36,
+   "kind": "compound"
+  },
+  "thiocolchicoside": {
+   "cid": 9915886,
+   "formula": "C27H33NO10S",
+   "weight": 563.6,
+   "kind": "compound"
+  },
+  "thioctic_acid": {
+   "cid": 864,
+   "formula": "C8H14O2S2",
+   "weight": 206.3,
+   "kind": "compound"
+  },
+  "thioridazine": {
+   "cid": 5452,
+   "formula": "C21H26N2S2",
+   "weight": 370.6,
+   "kind": "compound"
+  },
+  "tiagabine": {
+   "cid": 60648,
+   "formula": "C20H25NO2S2",
+   "weight": 375.6,
+   "kind": "compound"
+  },
+  "tianeptine": {
+   "cid": 68870,
+   "formula": "C21H25ClN2O4S",
+   "weight": 437,
+   "kind": "compound"
+  },
+  "tibolone": {
+   "cid": 444008,
+   "formula": "C21H28O2",
+   "weight": 312.4,
+   "kind": "compound"
+  },
+  "ticagrelor": {
+   "cid": 9871419,
+   "formula": "C23H28F2N6O4S",
+   "weight": 522.6,
+   "kind": "compound"
+  },
+  "ticarcillin": {
+   "cid": 36921,
+   "formula": "C15H16N2O6S2",
+   "weight": 384.4,
+   "kind": "compound"
+  },
+  "ticlopidine": {
+   "cid": 5472,
+   "formula": "C14H14ClNS",
+   "weight": 263.8,
+   "kind": "compound"
+  },
+  "tigecycline": {
+   "cid": 54686904,
+   "formula": "C29H39N5O8",
+   "weight": 585.6,
+   "kind": "compound"
+  },
+  "timolol": {
+   "cid": 33624,
+   "formula": "C13H24N4O3S",
+   "weight": 316.42,
+   "kind": "compound"
+  },
+  "tinidazole": {
+   "cid": 5479,
+   "formula": "C8H13N3O4S",
+   "weight": 247.27,
+   "kind": "compound"
+  },
+  "tiotropium": {
+   "cid": 5487427,
+   "formula": "C19H22NO4S2+",
+   "weight": 392.5,
+   "kind": "compound"
+  },
+  "tirofiban": {
+   "cid": 60947,
+   "formula": "C22H36N2O5S",
+   "weight": 440.6,
+   "kind": "compound"
+  },
+  "tizanidine": {
+   "cid": 5487,
+   "formula": "C9H8ClN5S",
+   "weight": 253.71,
+   "kind": "compound"
+  },
+  "tobramycin": {
+   "cid": 36294,
+   "formula": "C18H37N5O9",
+   "weight": 467.5,
+   "kind": "compound"
+  },
+  "tocilizumab": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "tocopherol": {
+   "cid": 14985,
+   "formula": "C29H50O2",
+   "weight": 430.7,
+   "kind": "compound"
+  },
+  "tofacitinib": {
+   "cid": 9926791,
+   "formula": "C16H20N6O",
+   "weight": 312.37,
+   "kind": "compound"
+  },
+  "tofisopam": {
+   "cid": 5502,
+   "formula": "C22H26N2O4",
+   "weight": 382.5,
+   "kind": "compound"
+  },
+  "tolfenamic_acid": {
+   "cid": 610479,
+   "formula": "C14H12ClNO2",
+   "weight": 261.7,
+   "kind": "compound"
+  },
+  "tolnaftate": {
+   "cid": 5510,
+   "formula": "C19H17NOS",
+   "weight": 307.4,
+   "kind": "compound"
+  },
+  "tolperisone": {
+   "cid": 5511,
+   "formula": "C16H23NO",
+   "weight": 245.36,
+   "kind": "compound"
+  },
+  "tolterodine": {
+   "cid": 443879,
+   "formula": "C22H31NO",
+   "weight": 325.5,
+   "kind": "compound"
+  },
+  "tolvaptan": {
+   "cid": 216237,
+   "formula": "C26H25ClN2O3",
+   "weight": 448.9,
+   "kind": "compound"
+  },
+  "topiramate": {
+   "cid": 5284627,
+   "formula": "C12H21NO8S",
+   "weight": 339.36,
+   "kind": "compound"
+  },
+  "topiroxostat": {
+   "cid": 5288320,
+   "formula": "C13H8N6",
+   "weight": 248.24,
+   "kind": "compound"
+  },
+  "torasemide": {
+   "cid": 41781,
+   "formula": "C16H20N4O3S",
+   "weight": 348.4,
+   "kind": "compound"
+  },
+  "tramadol": {
+   "cid": 33741,
+   "formula": "C16H25NO2",
+   "weight": 263.37,
+   "kind": "compound"
+  },
+  "tranexamic_acid": {
+   "cid": 5526,
+   "formula": "C8H15NO2",
+   "weight": 157.21,
+   "kind": "compound"
+  },
+  "tranylcypromine": {
+   "cid": 5530,
+   "formula": "C9H11N",
+   "weight": 133.19,
+   "kind": "compound"
+  },
+  "trastuzumab": {
+   "kind": "biologic",
+   "reason": "Monoclonal antibody or fusion protein; no single small-molecule formula"
+  },
+  "travoprost": {
+   "cid": 5282226,
+   "formula": "C26H35F3O6",
+   "weight": 500.5,
+   "kind": "compound"
+  },
+  "trazodone": {
+   "cid": 5533,
+   "formula": "C19H22ClN5O",
+   "weight": 371.9,
+   "kind": "compound"
+  },
+  "tretinoin": {
+   "cid": 444795,
+   "formula": "C20H28O2",
+   "weight": 300.4,
+   "kind": "compound"
+  },
+  "triamcinolone": {
+   "cid": 31307,
+   "formula": "C21H27FO6",
+   "weight": 394.4,
+   "kind": "compound"
+  },
+  "triamcinolone_hexacetonide": {
+   "cid": 21826,
+   "formula": "C30H41FO7",
+   "weight": 532.6,
+   "kind": "compound"
+  },
+  "triamterene": {
+   "cid": 5546,
+   "formula": "C12H11N7",
+   "weight": 253.26,
+   "kind": "compound"
+  },
+  "tribasic": {
+   "kind": "not_found",
+   "reason": "Name in the source data is incomplete, so the substance cannot be identified"
+  },
+  "tricholine": {
+   "kind": "not_found",
+   "reason": "No PubChem record with a formula under this name"
+  },
+  "triclofos": {
+   "cid": 5563,
+   "formula": "C2H4Cl3O4P",
+   "weight": 229.38,
+   "kind": "compound"
+  },
+  "triclosan": {
+   "cid": 5564,
+   "formula": "C12H7Cl3O2",
+   "weight": 289.5,
+   "kind": "compound"
+  },
+  "trientine": {
+   "cid": 5565,
+   "formula": "C6H18N4",
+   "weight": 146.23,
+   "kind": "compound"
+  },
+  "trifluoperazine": {
+   "cid": 5566,
+   "formula": "C21H24F3N3S",
+   "weight": 407.5,
+   "kind": "compound"
+  },
+  "trihexyphenidyl": {
+   "cid": 5572,
+   "formula": "C20H31NO",
+   "weight": 301.5,
+   "kind": "compound"
+  },
+  "trimetazidine": {
+   "cid": 21109,
+   "formula": "C14H22N2O3",
+   "weight": 266.34,
+   "kind": "compound"
+  },
+  "trimethoprim": {
+   "cid": 5578,
+   "formula": "C14H18N4O3",
+   "weight": 290.32,
+   "kind": "compound"
+  },
+  "trimethoprim_combinations": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "trioxasalen": {
+   "cid": 5585,
+   "formula": "C14H12O3",
+   "weight": 228.24,
+   "kind": "compound"
+  },
+  "triprolidine": {
+   "cid": 5282443,
+   "formula": "C19H22N2",
+   "weight": 278.4,
+   "kind": "compound"
+  },
+  "triptorelin": {
+   "cid": 25074470,
+   "formula": "C64H82N18O13",
+   "weight": 1311.4,
+   "kind": "compound"
+  },
+  "trithioparamethoxy_phenylpropene": {
+   "cid": 2194,
+   "formula": "C10H8OS3",
+   "weight": 240.4,
+   "kind": "compound"
+  },
+  "tropicamide": {
+   "cid": 5593,
+   "formula": "C17H20N2O2",
+   "weight": 284.35,
+   "kind": "compound"
+  },
+  "trospium": {
+   "cid": 5284632,
+   "formula": "C25H30NO3+",
+   "weight": 392.5,
+   "kind": "compound"
+  },
+  "troxerutin": {
+   "cid": 5486699,
+   "formula": "C33H42O19",
+   "weight": 742.7,
+   "kind": "compound"
+  },
+  "trypsin": {
+   "kind": "biologic",
+   "reason": "Enzyme (protein)"
+  },
+  "trypsin_chymotrypsin": {
+   "kind": "biologic",
+   "reason": "Enzyme (protein)"
+  },
+  "tulobuterol": {
+   "cid": 5606,
+   "formula": "C12H18ClNO",
+   "weight": 227.73,
+   "kind": "compound"
+  },
+  "turpentine_oil": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "udenafil": {
+   "cid": 135413547,
+   "formula": "C25H36N6O4S",
+   "weight": 516.7,
+   "kind": "compound"
+  },
+  "ulinastatin": {
+   "kind": "biologic",
+   "reason": "Enzyme (protein)"
+  },
+  "ulipristal": {
+   "cid": 13559281,
+   "formula": "C28H35NO3",
+   "weight": 433.6,
+   "kind": "compound"
+  },
+  "uniflexin": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "univestin": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
+  "urea": {
+   "cid": 1176,
+   "formula": "CH4N2O",
+   "weight": 60.056,
+   "kind": "compound"
+  },
+  "urofollitropin": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
+  },
+  "urokinase": {
+   "kind": "biologic",
+   "reason": "Enzyme (protein)"
+  },
+  "ursodeoxycholic_acid": {
+   "cid": 31401,
+   "formula": "C24H40O4",
+   "weight": 392.6,
+   "kind": "compound"
+  },
+  "vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "valaciclovir": {
+   "cid": 135398742,
+   "formula": "C13H20N6O4",
+   "weight": 324.34,
+   "kind": "compound"
+  },
+  "valethamate": {
+   "cid": 5648,
+   "formula": "C19H32NO2+",
+   "weight": 306.5,
+   "kind": "compound"
+  },
+  "valganciclovir": {
+   "cid": 135413535,
+   "formula": "C14H22N6O5",
+   "weight": 354.36,
+   "kind": "compound"
+  },
+  "valproic_acid": {
+   "cid": 3121,
+   "formula": "C8H16O2",
+   "weight": 144.21,
+   "kind": "compound"
+  },
+  "valsartan": {
+   "cid": 60846,
+   "formula": "C24H29N5O3",
+   "weight": 435.5,
+   "kind": "compound"
+  },
+  "vancomycin": {
+   "cid": 14969,
+   "formula": "C66H75Cl2N9O24",
+   "weight": 1449.2,
+   "kind": "compound"
+  },
+  "vardenafil": {
+   "cid": 135400189,
+   "formula": "C23H32N6O4S",
+   "weight": 488.6,
+   "kind": "compound"
+  },
+  "varenicline": {
+   "cid": 5310966,
+   "formula": "C13H13N3",
+   "weight": 211.26,
+   "kind": "compound"
+  },
+  "varicella_vaccine_attenuated": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "vasopressin": {
+   "kind": "not_found",
+   "reason": "Name does not say which vasopressin this is"
+  },
+  "vecuronium": {
+   "cid": 39765,
+   "formula": "C34H57N2O4+",
+   "weight": 557.8,
+   "kind": "compound"
+  },
+  "velpatasvir": {
+   "cid": 67683363,
+   "formula": "C49H54N8O8",
+   "weight": 883,
+   "kind": "compound"
+  },
+  "venlafaxine": {
+   "cid": 5656,
+   "formula": "C17H27NO2",
+   "weight": 277.4,
+   "kind": "compound"
+  },
+  "verapamil": {
+   "cid": 2520,
+   "formula": "C27H38N2O4",
+   "weight": 454.6,
+   "kind": "compound"
+  },
+  "vericiguat": {
+   "cid": 54674461,
+   "formula": "C19H16F2N8O2",
+   "weight": 426.4,
+   "kind": "compound"
+  },
+  "vi_capsular_polysaccharide_of_salmonella_typhi": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "vi_polysaccharide_typhoid_vaccine": {
+   "kind": "biologic",
+   "reason": "Vaccine or toxoid"
+  },
+  "vigabatrin": {
+   "cid": 5665,
+   "formula": "C6H11NO2",
+   "weight": 129.16,
+   "kind": "compound"
+  },
+  "vilanterol": {
+   "cid": 10184665,
+   "formula": "C24H33Cl2NO5",
+   "weight": 486.4,
+   "kind": "compound"
+  },
+  "vilazodone": {
+   "cid": 6918314,
+   "formula": "C26H27N5O2",
+   "weight": 441.5,
+   "kind": "compound"
+  },
+  "vildagliptin": {
+   "cid": 6918537,
+   "formula": "C17H25N3O2",
+   "weight": 303.4,
+   "kind": "compound"
+  },
+  "vinblastine": {
+   "cid": 13342,
+   "formula": "C46H58N4O9",
+   "weight": 811,
+   "kind": "compound"
+  },
+  "vincristine": {
+   "cid": 5978,
+   "formula": "C46H56N4O10",
+   "weight": 825,
+   "kind": "compound"
+  },
+  "vinpocetine": {
+   "cid": 443955,
+   "formula": "C22H26N2O2",
+   "weight": 350.5,
+   "kind": "compound"
+  },
+  "vitamin_b": {
+   "kind": "mixture",
+   "reason": "Group name that covers several different compounds"
+  },
+  "vitamin_d": {
+   "kind": "mixture",
+   "reason": "Group name that covers several different compounds"
+  },
+  "voglibose": {
+   "cid": 444020,
+   "formula": "C10H21NO7",
+   "weight": 267.28,
+   "kind": "compound"
+  },
+  "voriconazole": {
+   "cid": 71616,
+   "formula": "C16H14F3N5O",
+   "weight": 349.31,
+   "kind": "compound"
+  },
+  "vortioxetine": {
+   "cid": 9966051,
+   "formula": "C18H22N2S",
+   "weight": 298.4,
+   "kind": "compound"
+  },
+  "warfarin": {
+   "cid": 54678486,
+   "formula": "C19H16O4",
+   "weight": 308.3,
+   "kind": "compound"
+  },
+  "white_mineral_oil": {
+   "kind": "mixture",
+   "reason": "Mixture of substances"
+  },
+  "xantinol_nicotinate": {
+   "cid": 9912,
+   "formula": "C19H26N6O6",
+   "weight": 434.4,
+   "kind": "compound"
+  },
+  "xipamide": {
+   "cid": 26618,
+   "formula": "C15H15ClN2O4S",
+   "weight": 354.8,
+   "kind": "compound"
+  },
+  "xylitol": {
+   "cid": 6912,
+   "formula": "C5H12O5",
+   "weight": 152.15,
+   "kind": "compound"
+  },
+  "xylometazoline": {
+   "cid": 5709,
+   "formula": "C16H24N2",
+   "weight": 244.37,
+   "kind": "compound"
+  },
+  "zaltoprofen": {
+   "cid": 5720,
+   "formula": "C17H14O3S",
+   "weight": 298.4,
+   "kind": "compound"
+  },
+  "zidovudine": {
+   "cid": 35370,
+   "formula": "C10H13N5O4",
+   "weight": 267.24,
+   "kind": "compound"
+  },
+  "zinc": {
+   "cid": 23994,
+   "formula": "Zn",
+   "weight": 65.4,
+   "kind": "compound"
+  },
+  "zinc_acetate": {
+   "cid": 11192,
+   "formula": "C4H6O4Zn",
+   "weight": 183.5,
+   "kind": "compound"
+  },
+  "zinc_bisglycinate": {
+   "cid": 151910,
+   "formula": "C4H8N2O4Zn",
+   "weight": 213.5,
+   "kind": "compound"
+  },
+  "zinc_carnosine": {
+   "cid": 9817450,
+   "formula": "C9H12N4O3Zn",
+   "weight": 289.6,
+   "kind": "compound"
+  },
+  "zinc_chloride": {
+   "cid": 5727,
+   "formula": "Cl2Zn",
+   "weight": 136.3,
+   "kind": "compound"
+  },
+  "zinc_gluconate": {
+   "cid": 443445,
+   "formula": "C12H22O14Zn",
+   "weight": 455.7,
+   "kind": "compound"
+  },
+  "zinc_oxide": {
+   "cid": 3007857,
+   "formula": "OZn",
+   "weight": 81.4,
+   "kind": "compound"
+  },
+  "zinc_pyrithione": {
+   "cid": 26041,
+   "formula": "C10H8N2O2S2Zn",
+   "weight": 317.7,
+   "kind": "compound"
+  },
+  "zinc_sulfate": {
+   "cid": 24424,
+   "formula": "O4SZn",
+   "weight": 161.4,
+   "kind": "compound"
+  },
+  "zinc_sulfate_monohydrate": {
+   "cid": 62639,
+   "formula": "H2O5SZn",
+   "weight": 179.5,
+   "kind": "compound"
+  },
+  "ziprasidone": {
+   "cid": 60854,
+   "formula": "C21H21ClN4OS",
+   "weight": 412.9,
+   "kind": "compound"
+  },
+  "zoledronic_acid": {
+   "cid": 68740,
+   "formula": "C5H10N2O7P2",
+   "weight": 272.09,
+   "kind": "compound"
+  },
+  "zolmitriptan": {
+   "cid": 60857,
+   "formula": "C16H21N3O2",
+   "weight": 287.36,
+   "kind": "compound"
+  },
+  "zolpidem": {
+   "cid": 5732,
+   "formula": "C19H21N3O",
+   "weight": 307.4,
+   "kind": "compound"
+  },
+  "zonisamide": {
+   "cid": 5734,
+   "formula": "C8H8N2O3S",
+   "weight": 212.23,
+   "kind": "compound"
+  },
+  "zopiclone": {
+   "cid": 5735,
+   "formula": "C17H17ClN6O3",
+   "weight": 388.8,
+   "kind": "compound"
+  },
+  "zuclopenthixol": {
+   "cid": 5311507,
+   "formula": "C22H25ClN2OS",
+   "weight": 401,
+   "kind": "compound"
+  }
+ }
+}

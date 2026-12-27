@@ -1,0 +1,4173 @@
+{
+  "triphala": {
+    "name": {
+      "en": "Triphala churna",
+      "hi": "त्रिफला चूर्ण"
+    },
+    "aliases": [
+      "triphala",
+      "triphala churna",
+      "triphala powder",
+      "त्रिफला",
+      "त्रिफला चूर्ण"
+    ],
+    "ingredients": [
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        },
+        "share": 33.3,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki",
+          "hi": "बहेड़ा"
+        },
+        "share": 33.3,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla (amalaki)",
+          "hi": "आंवला"
+        },
+        "share": 33.3,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Bhavaprakasha). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Bhavaprakasha)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (7:15 Triphala Curna)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ]
+  },
+  "trikatu": {
+    "name": {
+      "en": "Trikatu churna",
+      "hi": "त्रिकटु चूर्ण"
+    },
+    "aliases": [
+      "trikatu",
+      "trikatuk",
+      "trikatu churna",
+      "त्रिकटु",
+      "त्रिकटु चूर्ण"
+    ],
+    "ingredients": [
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "share": 33.3,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper (maricha)",
+          "hi": "काली मिर्च"
+        },
+        "share": 33.3,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (sunthi)",
+          "hi": "सोंठ"
+        },
+        "share": 33.3,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Bhaishajya Ratnavali). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Bhaishajya Ratnavali)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (7:14 Trikatu Curna)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ]
+  },
+  "avipattikar": {
+    "name": {
+      "en": "Avipattikar churna",
+      "hi": "अविपत्तिकर चूर्ण"
+    },
+    "aliases": [
+      "avipattikar churna",
+      "avipattikara churna",
+      "avipattikar",
+      "अविपत्तिकर चूर्ण"
+    ],
+    "ingredients": [
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (sunthi)",
+          "hi": "सोंठ"
+        },
+        "share": 0.8,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper (maricha)",
+          "hi": "काली मिर्च"
+        },
+        "share": 0.8,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "share": 0.8,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        },
+        "share": 0.8,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki",
+          "hi": "बहेड़ा"
+        },
+        "share": 0.8,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla (amalaki)",
+          "hi": "आंवला"
+        },
+        "share": 0.8,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": "nagarmotha",
+        "name": {
+          "en": "Musta (nagarmotha)",
+          "hi": "नागरमोथा"
+        },
+        "share": 0.8,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vida salt (vida lavana)",
+          "hi": "विड नमक"
+        },
+        "share": 0.8,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": "vidanga",
+        "name": {
+          "en": "Vidanga",
+          "hi": "विडंग"
+        },
+        "share": 0.8,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": "cardamom",
+        "name": {
+          "en": "Cardamom (ela)",
+          "hi": "इलायची"
+        },
+        "share": 0.8,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Indian bay leaf (tejpatra)",
+          "hi": "तेजपत्ता"
+        },
+        "share": 0.8,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "herb": "clove",
+        "name": {
+          "en": "Clove (lavanga)",
+          "hi": "लौंग"
+        },
+        "share": 8.3,
+        "recipe_amount": {
+          "en": "11 parts",
+          "hi": "11 भाग"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Trivrit (nisoth)",
+          "hi": "निशोथ"
+        },
+        "share": 33.3,
+        "recipe_amount": {
+          "en": "44 parts",
+          "hi": "44 भाग"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sugar",
+          "hi": "चीनी"
+        },
+        "share": 50,
+        "recipe_amount": {
+          "en": "66 parts",
+          "hi": "66 भाग"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Bhaishajya Ratnavali). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Bhaishajya Ratnavali)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (7:2 Avipattikara Curna)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ]
+  },
+  "sitopaladi": {
+    "name": {
+      "en": "Sitopaladi churna",
+      "hi": "सितोपलादि चूर्ण"
+    },
+    "aliases": [
+      "sitopaladi churna",
+      "sitopaladi",
+      "sitopladi churna",
+      "सितोपलादि चूर्ण"
+    ],
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Rock sugar (sitopala)",
+          "hi": "मिश्री"
+        },
+        "share": 51.6,
+        "recipe_amount": {
+          "en": "192 g",
+          "hi": "192 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vamshalochan (bamboo manna)",
+          "hi": "वंशलोचन"
+        },
+        "share": 25.8,
+        "recipe_amount": {
+          "en": "96 g",
+          "hi": "96 ग्राम"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "share": 12.9,
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "cardamom",
+        "name": {
+          "en": "Cardamom (ela)",
+          "hi": "इलायची"
+        },
+        "share": 6.5,
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": "cinnamon",
+        "name": {
+          "en": "Cinnamon (tvak)",
+          "hi": "दालचीनी"
+        },
+        "share": 3.2,
+        "recipe_amount": {
+          "en": "12 g",
+          "hi": "12 ग्राम"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Sharngadhara Samhita). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Sharngadhara Samhita)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (7:34 Sitopaladi Curna)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ]
+  },
+  "talisadi": {
+    "name": {
+      "en": "Talisadi churna",
+      "hi": "तालीसादि चूर्ण"
+    },
+    "aliases": [
+      "talisadi churna",
+      "talisadya churna",
+      "talisadi",
+      "तालीसादि चूर्ण"
+    ],
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Talisa leaf (talispatra)",
+          "hi": "तालीसपत्र"
+        },
+        "share": 2.1,
+        "recipe_amount": {
+          "en": "12 g",
+          "hi": "12 ग्राम"
+        }
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper (maricha)",
+          "hi": "काली मिर्च"
+        },
+        "share": 4.2,
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (sunthi)",
+          "hi": "सोंठ"
+        },
+        "share": 6.3,
+        "recipe_amount": {
+          "en": "36 g",
+          "hi": "36 ग्राम"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "share": 8.3,
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vamshalochan (bamboo manna)",
+          "hi": "वंशलोचन"
+        },
+        "share": 10.4,
+        "recipe_amount": {
+          "en": "60 g",
+          "hi": "60 ग्राम"
+        }
+      },
+      {
+        "herb": "cardamom",
+        "name": {
+          "en": "Cardamom (ela)",
+          "hi": "इलायची"
+        },
+        "share": 1,
+        "recipe_amount": {
+          "en": "6 g",
+          "hi": "6 ग्राम"
+        }
+      },
+      {
+        "herb": "cinnamon",
+        "name": {
+          "en": "Cinnamon (tvak)",
+          "hi": "दालचीनी"
+        },
+        "share": 1,
+        "recipe_amount": {
+          "en": "6 g",
+          "hi": "6 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sugar",
+          "hi": "चीनी"
+        },
+        "share": 66.7,
+        "recipe_amount": {
+          "en": "384 g",
+          "hi": "384 ग्राम"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Sharngadhara Samhita). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Sharngadhara Samhita)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (7:13 Talisadya Curna)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ]
+  },
+  "hingvashtak": {
+    "name": {
+      "en": "Hingvashtak churna",
+      "hi": "हिंग्वाष्टक चूर्ण"
+    },
+    "aliases": [
+      "hingvashtak churna",
+      "hingwashtak churna",
+      "hingvastak churna",
+      "hingashtak churna",
+      "हिंग्वाष्टक चूर्ण"
+    ],
+    "ingredients": [
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (sunthi)",
+          "hi": "सोंठ"
+        },
+        "share": 12.5,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper (maricha)",
+          "hi": "काली मिर्च"
+        },
+        "share": 12.5,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "share": 12.5,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Ajamoda",
+          "hi": "अजमोदा"
+        },
+        "share": 12.5,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Rock salt (saindhava)",
+          "hi": "सेंधा नमक"
+        },
+        "share": 12.5,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "cumin",
+        "name": {
+          "en": "Cumin (white jiraka)",
+          "hi": "सफेद जीरा"
+        },
+        "share": 12.5,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Black caraway (krishna jiraka)",
+          "hi": "काला जीरा"
+        },
+        "share": 12.5,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Asafoetida, purified (hingu)",
+          "hi": "शुद्ध हींग"
+        },
+        "share": 12.5,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Bhaishajya Ratnavali). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Bhaishajya Ratnavali)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (7:37 Hingvastaka Curna)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ]
+  },
+  "lavanbhaskar": {
+    "name": {
+      "en": "Lavanbhaskar churna",
+      "hi": "लवण भास्कर चूर्ण"
+    },
+    "aliases": [
+      "lavanbhaskar churna",
+      "lavan bhaskar churna",
+      "bhaskar lavan churna",
+      "लवण भास्कर चूर्ण"
+    ],
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Sea salt (samudra lavana)",
+          "hi": "समुद्री नमक"
+        },
+        "share": 19.5,
+        "recipe_amount": {
+          "en": "96 g",
+          "hi": "96 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Black salt (sauvarchala)",
+          "hi": "काला नमक"
+        },
+        "share": 12.2,
+        "recipe_amount": {
+          "en": "60 g",
+          "hi": "60 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vida salt (vida lavana)",
+          "hi": "विड नमक"
+        },
+        "share": 4.9,
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Rock salt (saindhava)",
+          "hi": "सेंधा नमक"
+        },
+        "share": 4.9,
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": "coriander",
+        "name": {
+          "en": "Coriander (dhanyaka)",
+          "hi": "धनिया"
+        },
+        "share": 4.9,
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "share": 4.9,
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper root (pippalimula)",
+          "hi": "पिप्पलामूल"
+        },
+        "share": 4.9,
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Black caraway (krishna jiraka)",
+          "hi": "काला जीरा"
+        },
+        "share": 4.9,
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Indian bay leaf (tejpatra)",
+          "hi": "तेजपत्ता"
+        },
+        "share": 4.9,
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Nagakesara",
+          "hi": "नागकेसर"
+        },
+        "share": 4.9,
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Talisa leaf (talispatra)",
+          "hi": "तालीसपत्र"
+        },
+        "share": 4.9,
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Amlavetasa",
+          "hi": "अम्लवेतस"
+        },
+        "share": 4.9,
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper (maricha)",
+          "hi": "काली मिर्च"
+        },
+        "share": 2.4,
+        "recipe_amount": {
+          "en": "12 g",
+          "hi": "12 ग्राम"
+        }
+      },
+      {
+        "herb": "cumin",
+        "name": {
+          "en": "Cumin (white jiraka)",
+          "hi": "सफेद जीरा"
+        },
+        "share": 2.4,
+        "recipe_amount": {
+          "en": "12 g",
+          "hi": "12 ग्राम"
+        }
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (sunthi)",
+          "hi": "सोंठ"
+        },
+        "share": 2.4,
+        "recipe_amount": {
+          "en": "12 g",
+          "hi": "12 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Pomegranate seed (dadima)",
+          "hi": "अनारदाना"
+        },
+        "share": 9.8,
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "cinnamon",
+        "name": {
+          "en": "Cinnamon (tvak)",
+          "hi": "दालचीनी"
+        },
+        "share": 1.2,
+        "recipe_amount": {
+          "en": "6 g",
+          "hi": "6 ग्राम"
+        }
+      },
+      {
+        "herb": "cardamom",
+        "name": {
+          "en": "Cardamom (ela)",
+          "hi": "इलायची"
+        },
+        "share": 1.2,
+        "recipe_amount": {
+          "en": "6 g",
+          "hi": "6 ग्राम"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Sharngadhara Samhita). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Sharngadhara Samhita)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (7:27 Bhaskara Lavana Curna)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ]
+  },
+  "sudarshan": {
+    "name": {
+      "en": "Sudarshan churna (Mahasudarshan)",
+      "hi": "सुदर्शन चूर्ण (महासुदर्शन)"
+    },
+    "aliases": [
+      "sudarshan churna",
+      "sudarshana churna",
+      "mahasudarshan churna",
+      "maha sudarshan churna",
+      "सुदर्शन चूर्ण",
+      "महासुदर्शन चूर्ण"
+    ],
+    "ingredients": [
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        }
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki",
+          "hi": "बहेड़ा"
+        }
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla (amalaki)",
+          "hi": "आंवला"
+        }
+      },
+      {
+        "herb": "turmeric",
+        "name": {
+          "en": "Turmeric (haridra)",
+          "hi": "हल्दी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Devadaru (deodar)",
+          "hi": "देवदारु"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vacha",
+          "hi": "वच"
+        }
+      },
+      {
+        "herb": "nagarmotha",
+        "name": {
+          "en": "Musta (nagarmotha)",
+          "hi": "नागरमोथा"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Dhanvayasa",
+          "hi": "धन्वयास (जवासा)"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kantakari",
+          "hi": "कंटकारी"
+        }
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (sunthi)",
+          "hi": "सोंठ"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Trayamana",
+          "hi": "त्रायमाण"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Parpata",
+          "hi": "पित्तपापड़ा"
+        }
+      },
+      {
+        "herb": "neem",
+        "name": {
+          "en": "Neem",
+          "hi": "नीम"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper root (pippalimula)",
+          "hi": "पिप्पलामूल"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Hrivera",
+          "hi": "ह्रीवेर"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shati",
+          "hi": "शटी (कपूर कचरी)"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Pushkar root",
+          "hi": "पुष्करमूल"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Murva",
+          "hi": "मूर्वा"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kutaja bark",
+          "hi": "कुटज"
+        }
+      },
+      {
+        "herb": "liquorice",
+        "name": {
+          "en": "Liquorice (yashtimadhu)",
+          "hi": "मुलेठी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Moringa seed (shigru)",
+          "hi": "सहजन के बीज"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Indrayava (kutaja seed)",
+          "hi": "इंद्रजौ"
+        }
+      },
+      {
+        "herb": "shatavari",
+        "name": {
+          "en": "Shatavari",
+          "hi": "शतावरी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Daruharidra (tree turmeric)",
+          "hi": "दारुहल्दी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Red sandalwood",
+          "hi": "लाल चंदन"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Padmaka",
+          "hi": "पद्माख"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sarala (pine wood)",
+          "hi": "सरल काष्ठ"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Usira (vetiver)",
+          "hi": "खस"
+        }
+      },
+      {
+        "herb": "cinnamon",
+        "name": {
+          "en": "Cinnamon (tvak)",
+          "hi": "दालचीनी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kakdasingi",
+          "hi": "काकड़ासिंगी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shalaparni",
+          "hi": "शालपर्णी"
+        }
+      },
+      {
+        "herb": "ajwain",
+        "name": {
+          "en": "Ajwain (yavani)",
+          "hi": "अजवाइन"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Ativisha",
+          "hi": "अतीस"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bael",
+          "hi": "बेल"
+        }
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper (maricha)",
+          "hi": "काली मिर्च"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Gandhaprasarani",
+          "hi": "गंधप्रसारणी"
+        }
+      },
+      {
+        "herb": "giloy",
+        "name": {
+          "en": "Giloy (guduchi)",
+          "hi": "गिलोय"
+        }
+      },
+      {
+        "herb": "kutki",
+        "name": {
+          "en": "Kutki (katuka)",
+          "hi": "कुटकी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Chitraka",
+          "hi": "चित्रक"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Patola",
+          "hi": "पटोल"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Prishniparni",
+          "hi": "पृश्निपर्णी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Chirata (kiratatikta)",
+          "hi": "चिरायता"
+        },
+        "recipe_amount": {
+          "en": "half of the total",
+          "hi": "कुल का आधा"
+        }
+      }
+    ],
+    "minerals": [
+      {
+        "name": {
+          "en": "Saurashtri (alum)",
+          "hi": "सौराष्ट्री (फिटकरी)"
+        },
+        "element": "alum"
+      }
+    ],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Bhaishajya Ratnavali). Recipes differ between texts and makers. Products sold as Mahasudarshan churna may follow a different text.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Bhaishajya Ratnavali)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं। महासुदर्शन चूर्ण के नाम से बिकने वाले उत्पाद किसी दूसरे ग्रंथ के अनुसार हो सकते हैं।"
+    },
+    "complete": false,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (7:35 Sudarsana Curna)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ]
+  },
+  "chyawanprash": {
+    "name": {
+      "en": "Chyawanprash",
+      "hi": "च्यवनप्राश"
+    },
+    "aliases": [
+      "chyawanprash",
+      "chyavanprash",
+      "chyavanaprasha",
+      "cyavanaprasa",
+      "च्यवनप्राश"
+    ],
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Bilva (bael)",
+          "hi": "बेल"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Agnimantha",
+          "hi": "अग्निमंथ (अरणी)"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shyonaka",
+          "hi": "श्योनाक (सोनापाठा)"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Gambhari",
+          "hi": "गंभारी"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Patala",
+          "hi": "पाटला"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bala",
+          "hi": "बला"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shalaparni",
+          "hi": "शालपर्णी"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Prishniparni",
+          "hi": "पृश्निपर्णी"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Mudgaparni",
+          "hi": "मुद्गपर्णी"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Mashaparni",
+          "hi": "माषपर्णी"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "gokshura",
+        "name": {
+          "en": "Gokshura",
+          "hi": "गोखरू"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Brihati",
+          "hi": "बृहती"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kantakari",
+          "hi": "कंटकारी"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kakdasingi",
+          "hi": "काकड़ासिंगी"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Tamalaki (bhumi amla)",
+          "hi": "भूमि आंवला"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Raisins (draksha)",
+          "hi": "मुनक्का (द्राक्षा)"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Jivanti",
+          "hi": "जीवंती"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Pushkar root",
+          "hi": "पुष्करमूल"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Agaru",
+          "hi": "अगरु"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "giloy",
+        "name": {
+          "en": "Giloy (guduchi)",
+          "hi": "गिलोय"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Riddhi",
+          "hi": "ऋद्धि"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Jivaka",
+          "hi": "जीवक"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Rishabhaka",
+          "hi": "ऋषभक"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shati",
+          "hi": "शटी (कपूर कचरी)"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "nagarmotha",
+        "name": {
+          "en": "Musta (nagarmotha)",
+          "hi": "नागरमोथा"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "punarnava",
+        "name": {
+          "en": "Punarnava (red)",
+          "hi": "लाल पुनर्नवा"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Meda",
+          "hi": "मेदा"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "cardamom",
+        "name": {
+          "en": "Cardamom (ela)",
+          "hi": "इलायची"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sandalwood (chandana)",
+          "hi": "चंदन"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Utpala (blue water lily)",
+          "hi": "नील कमल"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vidari",
+          "hi": "विदारी कंद"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "vasaka",
+        "name": {
+          "en": "Vasaka root",
+          "hi": "अडूसा की जड़"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kakoli",
+          "hi": "काकोली"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kakanasika",
+          "hi": "काकनासा"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Fresh amla fruit",
+          "hi": "ताज़े आंवले"
+        },
+        "recipe_amount": {
+          "en": "500 fruits",
+          "hi": "500 फल"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Ghee",
+          "hi": "घी"
+        },
+        "recipe_amount": {
+          "en": "288 g",
+          "hi": "288 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sesame oil",
+          "hi": "तिल का तेल"
+        },
+        "recipe_amount": {
+          "en": "288 g",
+          "hi": "288 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sugar (matsyandika)",
+          "hi": "खांड"
+        },
+        "recipe_amount": {
+          "en": "2.4 kg",
+          "hi": "2.4 किलो"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Honey",
+          "hi": "शहद"
+        },
+        "recipe_amount": {
+          "en": "288 g",
+          "hi": "288 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vamshalochan (bamboo manna)",
+          "hi": "वंशलोचन"
+        },
+        "recipe_amount": {
+          "en": "192 g",
+          "hi": "192 ग्राम"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "recipe_amount": {
+          "en": "96 g",
+          "hi": "96 ग्राम"
+        }
+      },
+      {
+        "herb": "cinnamon",
+        "name": {
+          "en": "Cinnamon (tvak)",
+          "hi": "दालचीनी"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "cardamom",
+        "name": {
+          "en": "Cardamom (ela)",
+          "hi": "इलायची"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Indian bay leaf (tejpatra)",
+          "hi": "तेजपत्ता"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Nagakesara",
+          "hi": "नागकेसर"
+        },
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Charaka Samhita). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Charaka Samhita)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (3:11 Cyavanaprasa)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ]
+  },
+  "dashmularishta": {
+    "name": {
+      "en": "Dashmularishta",
+      "hi": "दशमूलारिष्ट"
+    },
+    "aliases": [
+      "dashmularishta",
+      "dashamoolarishta",
+      "dasamoolarishtam",
+      "dashmool arishta",
+      "दशमूलारिष्ट"
+    ],
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Bilva (bael)",
+          "hi": "बेल"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shyonaka",
+          "hi": "श्योनाक"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Gambhari",
+          "hi": "गंभारी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Patala",
+          "hi": "पाटला"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Agnimantha",
+          "hi": "अग्निमंथ"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shalaparni",
+          "hi": "शालपर्णी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Prishniparni",
+          "hi": "पृश्निपर्णी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Brihati",
+          "hi": "बृहती"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kantakari",
+          "hi": "कंटकारी"
+        }
+      },
+      {
+        "herb": "gokshura",
+        "name": {
+          "en": "Gokshura",
+          "hi": "गोखरू"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Pushkar root",
+          "hi": "पुष्करमूल"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Lodhra",
+          "hi": "लोध्र"
+        }
+      },
+      {
+        "herb": "giloy",
+        "name": {
+          "en": "Giloy (guduchi)",
+          "hi": "गिलोय"
+        }
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla",
+          "hi": "आंवला"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Duralabha",
+          "hi": "धमासा"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Khadira",
+          "hi": "खैर"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bijasara",
+          "hi": "विजयसार"
+        }
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kustha",
+          "hi": "कूठ"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Devadaru",
+          "hi": "देवदारु"
+        }
+      },
+      {
+        "herb": "vidanga",
+        "name": {
+          "en": "Vidanga",
+          "hi": "विडंग"
+        }
+      },
+      {
+        "herb": "liquorice",
+        "name": {
+          "en": "Liquorice (madhuka)",
+          "hi": "मुलेठी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bharangi",
+          "hi": "भारंगी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kapittha",
+          "hi": "कैथ"
+        }
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki",
+          "hi": "बहेड़ा"
+        }
+      },
+      {
+        "herb": "punarnava",
+        "name": {
+          "en": "Punarnava",
+          "hi": "पुनर्नवा"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Jatamansi",
+          "hi": "जटामांसी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Priyangu",
+          "hi": "प्रियंगु"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sariva",
+          "hi": "सारिवा"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Black caraway",
+          "hi": "काला जीरा"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Trivrit",
+          "hi": "निशोथ"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Renuka",
+          "hi": "रेणुका"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Rasna",
+          "hi": "रास्ना"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Betel nut (kramuka)",
+          "hi": "सुपारी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shati",
+          "hi": "शटी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Satapushpa (dill/fennel seed)",
+          "hi": "शतपुष्पा (सोया)"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Padmaka",
+          "hi": "पद्माख"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Nagakesara",
+          "hi": "नागकेसर"
+        }
+      },
+      {
+        "herb": "nagarmotha",
+        "name": {
+          "en": "Musta",
+          "hi": "नागरमोथा"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Raisins (draksha)",
+          "hi": "मुनक्का"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Honey",
+          "hi": "शहद"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Jaggery",
+          "hi": "गुड़"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Dhataki flowers",
+          "hi": "धाय के फूल"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kankola",
+          "hi": "कंकोल"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Hrivera",
+          "hi": "ह्रीवेर"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sandalwood",
+          "hi": "चंदन"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Nutmeg",
+          "hi": "जायफल"
+        }
+      },
+      {
+        "herb": "clove",
+        "name": {
+          "en": "Clove",
+          "hi": "लौंग"
+        }
+      },
+      {
+        "herb": "cinnamon",
+        "name": {
+          "en": "Cinnamon",
+          "hi": "दालचीनी"
+        }
+      },
+      {
+        "herb": "cardamom",
+        "name": {
+          "en": "Cardamom",
+          "hi": "इलायची"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Indian bay leaf",
+          "hi": "तेजपत्ता"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Musk (kasturi, animal product)",
+          "hi": "कस्तूरी (पशु से प्राप्त)"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Sharngadhara Samhita). Recipes differ between texts and makers. The list here is partial.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Sharngadhara Samhita)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं। यहाँ सामग्री की सूची अधूरी है।"
+    },
+    "complete": false,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (1:18 Dasamularista)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (Asavas and Aristas: fermentation generates alcohol)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ],
+    "contains_alcohol": true
+  },
+  "ashokarishta": {
+    "name": {
+      "en": "Ashokarishta",
+      "hi": "अशोकारिष्ट"
+    },
+    "aliases": [
+      "ashokarishta",
+      "asokarishta",
+      "ashokarisht",
+      "अशोकारिष्ट"
+    ],
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Ashoka bark",
+          "hi": "अशोक की छाल"
+        },
+        "recipe_amount": {
+          "en": "4.8 kg",
+          "hi": "4.8 किलो"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Jaggery (guda)",
+          "hi": "गुड़"
+        },
+        "recipe_amount": {
+          "en": "9.6 kg",
+          "hi": "9.6 किलो"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Dhataki flowers",
+          "hi": "धाय के फूल"
+        }
+      },
+      {
+        "herb": "cumin",
+        "name": {
+          "en": "Cumin (white jiraka)",
+          "hi": "सफेद जीरा"
+        }
+      },
+      {
+        "herb": "nagarmotha",
+        "name": {
+          "en": "Musta (nagarmotha)",
+          "hi": "नागरमोथा"
+        }
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (sunthi)",
+          "hi": "सोंठ"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Daruharidra (tree turmeric)",
+          "hi": "दारुहल्दी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Utpala (blue water lily)",
+          "hi": "नील कमल"
+        }
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        }
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki",
+          "hi": "बहेड़ा"
+        }
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla (amalaki)",
+          "hi": "आंवला"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Mango seed kernel",
+          "hi": "आम की गुठली"
+        }
+      },
+      {
+        "herb": "vasaka",
+        "name": {
+          "en": "Vasaka (adusa)",
+          "hi": "अडूसा"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sandalwood (chandana)",
+          "hi": "चंदन"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Bhaishajya Ratnavali). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Bhaishajya Ratnavali)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (1:5 Asokarista)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (Asavas and Aristas: fermentation generates alcohol)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ],
+    "contains_alcohol": true
+  },
+  "arjunarishta": {
+    "name": {
+      "en": "Arjunarishta (Parthadyarishta)",
+      "hi": "अर्जुनारिष्ट"
+    },
+    "aliases": [
+      "arjunarishta",
+      "parthadyarishta",
+      "arjunarisht",
+      "अर्जुनारिष्ट",
+      "पार्थाद्यरिष्ट"
+    ],
+    "ingredients": [
+      {
+        "herb": "arjuna",
+        "name": {
+          "en": "Arjuna bark",
+          "hi": "अर्जुन की छाल"
+        },
+        "recipe_amount": {
+          "en": "4.8 kg",
+          "hi": "4.8 किलो"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Raisins (draksha)",
+          "hi": "मुनक्का (द्राक्षा)"
+        },
+        "recipe_amount": {
+          "en": "2.4 kg",
+          "hi": "2.4 किलो"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Mahua (madhuka)",
+          "hi": "महुआ"
+        },
+        "recipe_amount": {
+          "en": "960 g",
+          "hi": "960 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Dhataki flowers",
+          "hi": "धाय के फूल"
+        },
+        "recipe_amount": {
+          "en": "960 g",
+          "hi": "960 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Jaggery (guda)",
+          "hi": "गुड़"
+        },
+        "recipe_amount": {
+          "en": "4.8 kg",
+          "hi": "4.8 किलो"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Bhaishajya Ratnavali). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Bhaishajya Ratnavali)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (1:21 Parthadyarista)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (Asavas and Aristas: fermentation generates alcohol)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ],
+    "contains_alcohol": true
+  },
+  "draksharishta": {
+    "name": {
+      "en": "Draksharishta",
+      "hi": "द्राक्षारिष्ट"
+    },
+    "aliases": [
+      "draksharishta",
+      "draksharisht",
+      "द्राक्षारिष्ट"
+    ],
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Raisins (draksha)",
+          "hi": "मुनक्का (द्राक्षा)"
+        },
+        "recipe_amount": {
+          "en": "2.4 kg",
+          "hi": "2.4 किलो"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Jaggery (guda)",
+          "hi": "गुड़"
+        },
+        "recipe_amount": {
+          "en": "9.6 kg",
+          "hi": "9.6 किलो"
+        }
+      },
+      {
+        "herb": "cinnamon",
+        "name": {
+          "en": "Cinnamon (tvak)",
+          "hi": "दालचीनी"
+        }
+      },
+      {
+        "herb": "cardamom",
+        "name": {
+          "en": "Cardamom (ela)",
+          "hi": "इलायची"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Indian bay leaf (tejpatra)",
+          "hi": "तेजपत्ता"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Nagakesara",
+          "hi": "नागकेसर"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Priyangu",
+          "hi": "प्रियंगु"
+        }
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper (maricha)",
+          "hi": "काली मिर्च"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        }
+      },
+      {
+        "herb": "vidanga",
+        "name": {
+          "en": "Vidanga",
+          "hi": "विडंग"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Dhataki flowers",
+          "hi": "धाय के फूल"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Sharngadhara Samhita). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Sharngadhara Samhita)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (1:20 Draksarista)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (Asavas and Aristas: fermentation generates alcohol)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ],
+    "contains_alcohol": true
+  },
+  "drakshasava": {
+    "name": {
+      "en": "Drakshasava",
+      "hi": "द्राक्षासव"
+    },
+    "aliases": [
+      "drakshasava",
+      "drakshasav",
+      "द्राक्षासव"
+    ],
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Raisins (draksha)",
+          "hi": "मुनक्का (द्राक्षा)"
+        },
+        "recipe_amount": {
+          "en": "4.8 kg",
+          "hi": "4.8 किलो"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sugar",
+          "hi": "चीनी"
+        },
+        "recipe_amount": {
+          "en": "4.8 kg",
+          "hi": "4.8 किलो"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Honey",
+          "hi": "शहद"
+        },
+        "recipe_amount": {
+          "en": "4.8 kg",
+          "hi": "4.8 किलो"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Dhataki flowers",
+          "hi": "धाय के फूल"
+        },
+        "recipe_amount": {
+          "en": "336 g",
+          "hi": "336 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Jati flower",
+          "hi": "जाती के फूल"
+        },
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": "clove",
+        "name": {
+          "en": "Clove (lavanga)",
+          "hi": "लौंग"
+        },
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kankola (cubeb)",
+          "hi": "कंकोल (शीतल चीनी)"
+        },
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Lavaliphala",
+          "hi": "लवलीफल"
+        },
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sandalwood (chandana)",
+          "hi": "चंदन"
+        },
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": "cinnamon",
+        "name": {
+          "en": "Cinnamon (tvak)",
+          "hi": "दालचीनी"
+        },
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": "cardamom",
+        "name": {
+          "en": "Cardamom (ela)",
+          "hi": "इलायची"
+        },
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Indian bay leaf (tejpatra)",
+          "hi": "तेजपत्ता"
+        },
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Bhaishajya Ratnavali). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Bhaishajya Ratnavali)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part II, Government of India (1:1 Draksasava)",
+        "url": "https://archive.org/details/b32232172"
+      },
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (Asavas and Aristas: fermentation generates alcohol)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ],
+    "contains_alcohol": true
+  },
+  "ashwagandharishta": {
+    "name": {
+      "en": "Ashwagandharishta",
+      "hi": "अश्वगंधारिष्ट"
+    },
+    "aliases": [
+      "ashwagandharishta",
+      "ashvagandharishta",
+      "ashwagandharisht",
+      "अश्वगंधारिष्ट"
+    ],
+    "ingredients": [
+      {
+        "herb": "ashwagandha",
+        "name": {
+          "en": "Ashwagandha",
+          "hi": "अश्वगंधा"
+        },
+        "recipe_amount": {
+          "en": "2.4 kg",
+          "hi": "2.4 किलो"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Musali",
+          "hi": "मूसली"
+        },
+        "recipe_amount": {
+          "en": "960 g",
+          "hi": "960 ग्राम"
+        }
+      },
+      {
+        "herb": "manjistha",
+        "name": {
+          "en": "Manjistha",
+          "hi": "मंजिष्ठा"
+        },
+        "recipe_amount": {
+          "en": "480 g",
+          "hi": "480 ग्राम"
+        }
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        },
+        "recipe_amount": {
+          "en": "480 g",
+          "hi": "480 ग्राम"
+        }
+      },
+      {
+        "herb": "turmeric",
+        "name": {
+          "en": "Turmeric (haridra)",
+          "hi": "हल्दी"
+        },
+        "recipe_amount": {
+          "en": "480 g",
+          "hi": "480 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Daruharidra (tree turmeric)",
+          "hi": "दारुहल्दी"
+        },
+        "recipe_amount": {
+          "en": "480 g",
+          "hi": "480 ग्राम"
+        }
+      },
+      {
+        "herb": "liquorice",
+        "name": {
+          "en": "Liquorice (yashtimadhu)",
+          "hi": "मुलेठी"
+        },
+        "recipe_amount": {
+          "en": "480 g",
+          "hi": "480 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Rasna",
+          "hi": "रास्ना"
+        },
+        "recipe_amount": {
+          "en": "480 g",
+          "hi": "480 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vidari",
+          "hi": "विदारी कंद"
+        },
+        "recipe_amount": {
+          "en": "480 g",
+          "hi": "480 ग्राम"
+        }
+      },
+      {
+        "herb": "arjuna",
+        "name": {
+          "en": "Arjuna bark",
+          "hi": "अर्जुन की छाल"
+        },
+        "recipe_amount": {
+          "en": "480 g",
+          "hi": "480 ग्राम"
+        }
+      },
+      {
+        "herb": "nagarmotha",
+        "name": {
+          "en": "Musta (nagarmotha)",
+          "hi": "नागरमोथा"
+        },
+        "recipe_amount": {
+          "en": "480 g",
+          "hi": "480 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Trivrit (nisoth)",
+          "hi": "निशोथ"
+        },
+        "recipe_amount": {
+          "en": "480 g",
+          "hi": "480 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "White sariva (anantamula)",
+          "hi": "अनंतमूल"
+        },
+        "recipe_amount": {
+          "en": "384 g",
+          "hi": "384 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Black sariva",
+          "hi": "काली सारिवा"
+        },
+        "recipe_amount": {
+          "en": "384 g",
+          "hi": "384 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sandalwood (chandana)",
+          "hi": "चंदन"
+        },
+        "recipe_amount": {
+          "en": "384 g",
+          "hi": "384 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Red sandalwood",
+          "hi": "लाल चंदन"
+        },
+        "recipe_amount": {
+          "en": "384 g",
+          "hi": "384 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vacha",
+          "hi": "वच"
+        },
+        "recipe_amount": {
+          "en": "384 g",
+          "hi": "384 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Chitraka",
+          "hi": "चित्रक"
+        },
+        "recipe_amount": {
+          "en": "384 g",
+          "hi": "384 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Honey",
+          "hi": "शहद"
+        },
+        "recipe_amount": {
+          "en": "14.4 kg",
+          "hi": "14.4 किलो"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Dhataki flowers",
+          "hi": "धाय के फूल"
+        },
+        "recipe_amount": {
+          "en": "768 g",
+          "hi": "768 ग्राम"
+        }
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (sunthi)",
+          "hi": "सोंठ"
+        },
+        "recipe_amount": {
+          "en": "96 g",
+          "hi": "96 ग्राम"
+        }
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper (maricha)",
+          "hi": "काली मिर्च"
+        },
+        "recipe_amount": {
+          "en": "96 g",
+          "hi": "96 ग्राम"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "recipe_amount": {
+          "en": "96 g",
+          "hi": "96 ग्राम"
+        }
+      },
+      {
+        "herb": "cinnamon",
+        "name": {
+          "en": "Cinnamon (tvak)",
+          "hi": "दालचीनी"
+        },
+        "recipe_amount": {
+          "en": "192 g",
+          "hi": "192 ग्राम"
+        }
+      },
+      {
+        "herb": "cardamom",
+        "name": {
+          "en": "Cardamom (ela)",
+          "hi": "इलायची"
+        },
+        "recipe_amount": {
+          "en": "192 g",
+          "hi": "192 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Indian bay leaf (tejpatra)",
+          "hi": "तेजपत्ता"
+        },
+        "recipe_amount": {
+          "en": "192 g",
+          "hi": "192 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Priyangu",
+          "hi": "प्रियंगु"
+        },
+        "recipe_amount": {
+          "en": "192 g",
+          "hi": "192 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Nagakesara",
+          "hi": "नागकेसर"
+        },
+        "recipe_amount": {
+          "en": "96 g",
+          "hi": "96 ग्राम"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Bhaishajya Ratnavali). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Bhaishajya Ratnavali)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (1:6 Asvagandhadyarista)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (Asavas and Aristas: fermentation generates alcohol)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ],
+    "contains_alcohol": true
+  },
+  "kanchanar_guggulu": {
+    "name": {
+      "en": "Kanchanar guggulu",
+      "hi": "कांचनार गुग्गुलु"
+    },
+    "aliases": [
+      "kanchanar guggulu",
+      "kanchnar guggulu",
+      "kanchanar guggul",
+      "कांचनार गुग्गुलु"
+    ],
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Kanchanar bark",
+          "hi": "कचनार की छाल"
+        },
+        "share": 24.1,
+        "recipe_amount": {
+          "en": "480 g",
+          "hi": "480 ग्राम"
+        }
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        },
+        "share": 4.8,
+        "recipe_amount": {
+          "en": "96 g",
+          "hi": "96 ग्राम"
+        }
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki",
+          "hi": "बहेड़ा"
+        },
+        "share": 4.8,
+        "recipe_amount": {
+          "en": "96 g",
+          "hi": "96 ग्राम"
+        }
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla (amalaki)",
+          "hi": "आंवला"
+        },
+        "share": 4.8,
+        "recipe_amount": {
+          "en": "96 g",
+          "hi": "96 ग्राम"
+        }
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (sunthi)",
+          "hi": "सोंठ"
+        },
+        "share": 2.4,
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper (maricha)",
+          "hi": "काली मिर्च"
+        },
+        "share": 2.4,
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "share": 2.4,
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Varuna bark",
+          "hi": "वरुण की छाल"
+        },
+        "share": 2.4,
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "cardamom",
+        "name": {
+          "en": "Cardamom (ela)",
+          "hi": "इलायची"
+        },
+        "share": 0.6,
+        "recipe_amount": {
+          "en": "12 g",
+          "hi": "12 ग्राम"
+        }
+      },
+      {
+        "herb": "cinnamon",
+        "name": {
+          "en": "Cinnamon (tvak)",
+          "hi": "दालचीनी"
+        },
+        "share": 0.6,
+        "recipe_amount": {
+          "en": "12 g",
+          "hi": "12 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Indian bay leaf (tejpatra)",
+          "hi": "तेजपत्ता"
+        },
+        "share": 0.6,
+        "recipe_amount": {
+          "en": "12 g",
+          "hi": "12 ग्राम"
+        }
+      },
+      {
+        "herb": "guggul",
+        "name": {
+          "en": "Guggul, purified",
+          "hi": "शुद्ध गुग्गुल"
+        },
+        "share": 50,
+        "recipe_amount": {
+          "en": "996 g",
+          "hi": "996 ग्राम"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Sharngadhara Samhita). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Sharngadhara Samhita)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (5:1 Kancanara Guggulu)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ]
+  },
+  "triphala_guggulu": {
+    "name": {
+      "en": "Triphala guggulu",
+      "hi": "त्रिफला गुग्गुलु"
+    },
+    "aliases": [
+      "triphala guggulu",
+      "triphala guggul",
+      "triphala gugglu",
+      "त्रिफला गुग्गुलु"
+    ],
+    "ingredients": [
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        },
+        "share": 11.1,
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki",
+          "hi": "बहेड़ा"
+        },
+        "share": 11.1,
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla (amalaki)",
+          "hi": "आंवला"
+        },
+        "share": 11.1,
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "share": 11.1,
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "guggul",
+        "name": {
+          "en": "Guggul, purified",
+          "hi": "शुद्ध गुग्गुल"
+        },
+        "share": 55.6,
+        "recipe_amount": {
+          "en": "240 g",
+          "hi": "240 ग्राम"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Sharngadhara Samhita). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Sharngadhara Samhita)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (5:5 Triphala Guggulu)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ]
+  },
+  "yograj_guggulu": {
+    "name": {
+      "en": "Yograj guggulu",
+      "hi": "योगराज गुग्गुलु"
+    },
+    "aliases": [
+      "yograj guggulu",
+      "yogaraj guggulu",
+      "yograj guggul",
+      "योगराज गुग्गुलु"
+    ],
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Chitraka",
+          "hi": "चित्रक"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper root (pippalimula)",
+          "hi": "पिप्पलामूल"
+        }
+      },
+      {
+        "herb": "ajwain",
+        "name": {
+          "en": "Ajwain (yavani)",
+          "hi": "अजवाइन"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Black caraway (krishna jiraka)",
+          "hi": "काला जीरा"
+        }
+      },
+      {
+        "herb": "vidanga",
+        "name": {
+          "en": "Vidanga",
+          "hi": "विडंग"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Ajamoda",
+          "hi": "अजमोदा"
+        }
+      },
+      {
+        "herb": "cumin",
+        "name": {
+          "en": "Cumin (white jiraka)",
+          "hi": "सफेद जीरा"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Devadaru (deodar)",
+          "hi": "देवदारु"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Chavya",
+          "hi": "चव्य"
+        }
+      },
+      {
+        "herb": "cardamom",
+        "name": {
+          "en": "Cardamom (ela)",
+          "hi": "इलायची"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Rock salt (saindhava)",
+          "hi": "सेंधा नमक"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kustha",
+          "hi": "कूठ"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Rasna",
+          "hi": "रास्ना"
+        }
+      },
+      {
+        "herb": "gokshura",
+        "name": {
+          "en": "Gokshura",
+          "hi": "गोखरू"
+        }
+      },
+      {
+        "herb": "coriander",
+        "name": {
+          "en": "Coriander (dhanyaka)",
+          "hi": "धनिया"
+        }
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        }
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki",
+          "hi": "बहेड़ा"
+        }
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla (amalaki)",
+          "hi": "आंवला"
+        }
+      },
+      {
+        "herb": "nagarmotha",
+        "name": {
+          "en": "Musta (nagarmotha)",
+          "hi": "नागरमोथा"
+        }
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (sunthi)",
+          "hi": "सोंठ"
+        }
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper (maricha)",
+          "hi": "काली मिर्च"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        }
+      },
+      {
+        "herb": "cinnamon",
+        "name": {
+          "en": "Cinnamon (tvak)",
+          "hi": "दालचीनी"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Usira (vetiver)",
+          "hi": "खस"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Yava kshara (barley alkali)",
+          "hi": "यवक्षार"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Talisa leaf",
+          "hi": "तालीसपत्र"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Indian bay leaf (tejpatra)",
+          "hi": "तेजपत्ता"
+        }
+      },
+      {
+        "herb": "guggul",
+        "name": {
+          "en": "Guggul, purified",
+          "hi": "शुद्ध गुग्गुल"
+        },
+        "recipe_amount": {
+          "en": "equal to all the powders",
+          "hi": "सभी चूर्णों के बराबर"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Ghee",
+          "hi": "घी"
+        }
+      }
+    ],
+    "minerals": [],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Bhaishajya Ratnavali). Recipes differ between texts and makers. This is plain Yograj guggulu. Maha Yograj guggulu is different and contains metal bhasmas and mercury.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Bhaishajya Ratnavali)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं। यह साधारण योगराज गुग्गुलु है। महायोगराज गुग्गुलु अलग है और उसमें धातु भस्म और पारा होता है।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (5:7 Yogaraja Guggulu)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ]
+  },
+  "chandraprabha": {
+    "name": {
+      "en": "Chandraprabha vati",
+      "hi": "चंद्रप्रभा वटी"
+    },
+    "aliases": [
+      "chandraprabha vati",
+      "candraprabha vati",
+      "chandraprabha",
+      "चंद्रप्रभा वटी"
+    ],
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Camphor (karpura)",
+          "hi": "कपूर"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vacha",
+          "hi": "वच"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "nagarmotha",
+        "name": {
+          "en": "Musta (nagarmotha)",
+          "hi": "नागरमोथा"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bhunimba (chirata)",
+          "hi": "चिरायता"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "giloy",
+        "name": {
+          "en": "Giloy (guduchi)",
+          "hi": "गिलोय"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Devadaru (deodar)",
+          "hi": "देवदारु"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "turmeric",
+        "name": {
+          "en": "Turmeric (haridra)",
+          "hi": "हल्दी"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Ativisha",
+          "hi": "अतीस"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Daruharidra (tree turmeric)",
+          "hi": "दारुहल्दी"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper root (pippalimula)",
+          "hi": "पिप्पलामूल"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Chitraka",
+          "hi": "चित्रक"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "coriander",
+        "name": {
+          "en": "Coriander (dhanyaka)",
+          "hi": "धनिया"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki",
+          "hi": "बहेड़ा"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla (amalaki)",
+          "hi": "आंवला"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Chavya",
+          "hi": "चव्य"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "vidanga",
+        "name": {
+          "en": "Vidanga",
+          "hi": "विडंग"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Gajapippali",
+          "hi": "गजपीपल"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (sunthi)",
+          "hi": "सोंठ"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper (maricha)",
+          "hi": "काली मिर्च"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Yava kshara (barley alkali)",
+          "hi": "यवक्षार"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sarji kshara",
+          "hi": "सज्जी क्षार"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Rock salt (saindhava)",
+          "hi": "सेंधा नमक"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Black salt (sauvarchala)",
+          "hi": "काला नमक"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vida salt (vida lavana)",
+          "hi": "विड नमक"
+        },
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Trivrit (nisoth)",
+          "hi": "निशोथ"
+        },
+        "share": 2.9,
+        "recipe_amount": {
+          "en": "12 g",
+          "hi": "12 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Danti root",
+          "hi": "दंती"
+        },
+        "share": 2.9,
+        "recipe_amount": {
+          "en": "12 g",
+          "hi": "12 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Indian bay leaf (tejpatra)",
+          "hi": "तेजपत्ता"
+        },
+        "share": 2.9,
+        "recipe_amount": {
+          "en": "12 g",
+          "hi": "12 ग्राम"
+        }
+      },
+      {
+        "herb": "cinnamon",
+        "name": {
+          "en": "Cinnamon (tvak)",
+          "hi": "दालचीनी"
+        },
+        "share": 2.9,
+        "recipe_amount": {
+          "en": "12 g",
+          "hi": "12 ग्राम"
+        }
+      },
+      {
+        "herb": "cardamom",
+        "name": {
+          "en": "Cardamom (ela)",
+          "hi": "इलायची"
+        },
+        "share": 2.9,
+        "recipe_amount": {
+          "en": "12 g",
+          "hi": "12 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vamshalochan (bamboo manna)",
+          "hi": "वंशलोचन"
+        },
+        "share": 2.9,
+        "recipe_amount": {
+          "en": "12 g",
+          "hi": "12 ग्राम"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sugar",
+          "hi": "चीनी"
+        },
+        "share": 11.5,
+        "recipe_amount": {
+          "en": "48 g",
+          "hi": "48 ग्राम"
+        }
+      },
+      {
+        "herb": "guggul",
+        "name": {
+          "en": "Guggul, purified",
+          "hi": "शुद्ध गुग्गुल"
+        },
+        "share": 23,
+        "recipe_amount": {
+          "en": "96 g",
+          "hi": "96 ग्राम"
+        }
+      }
+    ],
+    "minerals": [
+      {
+        "name": {
+          "en": "Makshika bhasma (copper pyrite)",
+          "hi": "स्वर्णमाक्षिक भस्म"
+        },
+        "element": "copper pyrite",
+        "share": 0.7,
+        "recipe_amount": {
+          "en": "3 g",
+          "hi": "3 ग्राम"
+        }
+      },
+      {
+        "name": {
+          "en": "Lauha bhasma (iron)",
+          "hi": "लौह भस्म"
+        },
+        "element": "iron",
+        "share": 5.8,
+        "recipe_amount": {
+          "en": "24 g",
+          "hi": "24 ग्राम"
+        }
+      },
+      {
+        "name": {
+          "en": "Shilajit, purified",
+          "hi": "शुद्ध शिलाजीत"
+        },
+        "element": "mineral exudate",
+        "share": 23,
+        "recipe_amount": {
+          "en": "96 g",
+          "hi": "96 ग्राम"
+        }
+      }
+    ],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Sharngadhara Samhita). Recipes differ between texts and makers.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Sharngadhara Samhita)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (12:10 Candraprabha Vati)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ]
+  },
+  "arogyavardhini": {
+    "name": {
+      "en": "Arogyavardhini vati",
+      "hi": "आरोग्यवर्धिनी वटी"
+    },
+    "aliases": [
+      "arogyavardhini vati",
+      "arogyavardhini gutika",
+      "arogya vardhini vati",
+      "arogyavardhini",
+      "आरोग्यवर्धिनी वटी"
+    ],
+    "ingredients": [
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        },
+        "share": 4.5,
+        "recipe_amount": {
+          "en": "2 parts",
+          "hi": "2 भाग"
+        }
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki",
+          "hi": "बहेड़ा"
+        },
+        "share": 4.5,
+        "recipe_amount": {
+          "en": "2 parts",
+          "hi": "2 भाग"
+        }
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla (amalaki)",
+          "hi": "आंवला"
+        },
+        "share": 4.5,
+        "recipe_amount": {
+          "en": "2 parts",
+          "hi": "2 भाग"
+        }
+      },
+      {
+        "herb": "guggul",
+        "name": {
+          "en": "Guggul, purified",
+          "hi": "शुद्ध गुग्गुल"
+        },
+        "share": 9.1,
+        "recipe_amount": {
+          "en": "4 parts",
+          "hi": "4 भाग"
+        }
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Castor root (eranda)",
+          "hi": "एरंड की जड़"
+        },
+        "share": 9.1,
+        "recipe_amount": {
+          "en": "4 parts",
+          "hi": "4 भाग"
+        }
+      },
+      {
+        "herb": "kutki",
+        "name": {
+          "en": "Kutki (katuka)",
+          "hi": "कुटकी"
+        },
+        "share": 50,
+        "recipe_amount": {
+          "en": "22 parts",
+          "hi": "22 भाग"
+        }
+      },
+      {
+        "herb": "neem",
+        "name": {
+          "en": "Neem leaf juice (for processing)",
+          "hi": "नीम के पत्तों का रस (भावना के लिए)"
+        }
+      }
+    ],
+    "minerals": [
+      {
+        "name": {
+          "en": "Purified mercury (parada)",
+          "hi": "शुद्ध पारा"
+        },
+        "element": "mercury",
+        "share": 2.3,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "name": {
+          "en": "Purified sulphur (gandhaka)",
+          "hi": "शुद्ध गंधक"
+        },
+        "element": "sulphur",
+        "share": 2.3,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "name": {
+          "en": "Lauha bhasma (iron)",
+          "hi": "लौह भस्म"
+        },
+        "element": "iron",
+        "share": 2.3,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "name": {
+          "en": "Abhraka bhasma (mica)",
+          "hi": "अभ्रक भस्म"
+        },
+        "element": "mica",
+        "share": 2.3,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "name": {
+          "en": "Tamra bhasma (copper)",
+          "hi": "ताम्र भस्म"
+        },
+        "element": "copper",
+        "share": 2.3,
+        "recipe_amount": {
+          "en": "1 part",
+          "hi": "1 भाग"
+        }
+      },
+      {
+        "name": {
+          "en": "Shilajit, purified",
+          "hi": "शुद्ध शिलाजीत"
+        },
+        "element": "mineral exudate",
+        "share": 6.8,
+        "recipe_amount": {
+          "en": "3 parts",
+          "hi": "3 भाग"
+        }
+      }
+    ],
+    "note": {
+      "en": "Recipe as given in the Ayurvedic Formulary of India (source text: Rasaratnasamuccaya). Recipes differ between texts and makers. Some texts and makers use chitraka root where the Formulary names castor root.",
+      "hi": "यह नुस्खा भारत के आयुर्वेदिक फॉर्मुलरी के अनुसार है (मूल ग्रंथ: Rasaratnasamuccaya)। अलग-अलग ग्रंथों और कंपनियों के नुस्खे अलग हो सकते हैं। कुछ ग्रंथ और कंपनियाँ एरंड की जड़ की जगह चित्रक की जड़ लेते हैं।"
+    },
+    "complete": true,
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (20:4 Arogyavardhini Gutika)",
+        "url": "https://archive.org/details/b32232184"
+      }
+    ]
+  }
+}

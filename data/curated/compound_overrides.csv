@@ -1,0 +1,7 @@
+id,cid,kind,reason,source_url,checked_on
+tocopherol,14985,,Search for Vitamin E returned tocopherol calcium succinate; use alpha-tocopherol,https://pubchem.ncbi.nlm.nih.gov/compound/14985,2026-12-27
+valproic_acid,3121,,Display name is Sodium Valproate; the id names the acid,https://pubchem.ncbi.nlm.nih.gov/compound/3121,2026-12-27
+mycophenolate,446541,,Name search returned the anion; use mycophenolic acid,https://pubchem.ncbi.nlm.nih.gov/compound/446541,2026-12-27
+granisetron,5284566,,First title match is an isotope-weighted record,https://pubchem.ncbi.nlm.nih.gov/compound/5284566,2026-12-27
+mecobalamin,73415798,,First title match is charged (3-); use the neutral INN record,https://pubchem.ncbi.nlm.nih.gov/compound/73415798,2026-12-27
+glycopyrronium,3494,,Search for Glycopyrrolate returned the bromide salt; use the ion named by the id,https://pubchem.ncbi.nlm.nih.gov/compound/3494,2026-12-27

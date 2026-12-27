@@ -1,0 +1,2442 @@
+{
+  "himalaya_liv52": {
+    "name": "Himalaya Liv.52 Tablet",
+    "maker": "Himalaya",
+    "aliases": [
+      "liv 52",
+      "liv.52",
+      "liv52",
+      "himalaya liv 52"
+    ],
+    "form": "tablet",
+    "amount_basis": null,
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Caper bush (Himsra)",
+          "hi": "हिंस्रा (कबर)"
+        },
+        "latin": "Capparis spinosa",
+        "amount": "65 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Chicory (Kasani)",
+          "hi": "कासनी"
+        },
+        "latin": "Cichorium intybus",
+        "amount": "65 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Black nightshade (Kakamachi)",
+          "hi": "मकोय"
+        },
+        "latin": "Solanum nigrum",
+        "amount": "32 mg"
+      },
+      {
+        "herb": "arjuna",
+        "name": {
+          "en": "Arjuna bark",
+          "hi": "अर्जुन की छाल"
+        },
+        "latin": "Terminalia arjuna",
+        "amount": "32 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kasamarda",
+          "hi": "कासमर्द (कसौंदी)"
+        },
+        "latin": "Cassia occidentalis",
+        "amount": "16 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Yarrow (Biranjasipha)",
+          "hi": "बिरंजासिफ़"
+        },
+        "latin": "Achillea millefolium",
+        "amount": "16 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Tamarisk (Jhavuka)",
+          "hi": "झाऊ"
+        },
+        "latin": "Tamarix gallica",
+        "amount": "16 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bhringaraja",
+          "hi": "भृंगराज"
+        },
+        "latin": "Eclipta alba"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bhumi amla",
+          "hi": "भूमि आंवला"
+        },
+        "latin": "Phyllanthus amarus"
+      },
+      {
+        "herb": "punarnava",
+        "name": {
+          "en": "Punarnava",
+          "hi": "पुनर्नवा"
+        },
+        "latin": "Boerhaavia diffusa"
+      },
+      {
+        "herb": "giloy",
+        "name": {
+          "en": "Guduchi (giloy)",
+          "hi": "गिलोय"
+        },
+        "latin": "Tinospora cordifolia"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Daruharidra",
+          "hi": "दारुहल्दी"
+        },
+        "latin": "Berberis aristata"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Radish (Mulaka)",
+          "hi": "मूली"
+        },
+        "latin": "Raphanus sativus"
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla",
+          "hi": "आंवला"
+        },
+        "latin": "Emblica officinalis"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Chitraka",
+          "hi": "चित्रक"
+        },
+        "latin": "Plumbago zeylanica"
+      },
+      {
+        "herb": "vidanga",
+        "name": {
+          "en": "Vidanga",
+          "hi": "विडंग"
+        },
+        "latin": "Embelia ribes"
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        },
+        "latin": "Terminalia chebula"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Parpata",
+          "hi": "पित्तपापड़ा"
+        },
+        "latin": "Fumaria officinalis"
+      }
+    ],
+    "minerals": [
+      {
+        "name": {
+          "en": "Mandur bhasma (iron)",
+          "hi": "मंडूर भस्म (लौह)"
+        },
+        "element": "iron"
+      }
+    ],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Himalaya Liv.52 Tablet",
+        "url": "https://www.1mg.com/otc/himalaya-liv.-52-tablet-for-liver-care-otc134965"
+      }
+    ]
+  },
+  "himalaya_liv52_ds": {
+    "name": "Himalaya Liv.52 DS Tablet",
+    "maker": "Himalaya",
+    "aliases": [
+      "liv 52 ds",
+      "liv.52 ds",
+      "liv52 ds"
+    ],
+    "form": "tablet",
+    "amount_basis": {
+      "en": "per tablet",
+      "hi": "हर गोली में"
+    },
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Caper bush (Himsra)",
+          "hi": "हिंस्रा (कबर)"
+        },
+        "latin": "Capparis spinosa",
+        "amount": "130 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Chicory (Kasani)",
+          "hi": "कासनी"
+        },
+        "latin": "Cichorium intybus",
+        "amount": "130 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Black nightshade (Kakamachi)",
+          "hi": "मकोय"
+        },
+        "latin": "Solanum nigrum",
+        "amount": "64 mg"
+      },
+      {
+        "herb": "arjuna",
+        "name": {
+          "en": "Arjuna bark",
+          "hi": "अर्जुन की छाल"
+        },
+        "latin": "Terminalia arjuna",
+        "amount": "64 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kasamarda",
+          "hi": "कासमर्द (कसौंदी)"
+        },
+        "latin": "Cassia occidentalis",
+        "amount": "32 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Yarrow (Biranjasipha)",
+          "hi": "बिरंजासिफ़"
+        },
+        "latin": "Achillea millefolium",
+        "amount": "32 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Tamarisk (Jhavuka)",
+          "hi": "झाऊ"
+        },
+        "latin": "Tamarix gallica",
+        "amount": "32 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bhringaraja",
+          "hi": "भृंगराज"
+        },
+        "latin": "Eclipta alba"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bhumi amla",
+          "hi": "भूमि आंवला"
+        },
+        "latin": "Phyllanthus amarus"
+      },
+      {
+        "herb": "punarnava",
+        "name": {
+          "en": "Punarnava",
+          "hi": "पुनर्नवा"
+        },
+        "latin": "Boerhaavia diffusa"
+      },
+      {
+        "herb": "giloy",
+        "name": {
+          "en": "Guduchi (giloy)",
+          "hi": "गिलोय"
+        },
+        "latin": "Tinospora cordifolia"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Daruharidra",
+          "hi": "दारुहल्दी"
+        },
+        "latin": "Berberis aristata"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Radish (Mulaka)",
+          "hi": "मूली"
+        },
+        "latin": "Raphanus sativus"
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla",
+          "hi": "आंवला"
+        },
+        "latin": "Emblica officinalis"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Chitraka",
+          "hi": "चित्रक"
+        },
+        "latin": "Plumbago zeylanica"
+      },
+      {
+        "herb": "vidanga",
+        "name": {
+          "en": "Vidanga",
+          "hi": "विडंग"
+        },
+        "latin": "Embelia ribes"
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        },
+        "latin": "Terminalia chebula"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Parpata",
+          "hi": "पित्तपापड़ा"
+        },
+        "latin": "Fumaria officinalis"
+      }
+    ],
+    "minerals": [
+      {
+        "name": {
+          "en": "Mandur bhasma (iron)",
+          "hi": "मंडूर भस्म (लौह)"
+        },
+        "element": "iron",
+        "amount": "66 mg"
+      }
+    ],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Himalaya Liv.52 DS Tablet",
+        "url": "https://www.1mg.com/otc/himalaya-liv.-52-ds-tablet-protect-the-liver-enhance-liver-functions-supports-liver-health-otc135545"
+      }
+    ]
+  },
+  "himalaya_septilin": {
+    "name": "Himalaya Septilin Tablet",
+    "maker": "Himalaya",
+    "aliases": [
+      "septilin",
+      "septilin tablet"
+    ],
+    "form": "tablet",
+    "amount_basis": {
+      "en": "per tablet",
+      "hi": "हर गोली में"
+    },
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Maharasnadi decoction extract (a mixture of herbs)",
+          "hi": "महारास्नादि क्वाथ (कई जड़ी-बूटियों का मिश्रण)"
+        },
+        "amount": "130 mg"
+      },
+      {
+        "herb": "giloy",
+        "name": {
+          "en": "Guduchi (giloy)",
+          "hi": "गिलोय"
+        },
+        "latin": "Tinospora cordifolia",
+        "amount": "98 mg"
+      },
+      {
+        "herb": "manjistha",
+        "name": {
+          "en": "Manjishtha",
+          "hi": "मंजिष्ठा"
+        },
+        "latin": "Rubia cordifolia",
+        "amount": "64 mg"
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla",
+          "hi": "आंवला"
+        },
+        "latin": "Emblica officinalis",
+        "amount": "32 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Moringa leaf (Shigru)",
+          "hi": "सहजन के पत्ते"
+        },
+        "latin": "Moringa pterygosperma",
+        "amount": "32 mg"
+      },
+      {
+        "herb": "liquorice",
+        "name": {
+          "en": "Liquorice (Yashtimadhu)",
+          "hi": "मुलेठी"
+        },
+        "latin": "Glycyrrhiza glabra",
+        "amount": "12 mg"
+      },
+      {
+        "herb": "guggul",
+        "name": {
+          "en": "Guggul",
+          "hi": "गुग्गुल"
+        },
+        "latin": "Balsamodendron mukul",
+        "amount": "324 mg"
+      }
+    ],
+    "minerals": [
+      {
+        "name": {
+          "en": "Shankh bhasma (conch shell)",
+          "hi": "शंख भस्म"
+        },
+        "element": "conch shell",
+        "amount": "64 mg"
+      }
+    ],
+    "label_market": "IN",
+    "complete": false,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Himalaya Septilin Tablet",
+        "url": "https://www.1mg.com/otc/himalaya-septilin-tablet-for-treatment-and-management-of-various-infections-prevents-recurrence-of-infections-otc191717"
+      }
+    ]
+  },
+  "himalaya_cystone": {
+    "name": "Himalaya Cystone Tablet",
+    "maker": "Himalaya",
+    "aliases": [
+      "cystone",
+      "cystone tablet"
+    ],
+    "form": "tablet",
+    "amount_basis": {
+      "en": "per tablet",
+      "hi": "हर गोली में"
+    },
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Shilapushpa",
+          "hi": "शिलापुष्प"
+        },
+        "latin": "Didymocarpus pedicellata",
+        "amount": "130 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Pasanabheda",
+          "hi": "पाषाणभेद"
+        },
+        "latin": "Saxifraga ligulata",
+        "amount": "98 mg"
+      },
+      {
+        "herb": "manjistha",
+        "name": {
+          "en": "Manjishtha",
+          "hi": "मंजिष्ठा"
+        },
+        "latin": "Rubia cordifolia",
+        "amount": "32 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Nagaramusta",
+          "hi": "नागरमोथा"
+        },
+        "latin": "Cyperus scariosus",
+        "amount": "32 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Apamarga",
+          "hi": "अपामार्ग"
+        },
+        "latin": "Achyranthes aspera",
+        "amount": "32 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Gojiha",
+          "hi": "गोजिह्वा"
+        },
+        "latin": "Onosma bracteatum",
+        "amount": "32 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sahadevi",
+          "hi": "सहदेवी"
+        },
+        "latin": "Vernonia cinerea",
+        "amount": "32 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vanatulasi",
+          "hi": "वनतुलसी"
+        },
+        "latin": "Ocimum basilicum"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kulattha (horse gram)",
+          "hi": "कुलथी"
+        },
+        "latin": "Dolichos biflorus"
+      },
+      {
+        "herb": "gokshura",
+        "name": {
+          "en": "Gokshura",
+          "hi": "गोखरू"
+        },
+        "latin": "Tribulus terrestris"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Lajjalu",
+          "hi": "लाजवंती"
+        },
+        "latin": "Mimosa pudica"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Balam",
+          "hi": "बालम"
+        },
+        "latin": "Pavonia odorata"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Joratoota",
+          "hi": "जोरातूटा"
+        },
+        "latin": "Equisetum arvense"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Teak seed (Shaka)",
+          "hi": "सागौन के बीज"
+        },
+        "latin": "Tectona grandis"
+      }
+    ],
+    "minerals": [
+      {
+        "name": {
+          "en": "Shilajit, purified",
+          "hi": "शुद्ध शिलाजीत"
+        },
+        "element": "mineral exudate",
+        "amount": "26 mg"
+      },
+      {
+        "name": {
+          "en": "Hajrul yahood bhasma",
+          "hi": "हजरुल यहूद भस्म"
+        },
+        "element": "mineral ash",
+        "amount": "32 mg"
+      }
+    ],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Himalaya Cystone Tablet",
+        "url": "https://www.1mg.com/otc/himalaya-cystone-tablet-otc169306"
+      }
+    ]
+  },
+  "himalaya_diabecon_ds": {
+    "name": "Himalaya Diabecon DS Tablet",
+    "maker": "Himalaya",
+    "aliases": [
+      "diabecon ds",
+      "diabecon ds tablet"
+    ],
+    "form": "tablet",
+    "amount_basis": {
+      "en": "per tablet",
+      "hi": "हर गोली में"
+    },
+    "ingredients": [
+      {
+        "herb": "guggul",
+        "name": {
+          "en": "Guggul, purified",
+          "hi": "शुद्ध गुग्गुल"
+        },
+        "latin": "Commiphora wightii",
+        "amount": "60 mg"
+      },
+      {
+        "herb": "gymnema",
+        "name": {
+          "en": "Gymnema (Meshashringi)",
+          "hi": "गुड़मार"
+        },
+        "latin": "Gymnema sylvestre",
+        "amount": "60 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Asana (Indian kino)",
+          "hi": "विजयसार"
+        },
+        "latin": "Pterocarpus marsupium",
+        "amount": "40 mg"
+      },
+      {
+        "herb": "liquorice",
+        "name": {
+          "en": "Liquorice (Yashtimadhu)",
+          "hi": "मुलेठी"
+        },
+        "latin": "Glycyrrhiza glabra",
+        "amount": "40 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Saptarangi",
+          "hi": "सप्तरंगी"
+        },
+        "latin": "Casearia esculenta",
+        "amount": "40 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Jamun seed",
+          "hi": "जामुन की गुठली"
+        },
+        "latin": "Syzygium cumini",
+        "amount": "40 mg"
+      },
+      {
+        "herb": "shatavari",
+        "name": {
+          "en": "Shatavari",
+          "hi": "शतावरी"
+        },
+        "latin": "Asparagus racemosus",
+        "amount": "40 mg"
+      },
+      {
+        "herb": "punarnava",
+        "name": {
+          "en": "Punarnava",
+          "hi": "पुनर्नवा"
+        },
+        "latin": "Boerhaavia diffusa",
+        "amount": "40 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Mundi",
+          "hi": "गोरखमुंडी"
+        },
+        "latin": "Sphaeranthus indicus",
+        "amount": "20 mg"
+      },
+      {
+        "herb": "giloy",
+        "name": {
+          "en": "Guduchi (giloy)",
+          "hi": "गिलोय"
+        },
+        "latin": "Tinospora cordifolia",
+        "amount": "20 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Chirata (Kirata)",
+          "hi": "चिरायता"
+        },
+        "latin": "Swertia chirata",
+        "amount": "20 mg"
+      },
+      {
+        "herb": "gokshura",
+        "name": {
+          "en": "Gokshura",
+          "hi": "गोखरू"
+        },
+        "latin": "Tribulus terrestris",
+        "amount": "20 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bhumi amla",
+          "hi": "भूमि आंवला"
+        },
+        "latin": "Phyllanthus amarus",
+        "amount": "20 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Gambhari",
+          "hi": "गंभारी"
+        },
+        "latin": "Gmelina arborea",
+        "amount": "20 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Cotton seed (Karpasi)",
+          "hi": "कपास के बीज"
+        },
+        "latin": "Gossypium herbaceum",
+        "amount": "20 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Daruharidra",
+          "hi": "दारुहल्दी"
+        },
+        "latin": "Berberis aristata",
+        "amount": "10 mg"
+      },
+      {
+        "herb": "aloe_vera",
+        "name": {
+          "en": "Aloe vera (Kumari)",
+          "hi": "घृतकुमारी"
+        },
+        "latin": "Aloe vera",
+        "amount": "10 mg"
+      },
+      {
+        "herb": "bitter_melon",
+        "name": {
+          "en": "Bitter gourd (Karavella)",
+          "hi": "करेला"
+        },
+        "latin": "Momordica charantia",
+        "amount": "40 mg"
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper",
+          "hi": "काली मिर्च"
+        },
+        "latin": "Piper nigrum",
+        "amount": "20 mg"
+      },
+      {
+        "herb": "tulsi",
+        "name": {
+          "en": "Tulsi",
+          "hi": "तुलसी"
+        },
+        "latin": "Ocimum sanctum",
+        "amount": "20 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Atibala",
+          "hi": "अतिबला"
+        },
+        "latin": "Abutilon indicum",
+        "amount": "20 mg"
+      },
+      {
+        "herb": "turmeric",
+        "name": {
+          "en": "Turmeric",
+          "hi": "हल्दी"
+        },
+        "latin": "Curcuma longa",
+        "amount": "20 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Jungli palak",
+          "hi": "जंगली पालक"
+        },
+        "latin": "Rumex maritimus",
+        "amount": "10 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vidangadi lauham (an iron preparation)",
+          "hi": "विडंगादि लौह (लौह वाला योग)"
+        },
+        "amount": "54 mg"
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki (part of Triphala)",
+          "hi": "हरड़ (त्रिफला का भाग)"
+        },
+        "latin": "Terminalia chebula"
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki (part of Triphala)",
+          "hi": "बहेड़ा (त्रिफला का भाग)"
+        },
+        "latin": "Terminalia bellirica"
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla (part of Triphala)",
+          "hi": "आंवला (त्रिफला का भाग)"
+        },
+        "latin": "Phyllanthus emblica"
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (part of Trikatu)",
+          "hi": "सोंठ (त्रिकटु का भाग)"
+        },
+        "latin": "Zingiber officinale"
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper (part of Trikatu)",
+          "hi": "काली मिर्च (त्रिकटु का भाग)"
+        },
+        "latin": "Piper nigrum"
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (part of Trikatu)",
+          "hi": "पिप्पली (त्रिकटु का भाग)"
+        },
+        "latin": "Piper longum"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Fig bark (Udumbara)",
+          "hi": "गूलर की छाल"
+        },
+        "latin": "Ficus racemosa"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Babul",
+          "hi": "बबूल"
+        },
+        "latin": "Acacia arabica"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Areca nut (Puga)",
+          "hi": "सुपारी"
+        },
+        "latin": "Areca catechu"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sandalwood",
+          "hi": "चंदन"
+        },
+        "latin": "Santalum album"
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (Sunthi)",
+          "hi": "सोंठ"
+        },
+        "latin": "Zingiber officinale"
+      },
+      {
+        "herb": "ashwagandha",
+        "name": {
+          "en": "Ashwagandha",
+          "hi": "अश्वगंधा"
+        },
+        "latin": "Withania somnifera"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Tagara",
+          "hi": "तगर"
+        },
+        "latin": "Valeriana wallichii"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shyonaka",
+          "hi": "श्योनाक"
+        },
+        "latin": "Oroxylum indicum"
+      }
+    ],
+    "minerals": [
+      {
+        "name": {
+          "en": "Shilajit, purified",
+          "hi": "शुद्ध शिलाजीत"
+        },
+        "element": "mineral exudate",
+        "amount": "60 mg"
+      },
+      {
+        "name": {
+          "en": "Shingraf, purified (cinnabar, a mercury compound)",
+          "hi": "शुद्ध शिंगरफ (सिनेबार, पारे का यौगिक)"
+        },
+        "element": "mercury",
+        "amount": "10 mg"
+      },
+      {
+        "name": {
+          "en": "Abhraka bhasma (mica)",
+          "hi": "अभ्रक भस्म"
+        },
+        "element": "mica",
+        "amount": "20 mg"
+      },
+      {
+        "name": {
+          "en": "Pravala bhasma (coral)",
+          "hi": "प्रवाल भस्म (मूंगा)"
+        },
+        "element": "coral",
+        "amount": "20 mg"
+      },
+      {
+        "name": {
+          "en": "Vanga bhasma (tin)",
+          "hi": "वंग भस्म (टिन)"
+        },
+        "element": "tin",
+        "amount": "10 mg"
+      },
+      {
+        "name": {
+          "en": "Yashad bhasma (zinc)",
+          "hi": "यशद भस्म (जस्ता)"
+        },
+        "element": "zinc",
+        "amount": "10 mg"
+      },
+      {
+        "name": {
+          "en": "Akik pishti (agate)",
+          "hi": "अकीक पिष्टी"
+        },
+        "element": "agate",
+        "amount": "10 mg"
+      },
+      {
+        "name": {
+          "en": "Vidangadi lauham (contains iron)",
+          "hi": "विडंगादि लौह (लौह)"
+        },
+        "element": "iron"
+      }
+    ],
+    "label_market": "IN",
+    "complete": false,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Himalaya Diabecon DS Tablet",
+        "url": "https://www.1mg.com/otc/himalaya-diabecon-ds-tablet-manages-blood-sugar-level-otc268145"
+      }
+    ]
+  },
+  "himalaya_gasex": {
+    "name": "Himalaya Gasex Tablet",
+    "maker": "Himalaya",
+    "aliases": [
+      "gasex",
+      "gasex tablet"
+    ],
+    "form": "tablet",
+    "amount_basis": {
+      "en": "per tablet",
+      "hi": "हर गोली में"
+    },
+    "ingredients": [
+      {
+        "herb": "vidanga",
+        "name": {
+          "en": "Vidanga",
+          "hi": "विडंग"
+        },
+        "latin": "Embelia ribes",
+        "amount": "22 mg"
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (Sunthi)",
+          "hi": "सोंठ"
+        },
+        "latin": "Zingiber officinale",
+        "amount": "22 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Prativisha",
+          "hi": "प्रतिविषा (अतीस की एक किस्म)"
+        },
+        "latin": "Aconitum palmatum",
+        "amount": "65 mg"
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper (Maricha)",
+          "hi": "काली मिर्च"
+        },
+        "latin": "Piper nigrum",
+        "amount": "19 mg"
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki (part of Triphala)",
+          "hi": "हरड़ (त्रिफला का भाग)"
+        },
+        "latin": "Terminalia chebula"
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki (part of Triphala)",
+          "hi": "बहेड़ा (त्रिफला का भाग)"
+        },
+        "latin": "Terminalia bellirica"
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla (part of Triphala)",
+          "hi": "आंवला (त्रिफला का भाग)"
+        },
+        "latin": "Phyllanthus emblica"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Field mint (Putiha)",
+          "hi": "पुदीना"
+        },
+        "latin": "Mentha arvensis"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Moringa (Shigru)",
+          "hi": "सहजन"
+        },
+        "latin": "Moringa pterygosperma"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Lemon (Jambira)",
+          "hi": "नींबू"
+        },
+        "latin": "Citrus limon"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sugandha vacha",
+          "hi": "सुगंध वचा"
+        },
+        "latin": "Kaempferia galanga"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Chitraka",
+          "hi": "चित्रक"
+        },
+        "latin": "Plumbago zeylanica"
+      },
+      {
+        "herb": "giloy",
+        "name": {
+          "en": "Guduchi (giloy)",
+          "hi": "गिलोय"
+        },
+        "latin": "Tinospora cordifolia"
+      }
+    ],
+    "minerals": [
+      {
+        "name": {
+          "en": "Cowrie bhasma",
+          "hi": "कपर्दिका (कौड़ी) भस्म"
+        },
+        "element": "cowrie shell",
+        "amount": "32 mg"
+      },
+      {
+        "name": {
+          "en": "Shankh bhasma (conch shell)",
+          "hi": "शंख भस्म"
+        },
+        "element": "conch shell",
+        "amount": "32 mg"
+      }
+    ],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Himalaya Gasex Tablet",
+        "url": "https://www.1mg.com/otc/himalaya-gasex-tablet-for-gas-bloating-digestion-stomach-care-otc61706"
+      }
+    ]
+  },
+  "himalaya_ashwagandha": {
+    "name": "Himalaya Ashwagandha Caplet",
+    "maker": "Himalaya",
+    "aliases": [
+      "himalaya ashwagandha",
+      "himalaya ashvagandha"
+    ],
+    "form": "caplet",
+    "amount_basis": {
+      "en": "per caplet",
+      "hi": "हर कैपलेट में"
+    },
+    "ingredients": [
+      {
+        "herb": "ashwagandha",
+        "name": {
+          "en": "Ashwagandha root powder",
+          "hi": "अश्वगंधा की जड़ का चूर्ण"
+        },
+        "latin": "Withania somnifera",
+        "amount": "380 mg"
+      },
+      {
+        "herb": "ashwagandha",
+        "name": {
+          "en": "Ashwagandha root extract",
+          "hi": "अश्वगंधा की जड़ का अर्क"
+        },
+        "latin": "Withania somnifera",
+        "amount": "280 mg"
+      },
+      {
+        "herb": "ashwagandha",
+        "name": {
+          "en": "Ashwagandha CO2 extract",
+          "hi": "अश्वगंधा का CO2 अर्क"
+        },
+        "latin": "Withania somnifera",
+        "amount": "10 mg"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Himalaya Ashwagandha Caplet",
+        "url": "https://www.1mg.com/otc/himalaya-ashwagandha-caplet-helps-release-stress-otc927983"
+      }
+    ]
+  },
+  "himalaya_tulasi": {
+    "name": "Himalaya Tulasi Tablet",
+    "maker": "Himalaya",
+    "aliases": [
+      "himalaya tulasi",
+      "himalaya tulsi"
+    ],
+    "form": "tablet",
+    "amount_basis": null,
+    "ingredients": [
+      {
+        "herb": "tulsi",
+        "name": {
+          "en": "Tulsi (aerial parts)",
+          "hi": "तुलसी (ज़मीन के ऊपर का भाग)"
+        },
+        "latin": "Ocimum sanctum"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": false,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Himalaya Tulasi Tablets",
+        "url": "https://www.1mg.com/otc/himalaya-wellness-himalaya-tulasi-tablets-helps-relieve-cough-and-cold-otc121207"
+      }
+    ]
+  },
+  "himalaya_koflet": {
+    "name": "Himalaya Koflet Syrup",
+    "maker": "Himalaya",
+    "aliases": [
+      "koflet",
+      "koflet syrup"
+    ],
+    "form": "syrup",
+    "amount_basis": {
+      "en": "per 5 ml",
+      "hi": "हर 5 ml में"
+    },
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Honey",
+          "hi": "शहद"
+        },
+        "amount": "1.25 g"
+      },
+      {
+        "herb": "guggul",
+        "name": {
+          "en": "Guggul",
+          "hi": "गुग्गुल"
+        },
+        "latin": "Balsamodendron mukul",
+        "amount": "35 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Raisins (Draksha)",
+          "hi": "मुनक्का"
+        },
+        "latin": "Vitis vinifera",
+        "amount": "35 mg"
+      },
+      {
+        "herb": "tulsi",
+        "name": {
+          "en": "Tulsi",
+          "hi": "तुलसी"
+        },
+        "latin": "Ocimum sanctum",
+        "amount": "25 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Hyssop (Jufa)",
+          "hi": "ज़ूफ़ा"
+        },
+        "latin": "Hyssopus officinalis",
+        "amount": "25 mg"
+      },
+      {
+        "herb": "giloy",
+        "name": {
+          "en": "Guduchi (giloy)",
+          "hi": "गिलोय"
+        },
+        "latin": "Tinospora cordifolia",
+        "amount": "20 mg"
+      },
+      {
+        "herb": "vasaka",
+        "name": {
+          "en": "Vasaka",
+          "hi": "अडूसा"
+        },
+        "latin": "Adhatoda vasica",
+        "amount": "15 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Mace (Jaatipatree)",
+          "hi": "जावित्री"
+        },
+        "latin": "Myristica fragrans",
+        "amount": "15 mg"
+      },
+      {
+        "herb": "liquorice",
+        "name": {
+          "en": "Liquorice (Yashtimadhu)",
+          "hi": "मुलेठी"
+        },
+        "latin": "Glycyrrhiza glabra",
+        "amount": "15 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Gojiha",
+          "hi": "गोजिह्वा"
+        },
+        "latin": "Onosma bracteatum",
+        "amount": "10 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Violet (Neelapushpa)",
+          "hi": "बनफ़्शा"
+        },
+        "latin": "Viola odorata",
+        "amount": "10 mg"
+      },
+      {
+        "herb": "vidanga",
+        "name": {
+          "en": "Vidanga",
+          "hi": "विडंग"
+        },
+        "latin": "Embelia ribes",
+        "amount": "8 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kantakari",
+          "hi": "कंटकारी"
+        },
+        "latin": "Solanum xanthocarpum",
+        "amount": "8 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Cassia bark (Taja)",
+          "hi": "तज"
+        },
+        "latin": "Cinnamomum cassia",
+        "amount": "8 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Navasagara (ammonium chloride salt)",
+          "hi": "नौसादर"
+        },
+        "amount": "3 mg"
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki (part of Triphala)",
+          "hi": "हरड़ (त्रिफला का भाग)"
+        },
+        "latin": "Terminalia chebula"
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki (part of Triphala)",
+          "hi": "बहेड़ा (त्रिफला का भाग)"
+        },
+        "latin": "Terminalia bellirica"
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla (part of Triphala)",
+          "hi": "आंवला (त्रिफला का भाग)"
+        },
+        "latin": "Phyllanthus emblica"
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger (part of Trikatu)",
+          "hi": "सोंठ (त्रिकटु का भाग)"
+        },
+        "latin": "Zingiber officinale"
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper (part of Trikatu)",
+          "hi": "काली मिर्च (त्रिकटु का भाग)"
+        },
+        "latin": "Piper nigrum"
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (part of Trikatu)",
+          "hi": "पिप्पली (त्रिकटु का भाग)"
+        },
+        "latin": "Piper longum"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Koflet Cough Syrup (amounts per 5 ml)",
+        "url": "https://www.1mg.com/otc/koflet-cough-syrup-for-cough-throat-relief-with-25-honey-herbal-non-drowsy-otc615499"
+      }
+    ]
+  },
+  "dabur_chyawanprash": {
+    "name": "Dabur Chyawanprash",
+    "maker": "Dabur",
+    "aliases": [
+      "dabur chyawanprash",
+      "dabur chyavanprash"
+    ],
+    "form": "paste",
+    "amount_basis": null,
+    "ingredients": [
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla fruit pulp",
+          "hi": "आंवले का गूदा"
+        },
+        "latin": "Emblica officinalis",
+        "amount": "90 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sugar",
+          "hi": "चीनी"
+        },
+        "amount": "59.5 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Honey",
+          "hi": "शहद"
+        },
+        "amount": "4.76 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Ghee",
+          "hi": "घी"
+        },
+        "amount": "1.38 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sesame oil",
+          "hi": "तिल का तेल"
+        },
+        "latin": "Sesamum indicum",
+        "amount": "1.38 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Patala",
+          "hi": "पाटला"
+        },
+        "latin": "Stereospermum suaveolens",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Agnimantha",
+          "hi": "अग्निमंथ"
+        },
+        "latin": "Clerodendrum phlomidis",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Gambhari",
+          "hi": "गंभारी"
+        },
+        "latin": "Gmelina arborea",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bael",
+          "hi": "बेल"
+        },
+        "latin": "Aegle marmelos",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shyonaka",
+          "hi": "श्योनाक"
+        },
+        "latin": "Oroxylum indicum",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": "gokshura",
+        "name": {
+          "en": "Gokshura",
+          "hi": "गोखरू"
+        },
+        "latin": "Tribulus terrestris",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shalaparni",
+          "hi": "शालपर्णी"
+        },
+        "latin": "Desmodium gangeticum",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Prishniparni",
+          "hi": "पृश्निपर्णी"
+        },
+        "latin": "Uraria picta",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Brihati",
+          "hi": "बृहती"
+        },
+        "latin": "Solanum indicum",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kantakari",
+          "hi": "कंटकारी"
+        },
+        "latin": "Solanum surattense",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper (pippali)",
+          "hi": "पिप्पली"
+        },
+        "latin": "Piper longum",
+        "amount": "1.186 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kakdasingi",
+          "hi": "काकड़ासिंगी"
+        },
+        "latin": "Pistacia integerrima",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Raisins (Draksha)",
+          "hi": "मुनक्का"
+        },
+        "latin": "Vitis vinifera",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": "giloy",
+        "name": {
+          "en": "Guduchi (giloy)",
+          "hi": "गिलोय"
+        },
+        "latin": "Tinospora cordifolia",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki",
+          "hi": "हरड़"
+        },
+        "latin": "Terminalia chebula",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bala",
+          "hi": "बला"
+        },
+        "latin": "Sida cordifolia",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Tamalaki",
+          "hi": "भूमि आंवला"
+        },
+        "latin": "Phyllanthus niruri",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": "vasaka",
+        "name": {
+          "en": "Vasaka",
+          "hi": "अडूसा"
+        },
+        "latin": "Adhatoda vasica",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Jivanti",
+          "hi": "जीवंती"
+        },
+        "latin": "Leptadenia reticulata",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Shati",
+          "hi": "शटी"
+        },
+        "latin": "Hedychium spicatum",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": "nagarmotha",
+        "name": {
+          "en": "Musta (nagarmotha)",
+          "hi": "नागरमोथा"
+        },
+        "latin": "Cyperus rotundus",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Pushkar root",
+          "hi": "पुष्करमूल"
+        },
+        "latin": "Inula racemosa",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kakanasika",
+          "hi": "काकनासा"
+        },
+        "latin": "Martynia annua",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Mudgaparni",
+          "hi": "मुद्गपर्णी"
+        },
+        "latin": "Phaseolus trilobus",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Mashaparni",
+          "hi": "माषपर्णी"
+        },
+        "latin": "Teramnus labialis",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Vidari (also used in place of Jivaka and Rishabhak)",
+          "hi": "विदारी कंद"
+        },
+        "latin": "Pueraria tuberosa",
+        "amount": "1.188 g"
+      },
+      {
+        "herb": "punarnava",
+        "name": {
+          "en": "Punarnava",
+          "hi": "पुनर्नवा"
+        },
+        "latin": "Boerhaavia diffusa",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Utpala (blue water lily)",
+          "hi": "नील कमल"
+        },
+        "latin": "Nymphaea stellata",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": "cardamom",
+        "name": {
+          "en": "Cardamom",
+          "hi": "इलायची"
+        },
+        "latin": "Elettaria cardamomum",
+        "amount": "0.496 g"
+      },
+      {
+        "herb": "cinnamon",
+        "name": {
+          "en": "Cinnamon (also used in place of Agaru)",
+          "hi": "दालचीनी"
+        },
+        "latin": "Cinnamomum zeylanicum",
+        "amount": "0.496 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sandalwood",
+          "hi": "चंदन"
+        },
+        "latin": "Santalum album",
+        "amount": "0.396 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Dioscorea (used in place of Riddhi and Vriddhi)",
+          "hi": "वाराही कंद"
+        },
+        "latin": "Dioscorea bulbifera",
+        "amount": "0.792 g"
+      },
+      {
+        "herb": "shatavari",
+        "name": {
+          "en": "Shatavari (used in place of Meda and Mahameda)",
+          "hi": "शतावरी"
+        },
+        "latin": "Asparagus racemosus",
+        "amount": "0.792 g"
+      },
+      {
+        "herb": "ashwagandha",
+        "name": {
+          "en": "Ashwagandha (used in place of Kakoli and Kshirakakoli)",
+          "hi": "अश्वगंधा"
+        },
+        "latin": "Withania somnifera",
+        "amount": "0.792 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bamboo manna (Vamsha)",
+          "hi": "वंशलोचन"
+        },
+        "latin": "Bambusa bambos",
+        "amount": "1.58 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Indian bay leaf",
+          "hi": "तेजपत्ता"
+        },
+        "latin": "Cinnamomum tamala",
+        "amount": "0.1 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Nagkesar",
+          "hi": "नागकेसर"
+        },
+        "latin": "Mesua ferrea",
+        "amount": "0.1 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Akarkara",
+          "hi": "अकरकरा"
+        },
+        "latin": "Anacyclus pyrethrum",
+        "amount": "0.126 g"
+      },
+      {
+        "herb": "clove",
+        "name": {
+          "en": "Clove",
+          "hi": "लौंग"
+        },
+        "latin": "Syzygium aromaticum",
+        "amount": "0.128 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Saffron",
+          "hi": "केसर"
+        },
+        "latin": "Crocus sativus",
+        "amount": "0.0075 g"
+      }
+    ],
+    "minerals": [
+      {
+        "name": {
+          "en": "Abhrak bhasma (mica)",
+          "hi": "अभ्रक भस्म"
+        },
+        "element": "mica",
+        "amount": "0.1 g"
+      },
+      {
+        "name": {
+          "en": "Mukta pishti (pearl)",
+          "hi": "मुक्ता पिष्टी (मोती)"
+        },
+        "element": "pearl",
+        "amount": "0.06 g"
+      }
+    ],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Dabur Chyawanprash (label amounts)",
+        "url": "https://www.1mg.com/otc/dabur-chyawanprash-3x-immunity-action-builds-strength-stamina-overall-health-otc1055637"
+      }
+    ]
+  },
+  "dabur_pudin_hara_pearls": {
+    "name": "Dabur Pudin Hara Pearls",
+    "maker": "Dabur",
+    "aliases": [
+      "pudin hara pearls",
+      "pudinhara pearls",
+      "pudin hara capsule"
+    ],
+    "form": "soft gelatin capsule",
+    "amount_basis": {
+      "en": "per soft gelatin capsule",
+      "hi": "हर सॉफ्ट जेलेटिन कैप्सूल में"
+    },
+    "ingredients": [
+      {
+        "herb": "peppermint",
+        "name": {
+          "en": "Peppermint oil",
+          "hi": "पेपरमिंट का तेल"
+        },
+        "latin": "Mentha piperita",
+        "amount": "0.174 ml"
+      },
+      {
+        "herb": "spearmint",
+        "name": {
+          "en": "Spearmint oil",
+          "hi": "स्पीयरमिंट का तेल"
+        },
+        "latin": "Mentha spicata",
+        "amount": "0.034 ml"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Dabur Pudin Hara Pearls",
+        "url": "https://www.1mg.com/otc/dabur-pudin-hara-pearls-otc255194"
+      }
+    ]
+  },
+  "dabur_pudina_hajmola": {
+    "name": "Dabur Pudina Hajmola",
+    "maker": "Dabur",
+    "aliases": [
+      "pudina hajmola",
+      "hajmola pudina"
+    ],
+    "form": "tablet",
+    "amount_basis": {
+      "en": "per 550 mg tablet",
+      "hi": "हर 550 mg की गोली में"
+    },
+    "ingredients": [
+      {
+        "herb": "spearmint",
+        "name": {
+          "en": "Spearmint leaf (Pudina)",
+          "hi": "पुदीना (स्पीयरमिंट) के पत्ते"
+        },
+        "latin": "Mentha spicata",
+        "amount": "18.58 mg"
+      },
+      {
+        "herb": "spearmint",
+        "name": {
+          "en": "Spearmint crystals (Pudina satva)",
+          "hi": "पुदीना सत"
+        },
+        "latin": "Mentha spicata",
+        "amount": "0.47 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Dried mango (Amra)",
+          "hi": "अमचूर"
+        },
+        "latin": "Mangifera indica",
+        "amount": "19.52 mg"
+      },
+      {
+        "herb": "cumin",
+        "name": {
+          "en": "Cumin",
+          "hi": "सफेद जीरा"
+        },
+        "latin": "Cuminum cyminum",
+        "amount": "3.9 mg"
+      },
+      {
+        "herb": "ginger",
+        "name": {
+          "en": "Dry ginger",
+          "hi": "सोंठ"
+        },
+        "latin": "Zingiber officinale",
+        "amount": "3.9 mg"
+      },
+      {
+        "herb": "long_pepper",
+        "name": {
+          "en": "Long pepper",
+          "hi": "पिप्पली"
+        },
+        "latin": "Piper longum",
+        "amount": "3.9 mg"
+      },
+      {
+        "herb": "black_pepper",
+        "name": {
+          "en": "Black pepper",
+          "hi": "काली मिर्च"
+        },
+        "latin": "Piper nigrum",
+        "amount": "6.98 mg"
+      },
+      {
+        "herb": "coriander",
+        "name": {
+          "en": "Coriander",
+          "hi": "धनिया"
+        },
+        "latin": "Coriandrum sativum",
+        "amount": "2.68 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sea salt",
+          "hi": "समुद्री नमक"
+        },
+        "amount": "11.27 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Black salt",
+          "hi": "काला नमक"
+        },
+        "amount": "40.53 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sugar",
+          "hi": "चीनी"
+        },
+        "amount": "379.49 mg"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Dabur Pudina Hajmola (550 mg tablet)",
+        "url": "https://www.1mg.com/otc/dabur-pudina-hajmola-supports-digestive-health-otc174078"
+      }
+    ]
+  },
+  "patanjali_giloy_ghanvati": {
+    "name": "Patanjali Giloy Ghanvati",
+    "maker": "Patanjali",
+    "aliases": [
+      "patanjali giloy",
+      "patanjali giloy ghan vati",
+      "patanjali giloy ghanvati"
+    ],
+    "form": "tablet",
+    "amount_basis": {
+      "en": "per 578 mg tablet",
+      "hi": "हर 578 mg की गोली में"
+    },
+    "ingredients": [
+      {
+        "herb": "giloy",
+        "name": {
+          "en": "Giloy stem powder",
+          "hi": "गिलोय के तने का चूर्ण"
+        },
+        "latin": "Tinospora cordifolia",
+        "amount": "500 mg"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Patanjali Giloy Ghanvati",
+        "url": "https://www.1mg.com/otc/patanjali-ayurveda-giloy-ghanvati-for-debility-fever-skin-urinary-disorders-otc324816"
+      }
+    ]
+  },
+  "patanjali_ashvashila": {
+    "name": "Patanjali Ashvashila Capsule",
+    "maker": "Patanjali",
+    "aliases": [
+      "ashvashila",
+      "ashwashila",
+      "patanjali ashvashila"
+    ],
+    "form": "capsule",
+    "amount_basis": {
+      "en": "per capsule",
+      "hi": "हर कैप्सूल में"
+    },
+    "ingredients": [
+      {
+        "herb": "ashwagandha",
+        "name": {
+          "en": "Ashwagandha root extract",
+          "hi": "अश्वगंधा की जड़ का अर्क"
+        },
+        "latin": "Withania somnifera",
+        "amount": "200 mg"
+      }
+    ],
+    "minerals": [
+      {
+        "name": {
+          "en": "Shilajit dry extract",
+          "hi": "शिलाजीत का सूखा अर्क"
+        },
+        "element": "mineral exudate",
+        "amount": "200 mg"
+      }
+    ],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Patanjali Ashvashila Capsule",
+        "url": "https://www.1mg.com/otc/patanjali-ayurveda-ashvashila-capsule-otc324812"
+      }
+    ]
+  },
+  "patanjali_madhunashini_extra_power": {
+    "name": "Patanjali Divya Madhunashini Vati Extra Power",
+    "maker": "Patanjali",
+    "aliases": [
+      "madhunashini vati",
+      "madhunashini vati extra power",
+      "divya madhunashini vati extra power"
+    ],
+    "form": "tablet",
+    "amount_basis": {
+      "en": "per 500 mg tablet (quantities it is prepared from)",
+      "hi": "हर 500 mg की गोली के लिए (गोली बनाने में ली गई मात्रा)"
+    },
+    "ingredients": [
+      {
+        "herb": "giloy",
+        "name": {
+          "en": "Guduchi (giloy)",
+          "hi": "गिलोय"
+        },
+        "latin": "Tinospora cordifolia",
+        "amount": "146.22 mg"
+      },
+      {
+        "herb": "bitter_melon",
+        "name": {
+          "en": "Bitter gourd (karela)",
+          "hi": "करेला"
+        },
+        "latin": "Momordica charantia",
+        "amount": "36.55 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Bael leaf",
+          "hi": "बेल के पत्ते"
+        },
+        "latin": "Aegle marmelos",
+        "amount": "14.62 mg"
+      },
+      {
+        "herb": "gymnema",
+        "name": {
+          "en": "Gymnema (gudmar)",
+          "hi": "गुड़मार"
+        },
+        "latin": "Gymnema sylvestre",
+        "amount": "14.62 mg"
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Small haritaki",
+          "hi": "छोटी हरड़"
+        },
+        "latin": "Terminalia chebula",
+        "amount": "14.62 mg"
+      },
+      {
+        "herb": "gokshura",
+        "name": {
+          "en": "Gokshura",
+          "hi": "गोखरू"
+        },
+        "latin": "Tribulus terrestris",
+        "amount": "14.62 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Banyan aerial root",
+          "hi": "वट जटा (बरगद की जटा)"
+        },
+        "latin": "Ficus benghalensis",
+        "amount": "14.62 mg"
+      },
+      {
+        "herb": "turmeric",
+        "name": {
+          "en": "Turmeric",
+          "hi": "हल्दी"
+        },
+        "latin": "Curcuma longa",
+        "amount": "14.62 mg"
+      },
+      {
+        "herb": "fenugreek",
+        "name": {
+          "en": "Fenugreek seed",
+          "hi": "मेथी"
+        },
+        "latin": "Trigonella foenum-graecum",
+        "amount": "73.17 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kuda bark",
+          "hi": "कुड़ा की छाल"
+        },
+        "latin": "Holarrhena antidysenterica",
+        "amount": "36.55 mg"
+      },
+      {
+        "herb": "neem",
+        "name": {
+          "en": "Neem leaf",
+          "hi": "नीम के पत्ते"
+        },
+        "latin": "Azadirachta indica",
+        "amount": "73.17 mg"
+      },
+      {
+        "herb": "ashwagandha",
+        "name": {
+          "en": "Ashwagandha",
+          "hi": "अश्वगंधा"
+        },
+        "latin": "Withania somnifera",
+        "amount": "14.62 mg"
+      },
+      {
+        "herb": "bibhitaki",
+        "name": {
+          "en": "Bibhitaki",
+          "hi": "बहेड़ा"
+        },
+        "latin": "Terminalia bellirica",
+        "amount": "14.62 mg"
+      },
+      {
+        "herb": "kalmegh",
+        "name": {
+          "en": "Kalmegh",
+          "hi": "कालमेघ"
+        },
+        "latin": "Andrographis paniculata",
+        "amount": "73.17 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Zedoary (Kachur)",
+          "hi": "कचूर"
+        },
+        "latin": "Curcuma zedoaria",
+        "amount": "14.62 mg"
+      },
+      {
+        "herb": "neem",
+        "name": {
+          "en": "Neem bark",
+          "hi": "नीम की छाल"
+        },
+        "latin": "Azadirachta indica",
+        "amount": "73.17 mg"
+      },
+      {
+        "herb": "amla",
+        "name": {
+          "en": "Amla",
+          "hi": "आंवला"
+        },
+        "latin": "Emblica officinalis",
+        "amount": "14.62 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Jamun seed",
+          "hi": "जामुन की गुठली"
+        },
+        "latin": "Syzygium cumini",
+        "amount": "17.48 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Kali jeeri",
+          "hi": "काली जीरी"
+        },
+        "latin": "Centratherum anthelminticum",
+        "amount": "8.74 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Chirata",
+          "hi": "चिरायता"
+        },
+        "latin": "Swertia chirata",
+        "amount": "8.74 mg"
+      },
+      {
+        "herb": "kutki",
+        "name": {
+          "en": "Kutki",
+          "hi": "कुटकी"
+        },
+        "latin": "Picrorhiza kurroa",
+        "amount": "13.11 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Babul fruit",
+          "hi": "बबूल की फली"
+        },
+        "latin": "Acacia arabica",
+        "amount": "4.38 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Purified nux vomica (kuchla), a poisonous seed",
+          "hi": "शुद्ध कुचला (एक ज़हरीला बीज)"
+        },
+        "latin": "Strychnos nux-vomica",
+        "amount": "4.38 mg"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Atis",
+          "hi": "अतीस"
+        },
+        "latin": "Aconitum heterophyllum",
+        "amount": "0.43 mg"
+      }
+    ],
+    "minerals": [
+      {
+        "name": {
+          "en": "Shilajit, purified",
+          "hi": "शुद्ध शिलाजीत"
+        },
+        "element": "mineral exudate",
+        "amount": "57.91 mg"
+      },
+      {
+        "name": {
+          "en": "Praval pishti (coral)",
+          "hi": "प्रवाल पिष्टी (मूंगा)"
+        },
+        "element": "coral",
+        "amount": "0.88 mg"
+      },
+      {
+        "name": {
+          "en": "Vang bhasma (tin)",
+          "hi": "वंग भस्म (टिन)"
+        },
+        "element": "tin",
+        "amount": "1.75 mg"
+      },
+      {
+        "name": {
+          "en": "Lauh bhasma (iron)",
+          "hi": "लौह भस्म"
+        },
+        "element": "iron",
+        "amount": "1.75 mg"
+      }
+    ],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-27",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Patanjali Divya Madhunashini Vati Extra Power (500 mg tablet)",
+        "url": "https://www.1mg.com/otc/patanjali-divya-madhunashini-vati-extra-power-otc652388"
+      }
+    ]
+  }
+}

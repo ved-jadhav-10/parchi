@@ -1,0 +1,1878 @@
+{
+  "liquorice": {
+    "name": {
+      "en": "Liquorice (mulethi)",
+      "hi": "मुलेठी"
+    },
+    "latin": "Glycyrrhiza glabra",
+    "part_used": {
+      "en": "Root",
+      "hi": "जड़"
+    },
+    "aliases": [
+      "liquorice",
+      "licorice",
+      "mulethi",
+      "mulaithi",
+      "yashtimadhu",
+      "jethimadh",
+      "मुलेठी",
+      "मुलहठी",
+      "यष्टिमधु"
+    ],
+    "compounds": [
+      {
+        "name": "Glycyrrhizic acid",
+        "formula": "C42H62O16",
+        "cid": 14982,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/39757620/"
+      },
+      {
+        "name": "Liquiritin",
+        "formula": "C21H22O9",
+        "cid": 503737,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41177239/"
+      },
+      {
+        "name": "Isoliquiritigenin",
+        "formula": "C15H12O4",
+        "cid": 638278,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41177239/"
+      },
+      {
+        "name": "Glabridin",
+        "formula": "C20H20O4",
+        "cid": 124052,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/39757620/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 39757620 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39757620/"
+      },
+      {
+        "label": "PubMed 41177239 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41177239/"
+      }
+    ]
+  },
+  "guggul": {
+    "name": {
+      "en": "Guggul",
+      "hi": "गुग्गुल"
+    },
+    "latin": "Commiphora wightii",
+    "part_used": {
+      "en": "Gum resin",
+      "hi": "गोंद-राल"
+    },
+    "aliases": [
+      "guggul",
+      "guggulu",
+      "gugul",
+      "guggal",
+      "Commiphora mukul",
+      "गुग्गुल",
+      "गुग्गुलु"
+    ],
+    "compounds": [
+      {
+        "name": "E-Guggulsterone",
+        "formula": "C21H28O2",
+        "cid": 6439929,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/37301302/"
+      },
+      {
+        "name": "Z-Guggulsterone",
+        "formula": "C21H28O2",
+        "cid": 6450278,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/37301302/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 37301302 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37301302/"
+      }
+    ]
+  },
+  "black_pepper": {
+    "name": {
+      "en": "Black pepper",
+      "hi": "काली मिर्च"
+    },
+    "latin": "Piper nigrum",
+    "part_used": {
+      "en": "Fruit",
+      "hi": "फल"
+    },
+    "aliases": [
+      "black pepper",
+      "kali mirch",
+      "kalimirch",
+      "marich",
+      "maricha",
+      "काली मिर्च",
+      "मरिच"
+    ],
+    "compounds": [
+      {
+        "name": "Piperine",
+        "formula": "C17H19NO3",
+        "cid": 638024,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/38850607/"
+      },
+      {
+        "name": "beta-Caryophyllene",
+        "formula": "C15H24",
+        "cid": 5281515,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/36903904/"
+      },
+      {
+        "name": "Limonene",
+        "formula": "C10H16",
+        "cid": 22311,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/36903904/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 38850607 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38850607/"
+      },
+      {
+        "label": "PubMed 36903904 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36903904/"
+      }
+    ]
+  },
+  "long_pepper": {
+    "name": {
+      "en": "Long pepper (pippali)",
+      "hi": "पिप्पली"
+    },
+    "latin": "Piper longum",
+    "part_used": {
+      "en": "Fruit",
+      "hi": "फल"
+    },
+    "aliases": [
+      "long pepper",
+      "pippali",
+      "pipli",
+      "pipal fruit",
+      "पिप्पली",
+      "पीपली"
+    ],
+    "compounds": [
+      {
+        "name": "Piperine",
+        "formula": "C17H19NO3",
+        "cid": 638024,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41710585/"
+      },
+      {
+        "name": "Piperlongumine",
+        "formula": "C17H19NO5",
+        "cid": 637858,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41710585/"
+      },
+      {
+        "name": "Piperlonguminine",
+        "formula": "C16H19NO3",
+        "cid": 5320621,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41710585/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 41710585 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41710585/"
+      }
+    ]
+  },
+  "bitter_melon": {
+    "name": {
+      "en": "Bitter gourd (karela)",
+      "hi": "करेला"
+    },
+    "latin": "Momordica charantia",
+    "aliases": [
+      "bitter gourd",
+      "bitter melon",
+      "karela",
+      "करेला"
+    ],
+    "compounds": [
+      {
+        "name": "Vicine",
+        "formula": "C10H16N4O7",
+        "cid": 135413566,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/16910221/"
+      },
+      {
+        "name": "Momordicine I",
+        "formula": "C30H48O4",
+        "cid": 101293615,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/39408847/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PubMed 16910221 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16910221/"
+      },
+      {
+        "label": "PubMed 39408847 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39408847/"
+      }
+    ]
+  },
+  "gymnema": {
+    "name": {
+      "en": "Gymnema (gudmar)",
+      "hi": "गुड़मार"
+    },
+    "latin": "Gymnema sylvestre",
+    "aliases": [
+      "gymnema",
+      "gudmar",
+      "gurmar",
+      "meshashringi",
+      "मेषश्रृंगी",
+      "गुड़मार"
+    ],
+    "compounds": [
+      {
+        "name": "Gymnemic acids",
+        "formula": null,
+        "cid": null,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/43107112/"
+      },
+      {
+        "name": "Gurmarin (a peptide)",
+        "formula": null,
+        "cid": null,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/43107112/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PubMed 43107112 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43107112/"
+      }
+    ]
+  },
+  "fenugreek": {
+    "name": {
+      "en": "Fenugreek (methi)",
+      "hi": "मेथी"
+    },
+    "latin": "Trigonella foenum-graecum",
+    "part_used": {
+      "en": "Seed",
+      "hi": "बीज"
+    },
+    "aliases": [
+      "fenugreek",
+      "methi",
+      "methidana",
+      "methi dana",
+      "मेथी",
+      "मेथी दाना"
+    ],
+    "compounds": [
+      {
+        "name": "Trigonelline",
+        "formula": "C7H7NO2",
+        "cid": 5570,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40918167/"
+      },
+      {
+        "name": "Diosgenin",
+        "formula": "C27H42O3",
+        "cid": 99474,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40918167/"
+      },
+      {
+        "name": "4-Hydroxyisoleucine",
+        "formula": "C6H13NO3",
+        "cid": 2773624,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40918167/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PubMed 40918167 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40918167/"
+      }
+    ]
+  },
+  "ashwagandha": {
+    "name": {
+      "en": "Ashwagandha",
+      "hi": "अश्वगंधा"
+    },
+    "latin": "Withania somnifera",
+    "part_used": {
+      "en": "Root",
+      "hi": "जड़"
+    },
+    "aliases": [
+      "ashwagandha",
+      "ashvagandha",
+      "aswagandha",
+      "asgandh",
+      "withania",
+      "winter cherry",
+      "अश्वगंधा",
+      "असगंध"
+    ],
+    "compounds": [
+      {
+        "name": "Withaferin A",
+        "formula": "C28H38O6",
+        "cid": 265237,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35039702/"
+      },
+      {
+        "name": "Withanolide A",
+        "formula": "C28H38O6",
+        "cid": 11294368,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35039702/"
+      },
+      {
+        "name": "Withanolide D",
+        "formula": "C28H38O6",
+        "cid": 161671,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35039702/"
+      },
+      {
+        "name": "Withanone",
+        "formula": "C28H38O6",
+        "cid": 21679027,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35039702/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 35039702 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35039702/"
+      }
+    ]
+  },
+  "giloy": {
+    "name": {
+      "en": "Giloy (guduchi)",
+      "hi": "गिलोय"
+    },
+    "latin": "Tinospora cordifolia",
+    "part_used": {
+      "en": "Stem",
+      "hi": "तना"
+    },
+    "aliases": [
+      "giloy",
+      "giloe",
+      "guduchi",
+      "gudoochi",
+      "amrita",
+      "tinospora",
+      "गिलोय",
+      "गुडूची"
+    ],
+    "compounds": [
+      {
+        "name": "Magnoflorine",
+        "formula": "C20H24NO4+",
+        "cid": 73337,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/31976836/"
+      },
+      {
+        "name": "Berberine",
+        "formula": "C20H18NO4+",
+        "cid": 2353,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/31976836/"
+      },
+      {
+        "name": "Cordifolioside A",
+        "formula": "C22H32O13",
+        "cid": 75111036,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/31976836/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 31976836 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31976836/"
+      }
+    ]
+  },
+  "turmeric": {
+    "name": {
+      "en": "Turmeric (haldi)",
+      "hi": "हल्दी"
+    },
+    "latin": "Curcuma longa",
+    "part_used": {
+      "en": "Rhizome",
+      "hi": "प्रकंद (गांठ)"
+    },
+    "aliases": [
+      "turmeric",
+      "haldi",
+      "haridra",
+      "curcuma",
+      "हल्दी",
+      "हरिद्रा"
+    ],
+    "compounds": [
+      {
+        "name": "Curcumin",
+        "formula": "C21H20O6",
+        "cid": 969516,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/37287298/"
+      },
+      {
+        "name": "Demethoxycurcumin",
+        "formula": "C20H18O5",
+        "cid": 5469424,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/37287298/"
+      },
+      {
+        "name": "Bisdemethoxycurcumin",
+        "formula": "C19H16O4",
+        "cid": 5315472,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/37287298/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 37287298 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37287298/"
+      }
+    ]
+  },
+  "garlic": {
+    "name": {
+      "en": "Garlic (lahsun)",
+      "hi": "लहसुन"
+    },
+    "latin": "Allium sativum",
+    "aliases": [
+      "garlic",
+      "lahsun",
+      "lehsun",
+      "lasun",
+      "lasuna",
+      "लहसुन"
+    ],
+    "compounds": [
+      {
+        "name": "Allicin",
+        "formula": "C6H10OS2",
+        "cid": 65036,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/31284512/"
+      },
+      {
+        "name": "Alliin",
+        "formula": "C6H11NO3S",
+        "cid": 9576089,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/31284512/"
+      },
+      {
+        "name": "Ajoene",
+        "formula": "C9H14OS3",
+        "cid": 5386591,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/31284512/"
+      },
+      {
+        "name": "Diallyl disulfide",
+        "formula": "C6H10S2",
+        "cid": 16590,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/31284512/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PubMed 31284512 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31284512/"
+      }
+    ]
+  },
+  "ginger": {
+    "name": {
+      "en": "Ginger (adrak, sonth)",
+      "hi": "अदरक (सोंठ)"
+    },
+    "latin": "Zingiber officinale",
+    "part_used": {
+      "en": "Rhizome",
+      "hi": "प्रकंद (गांठ)"
+    },
+    "aliases": [
+      "ginger",
+      "adrak",
+      "sonth",
+      "saunth",
+      "sunthi",
+      "shunthi",
+      "अदरक",
+      "सोंठ",
+      "शुंठी"
+    ],
+    "compounds": [
+      {
+        "name": "6-Gingerol",
+        "formula": "C17H26O4",
+        "cid": 442793,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/38903613/"
+      },
+      {
+        "name": "6-Shogaol",
+        "formula": "C17H24O3",
+        "cid": 5281794,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/38903613/"
+      },
+      {
+        "name": "Zingerone",
+        "formula": "C11H14O3",
+        "cid": 31211,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/38903613/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 38903613 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38903613/"
+      }
+    ]
+  },
+  "tulsi": {
+    "name": {
+      "en": "Tulsi (holy basil)",
+      "hi": "तुलसी"
+    },
+    "latin": "Ocimum tenuiflorum",
+    "aliases": [
+      "tulsi",
+      "tulasi",
+      "holy basil",
+      "Ocimum sanctum",
+      "तुलसी"
+    ],
+    "compounds": [
+      {
+        "name": "Eugenol",
+        "formula": "C10H12O2",
+        "cid": 3314,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/24266685/"
+      },
+      {
+        "name": "Ursolic acid",
+        "formula": "C30H48O3",
+        "cid": 64945,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/24266685/"
+      },
+      {
+        "name": "Rosmarinic acid",
+        "formula": "C18H16O8",
+        "cid": 5281792,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/24266685/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PubMed 24266685 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24266685/"
+      }
+    ]
+  },
+  "neem": {
+    "name": {
+      "en": "Neem",
+      "hi": "नीम"
+    },
+    "latin": "Azadirachta indica",
+    "aliases": [
+      "neem",
+      "nimba",
+      "azadirachta",
+      "नीम"
+    ],
+    "compounds": [
+      {
+        "name": "Azadirachtin",
+        "formula": "C35H44O16",
+        "cid": 5281303,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32126583/"
+      },
+      {
+        "name": "Nimbin",
+        "formula": "C30H36O9",
+        "cid": 108058,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32126583/"
+      },
+      {
+        "name": "Nimbolide",
+        "formula": "C27H30O7",
+        "cid": 12313376,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32126583/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 32126583 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32126583/"
+      }
+    ]
+  },
+  "amla": {
+    "name": {
+      "en": "Amla (Indian gooseberry)",
+      "hi": "आंवला"
+    },
+    "latin": "Phyllanthus emblica",
+    "part_used": {
+      "en": "Fruit",
+      "hi": "फल"
+    },
+    "aliases": [
+      "amla",
+      "amalaki",
+      "aonla",
+      "indian gooseberry",
+      "Emblica officinalis",
+      "आंवला",
+      "आमलकी"
+    ],
+    "compounds": [
+      {
+        "name": "Vitamin C (ascorbic acid)",
+        "formula": "C6H8O6",
+        "cid": 54670067,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/33489680/"
+      },
+      {
+        "name": "Gallic acid",
+        "formula": "C7H6O5",
+        "cid": 370,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/33489680/"
+      },
+      {
+        "name": "Emblicanin A",
+        "formula": "C34H22O22",
+        "cid": 119058016,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/33489680/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 33489680 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33489680/"
+      }
+    ]
+  },
+  "haritaki": {
+    "name": {
+      "en": "Haritaki (harad)",
+      "hi": "हरड़"
+    },
+    "latin": "Terminalia chebula",
+    "part_used": {
+      "en": "Fruit",
+      "hi": "फल"
+    },
+    "aliases": [
+      "haritaki",
+      "harad",
+      "harar",
+      "chebulic myrobalan",
+      "हरड़",
+      "हरीतकी"
+    ],
+    "compounds": [
+      {
+        "name": "Chebulagic acid",
+        "formula": "C41H30O27",
+        "cid": 442674,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42344799/"
+      },
+      {
+        "name": "Chebulinic acid",
+        "formula": "C41H32O27",
+        "cid": 99937814,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42344799/"
+      },
+      {
+        "name": "Gallic acid",
+        "formula": "C7H6O5",
+        "cid": 370,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42344799/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 42344799 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42344799/"
+      }
+    ]
+  },
+  "bibhitaki": {
+    "name": {
+      "en": "Bibhitaki (baheda)",
+      "hi": "बहेड़ा"
+    },
+    "latin": "Terminalia bellirica",
+    "part_used": {
+      "en": "Fruit",
+      "hi": "फल"
+    },
+    "aliases": [
+      "bibhitaki",
+      "bibhitaka",
+      "baheda",
+      "bahera",
+      "Terminalia bellerica",
+      "बहेड़ा",
+      "विभीतकी"
+    ],
+    "compounds": [
+      {
+        "name": "Gallic acid",
+        "formula": "C7H6O5",
+        "cid": 370,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32781393/"
+      },
+      {
+        "name": "Ellagic acid",
+        "formula": "C14H6O8",
+        "cid": 5281855,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32781393/"
+      },
+      {
+        "name": "Chebulagic acid",
+        "formula": "C41H30O27",
+        "cid": 442674,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32781393/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 32781393 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32781393/"
+      }
+    ]
+  },
+  "shatavari": {
+    "name": {
+      "en": "Shatavari",
+      "hi": "शतावरी"
+    },
+    "latin": "Asparagus racemosus",
+    "part_used": {
+      "en": "Root",
+      "hi": "जड़"
+    },
+    "aliases": [
+      "shatavari",
+      "satavar",
+      "shatavar",
+      "शतावरी",
+      "सतावर"
+    ],
+    "compounds": [
+      {
+        "name": "Sarsasapogenin",
+        "formula": "C27H44O3",
+        "cid": 92095,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/30000872/"
+      },
+      {
+        "name": "Shatavarins",
+        "formula": null,
+        "cid": null,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/30000872/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 30000872 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30000872/"
+      }
+    ]
+  },
+  "bacopa": {
+    "name": {
+      "en": "Bacopa (water hyssop)",
+      "hi": "जल ब्राह्मी (बाकोपा)"
+    },
+    "latin": "Bacopa monnieri",
+    "aliases": [
+      "bacopa",
+      "Bacopa monnieri",
+      "jal brahmi",
+      "जल ब्राह्मी"
+    ],
+    "compounds": [
+      {
+        "name": "Bacoside A",
+        "formula": null,
+        "cid": null,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35043757/"
+      },
+      {
+        "name": "Bacopaside I",
+        "formula": "C46H74O20S",
+        "cid": 21599442,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35043757/"
+      },
+      {
+        "name": "Betulinic acid",
+        "formula": "C30H48O3",
+        "cid": 64971,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35043757/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 35043757 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35043757/"
+      }
+    ]
+  },
+  "gotu_kola": {
+    "name": {
+      "en": "Gotu kola (mandukaparni)",
+      "hi": "मंडूकपर्णी"
+    },
+    "latin": "Centella asiatica",
+    "aliases": [
+      "gotu kola",
+      "mandukaparni",
+      "mandukparni",
+      "centella",
+      "मंडूकपर्णी"
+    ],
+    "compounds": [
+      {
+        "name": "Asiaticoside",
+        "formula": "C48H78O19",
+        "cid": 11954171,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42280293/"
+      },
+      {
+        "name": "Madecassoside",
+        "formula": "C48H78O20",
+        "cid": 24825675,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42280293/"
+      },
+      {
+        "name": "Asiatic acid",
+        "formula": "C30H48O5",
+        "cid": 119034,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42280293/"
+      },
+      {
+        "name": "Madecassic acid",
+        "formula": "C30H48O6",
+        "cid": 73412,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42280293/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 42280293 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42280293/"
+      }
+    ]
+  },
+  "shankhpushpi": {
+    "name": {
+      "en": "Shankhpushpi (Convolvulus)",
+      "hi": "शंखपुष्पी (कॉनवॉल्वुलस)"
+    },
+    "latin": "Convolvulus pluricaulis",
+    "aliases": [
+      "Convolvulus pluricaulis",
+      "Convolvulus prostratus"
+    ],
+    "compounds": [
+      {
+        "name": "Scopoletin",
+        "formula": "C10H8O4",
+        "cid": 5280460,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32194410/"
+      },
+      {
+        "name": "Kaempferol",
+        "formula": "C15H10O6",
+        "cid": 5280863,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32194410/"
+      },
+      {
+        "name": "Convolamine",
+        "formula": "C17H23NO4",
+        "cid": 420422,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32194410/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 32194410 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32194410/"
+      }
+    ]
+  },
+  "arjuna": {
+    "name": {
+      "en": "Arjuna",
+      "hi": "अर्जुन"
+    },
+    "latin": "Terminalia arjuna",
+    "part_used": {
+      "en": "Stem bark",
+      "hi": "तने की छाल"
+    },
+    "aliases": [
+      "arjuna",
+      "arjun",
+      "arjun chhal",
+      "partha",
+      "अर्जुन",
+      "अर्जुन छाल"
+    ],
+    "compounds": [
+      {
+        "name": "Arjunic acid",
+        "formula": "C30H48O5",
+        "cid": 15385516,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40227097/"
+      },
+      {
+        "name": "Arjunolic acid",
+        "formula": "C30H48O5",
+        "cid": 73641,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40227097/"
+      },
+      {
+        "name": "Arjunetin",
+        "formula": "C36H58O10",
+        "cid": 21152828,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40227097/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 40227097 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40227097/"
+      }
+    ]
+  },
+  "senna": {
+    "name": {
+      "en": "Senna (sanay)",
+      "hi": "सनाय"
+    },
+    "latin": "Senna alexandrina",
+    "aliases": [
+      "senna",
+      "sanay",
+      "sonamukhi",
+      "Cassia angustifolia",
+      "सनाय"
+    ],
+    "compounds": [
+      {
+        "name": "Sennoside A",
+        "formula": "C42H38O20",
+        "cid": 73111,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35011528/"
+      },
+      {
+        "name": "Sennoside B",
+        "formula": "C42H38O20",
+        "cid": 91440,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35011528/"
+      },
+      {
+        "name": "Aloe-emodin",
+        "formula": "C15H10O5",
+        "cid": 10207,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35011528/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PubMed 35011528 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35011528/"
+      }
+    ]
+  },
+  "isabgol": {
+    "name": {
+      "en": "Isabgol (psyllium husk)",
+      "hi": "इसबगोल"
+    },
+    "latin": "Plantago ovata",
+    "aliases": [
+      "isabgol",
+      "isapgol",
+      "ispaghula",
+      "psyllium",
+      "इसबगोल"
+    ],
+    "compounds": [
+      {
+        "name": "Arabinoxylan",
+        "formula": null,
+        "cid": null,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/34294330/"
+      },
+      {
+        "name": "Mucilage",
+        "formula": null,
+        "cid": null,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/34294330/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PubMed 34294330 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34294330/"
+      }
+    ]
+  },
+  "aloe_vera": {
+    "name": {
+      "en": "Aloe vera",
+      "hi": "एलोवेरा (घृतकुमारी)"
+    },
+    "latin": "Aloe vera",
+    "aliases": [
+      "aloe vera",
+      "aloevera",
+      "ghritkumari",
+      "gwarpatha",
+      "kumari",
+      "Aloe barbadensis",
+      "एलोवेरा",
+      "घृतकुमारी"
+    ],
+    "compounds": [
+      {
+        "name": "Aloin",
+        "formula": "C21H22O9",
+        "cid": 9866696,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42356420/"
+      },
+      {
+        "name": "Aloe-emodin",
+        "formula": "C15H10O5",
+        "cid": 10207,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42356420/"
+      },
+      {
+        "name": "Acemannan",
+        "formula": null,
+        "cid": null,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42356420/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PubMed 42356420 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42356420/"
+      }
+    ]
+  },
+  "cumin": {
+    "name": {
+      "en": "Cumin (jeera)",
+      "hi": "जीरा"
+    },
+    "latin": "Cuminum cyminum",
+    "part_used": {
+      "en": "Fruit",
+      "hi": "फल"
+    },
+    "aliases": [
+      "cumin",
+      "jeera",
+      "jiraka",
+      "sveta jiraka",
+      "जीरा",
+      "सफेद जीरा"
+    ],
+    "compounds": [
+      {
+        "name": "Cuminaldehyde",
+        "formula": "C10H12O",
+        "cid": 326,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/43176676/"
+      },
+      {
+        "name": "gamma-Terpinene",
+        "formula": "C10H16",
+        "cid": 7461,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41880486/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 43176676 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43176676/"
+      },
+      {
+        "label": "PubMed 41880486 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41880486/"
+      }
+    ]
+  },
+  "coriander": {
+    "name": {
+      "en": "Coriander (dhania)",
+      "hi": "धनिया"
+    },
+    "latin": "Coriandrum sativum",
+    "part_used": {
+      "en": "Fruit",
+      "hi": "फल"
+    },
+    "aliases": [
+      "coriander",
+      "dhania",
+      "dhaniya",
+      "dhanyaka",
+      "धनिया"
+    ],
+    "compounds": [
+      {
+        "name": "Linalool",
+        "formula": "C10H18O",
+        "cid": 6549,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/39719783/"
+      },
+      {
+        "name": "Geraniol",
+        "formula": "C10H18O",
+        "cid": 637566,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/39719783/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 39719783 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39719783/"
+      }
+    ]
+  },
+  "ajwain": {
+    "name": {
+      "en": "Ajwain (carom seed)",
+      "hi": "अजवाइन"
+    },
+    "latin": "Trachyspermum ammi",
+    "aliases": [
+      "ajwain",
+      "ajowan",
+      "carom seed",
+      "yavani",
+      "अजवाइन"
+    ],
+    "compounds": [
+      {
+        "name": "Thymol",
+        "formula": "C10H14O",
+        "cid": 6989,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/22654405/"
+      },
+      {
+        "name": "gamma-Terpinene",
+        "formula": "C10H16",
+        "cid": 7461,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/22654405/"
+      },
+      {
+        "name": "p-Cymene",
+        "formula": "C10H14",
+        "cid": 7463,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/22654405/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PubMed 22654405 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22654405/"
+      }
+    ]
+  },
+  "fennel": {
+    "name": {
+      "en": "Fennel (saunf)",
+      "hi": "सौंफ"
+    },
+    "latin": "Foeniculum vulgare",
+    "aliases": [
+      "fennel",
+      "saunf",
+      "sonf",
+      "सौंफ"
+    ],
+    "compounds": [
+      {
+        "name": "trans-Anethole",
+        "formula": "C10H12O",
+        "cid": 637563,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41057429/"
+      },
+      {
+        "name": "Estragole",
+        "formula": "C10H12O",
+        "cid": 8815,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41057429/"
+      },
+      {
+        "name": "Fenchone",
+        "formula": "C10H16O",
+        "cid": 14525,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41057429/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PubMed 41057429 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41057429/"
+      }
+    ]
+  },
+  "cinnamon": {
+    "name": {
+      "en": "Cinnamon (dalchini)",
+      "hi": "दालचीनी"
+    },
+    "latin": "Cinnamomum zeylanicum",
+    "part_used": {
+      "en": "Stem bark",
+      "hi": "तने की छाल"
+    },
+    "aliases": [
+      "cinnamon",
+      "dalchini",
+      "Cinnamomum verum",
+      "दालचीनी"
+    ],
+    "compounds": [
+      {
+        "name": "Cinnamaldehyde",
+        "formula": "C9H8O",
+        "cid": 637511,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32357577/"
+      },
+      {
+        "name": "Eugenol",
+        "formula": "C10H12O2",
+        "cid": 3314,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32357577/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 32357577 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32357577/"
+      }
+    ]
+  },
+  "cardamom": {
+    "name": {
+      "en": "Cardamom (elaichi)",
+      "hi": "इलायची"
+    },
+    "latin": "Elettaria cardamomum",
+    "part_used": {
+      "en": "Seed",
+      "hi": "बीज"
+    },
+    "aliases": [
+      "cardamom",
+      "elaichi",
+      "ela",
+      "sukshma ela",
+      "choti elaichi",
+      "इलायची",
+      "छोटी इलायची"
+    ],
+    "compounds": [
+      {
+        "name": "1,8-Cineole",
+        "formula": "C10H18O",
+        "cid": 2758,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/37836202/"
+      },
+      {
+        "name": "alpha-Terpinyl acetate",
+        "formula": "C12H20O2",
+        "cid": 111037,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/37836202/"
+      },
+      {
+        "name": "Linalool",
+        "formula": "C10H18O",
+        "cid": 6549,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/37836202/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 37836202 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37836202/"
+      }
+    ]
+  },
+  "clove": {
+    "name": {
+      "en": "Clove (laung)",
+      "hi": "लौंग"
+    },
+    "latin": "Syzygium aromaticum",
+    "part_used": {
+      "en": "Flower bud",
+      "hi": "फूल की कली"
+    },
+    "aliases": [
+      "clove",
+      "laung",
+      "lavang",
+      "lavanga",
+      "लौंग"
+    ],
+    "compounds": [
+      {
+        "name": "Eugenol",
+        "formula": "C10H12O2",
+        "cid": 3314,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/34770801/"
+      },
+      {
+        "name": "beta-Caryophyllene",
+        "formula": "C15H24",
+        "cid": 5281515,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/34770801/"
+      },
+      {
+        "name": "Eugenyl acetate",
+        "formula": "C12H14O3",
+        "cid": 7136,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/34770801/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 34770801 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34770801/"
+      }
+    ]
+  },
+  "kalmegh": {
+    "name": {
+      "en": "Kalmegh",
+      "hi": "कालमेघ"
+    },
+    "latin": "Andrographis paniculata",
+    "aliases": [
+      "kalmegh",
+      "kalmegha",
+      "andrographis",
+      "कालमेघ"
+    ],
+    "compounds": [
+      {
+        "name": "Andrographolide",
+        "formula": "C20H30O5",
+        "cid": 5318517,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/36234698/"
+      },
+      {
+        "name": "Neoandrographolide",
+        "formula": "C26H40O8",
+        "cid": 9848024,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/36234698/"
+      },
+      {
+        "name": "14-Deoxyandrographolide",
+        "formula": "C20H30O4",
+        "cid": 11624161,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/36234698/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PubMed 36234698 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36234698/"
+      }
+    ]
+  },
+  "punarnava": {
+    "name": {
+      "en": "Punarnava",
+      "hi": "पुनर्नवा"
+    },
+    "latin": "Boerhavia diffusa",
+    "part_used": {
+      "en": "Root",
+      "hi": "जड़"
+    },
+    "aliases": [
+      "punarnava",
+      "Boerhaavia diffusa",
+      "पुनर्नवा"
+    ],
+    "compounds": [
+      {
+        "name": "Boeravinone B",
+        "formula": "C17H12O6",
+        "cid": 14018348,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35567159/"
+      },
+      {
+        "name": "Eupalitin",
+        "formula": "C17H14O7",
+        "cid": 5748611,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35567159/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 35567159 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35567159/"
+      }
+    ]
+  },
+  "gokshura": {
+    "name": {
+      "en": "Gokshura (gokhru)",
+      "hi": "गोखरू"
+    },
+    "latin": "Tribulus terrestris",
+    "aliases": [
+      "gokshura",
+      "gokharu",
+      "gokhru",
+      "tribulus",
+      "गोखरू",
+      "गोक्षुर"
+    ],
+    "compounds": [
+      {
+        "name": "Protodioscin",
+        "formula": "C51H84O22",
+        "cid": 441891,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/33602600/"
+      },
+      {
+        "name": "Diosgenin",
+        "formula": "C27H42O3",
+        "cid": 99474,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41941561/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 33602600 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33602600/"
+      },
+      {
+        "label": "PubMed 41941561 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41941561/"
+      }
+    ]
+  },
+  "manjistha": {
+    "name": {
+      "en": "Manjistha",
+      "hi": "मंजिष्ठा"
+    },
+    "latin": "Rubia cordifolia",
+    "part_used": {
+      "en": "Root",
+      "hi": "जड़"
+    },
+    "aliases": [
+      "manjistha",
+      "manjishtha",
+      "majith",
+      "मंजिष्ठा",
+      "मजीठ"
+    ],
+    "compounds": [
+      {
+        "name": "Purpurin",
+        "formula": "C14H8O5",
+        "cid": 6683,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/27258244/"
+      },
+      {
+        "name": "Mollugin",
+        "formula": "C17H16O4",
+        "cid": 124219,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/27258244/"
+      },
+      {
+        "name": "Munjistin",
+        "formula": "C15H8O6",
+        "cid": 160476,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/27258244/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 27258244 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27258244/"
+      }
+    ]
+  },
+  "kutki": {
+    "name": {
+      "en": "Kutki",
+      "hi": "कुटकी"
+    },
+    "latin": "Picrorhiza kurroa",
+    "part_used": {
+      "en": "Root and rhizome",
+      "hi": "जड़ और प्रकंद"
+    },
+    "aliases": [
+      "kutki",
+      "katuki",
+      "katuka",
+      "कुटकी"
+    ],
+    "compounds": [
+      {
+        "name": "Picroside I",
+        "formula": "C24H28O11",
+        "cid": 6440892,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41143952/"
+      },
+      {
+        "name": "Picroside II",
+        "formula": "C23H28O13",
+        "cid": 11944602,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41143952/"
+      },
+      {
+        "name": "Apocynin",
+        "formula": "C9H10O3",
+        "cid": 2214,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/33689526/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 41143952 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41143952/"
+      },
+      {
+        "label": "PubMed 33689526 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33689526/"
+      }
+    ]
+  },
+  "vasaka": {
+    "name": {
+      "en": "Vasaka (adusa)",
+      "hi": "अडूसा (वासा)"
+    },
+    "latin": "Adhatoda vasica",
+    "aliases": [
+      "vasaka",
+      "vasa",
+      "adusa",
+      "adulsa",
+      "Justicia adhatoda",
+      "अडूसा",
+      "वासा"
+    ],
+    "compounds": [
+      {
+        "name": "Vasicine",
+        "formula": "C11H12N2O",
+        "cid": 667496,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42015366/"
+      },
+      {
+        "name": "Vasicinone",
+        "formula": "C11H10N2O2",
+        "cid": 442935,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42015366/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 42015366 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42015366/"
+      }
+    ]
+  },
+  "vidanga": {
+    "name": {
+      "en": "Vidanga",
+      "hi": "विडंग"
+    },
+    "latin": "Embelia ribes",
+    "part_used": {
+      "en": "Fruit",
+      "hi": "फल"
+    },
+    "aliases": [
+      "vidanga",
+      "vaividang",
+      "baibidang",
+      "विडंग",
+      "वायविडंग"
+    ],
+    "compounds": [
+      {
+        "name": "Embelin",
+        "formula": "C17H26O4",
+        "cid": 3218,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35883850/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 35883850 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35883850/"
+      }
+    ]
+  },
+  "nagarmotha": {
+    "name": {
+      "en": "Nagarmotha (musta)",
+      "hi": "नागरमोथा"
+    },
+    "latin": "Cyperus rotundus",
+    "part_used": {
+      "en": "Rhizome",
+      "hi": "प्रकंद (गांठ)"
+    },
+    "aliases": [
+      "nagarmotha",
+      "musta",
+      "mustaka",
+      "motha",
+      "नागरमोथा",
+      "मुस्ता"
+    ],
+    "compounds": [
+      {
+        "name": "Cyperene",
+        "formula": "C15H24",
+        "cid": 12308843,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/22233038/"
+      },
+      {
+        "name": "alpha-Cyperone",
+        "formula": "C15H22O",
+        "cid": 6452086,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/22233038/"
+      },
+      {
+        "name": "Cyperotundone",
+        "formula": "C15H22O",
+        "cid": 118722630,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/38225075/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ayurvedic Formulary of India, Part I, Government of India (botanical name)",
+        "url": "https://archive.org/details/b32232184"
+      },
+      {
+        "label": "PubMed 22233038 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22233038/"
+      },
+      {
+        "label": "PubMed 38225075 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38225075/"
+      }
+    ]
+  },
+  "peppermint": {
+    "name": {
+      "en": "Peppermint",
+      "hi": "पेपरमिंट (विलायती पुदीना)"
+    },
+    "latin": "Mentha piperita",
+    "aliases": [
+      "peppermint",
+      "vilayati pudina",
+      "पेपरमिंट"
+    ],
+    "compounds": [
+      {
+        "name": "Menthol",
+        "formula": "C10H20O",
+        "cid": 1254,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/11766133/"
+      },
+      {
+        "name": "Menthone",
+        "formula": "C10H18O",
+        "cid": 26447,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/11766133/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PubMed 11766133 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11766133/"
+      }
+    ]
+  },
+  "spearmint": {
+    "name": {
+      "en": "Spearmint",
+      "hi": "स्पीयरमिंट (पहाड़ी पुदीना)"
+    },
+    "latin": "Mentha spicata",
+    "aliases": [
+      "spearmint",
+      "स्पीयरमिंट"
+    ],
+    "compounds": [
+      {
+        "name": "Carvone",
+        "formula": "C10H14O",
+        "cid": 7439,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41317391/"
+      },
+      {
+        "name": "Limonene",
+        "formula": "C10H16",
+        "cid": 22311,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41317391/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PubMed 41317391 (names the plant and its compounds)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41317391/"
+      }
+    ]
+  }
+}

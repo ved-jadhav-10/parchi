@@ -1,0 +1,96 @@
+{
+  "brahmi": {
+    "name": {
+      "en": "Brahmi",
+      "hi": "ब्राह्मी"
+    },
+    "aliases": [
+      "brahmi",
+      "ब्राह्मी"
+    ],
+    "candidates": [
+      "bacopa",
+      "gotu_kola"
+    ],
+    "note": {
+      "en": "The name Brahmi is used for two different plants, Bacopa monnieri and Centella asiatica. Check the label for the botanical name.",
+      "hi": "ब्राह्मी नाम दो अलग पौधों के लिए इस्तेमाल होता है: बाकोपा मोनिएरी और सेंटेला एशियाटिका। लेबल पर वैज्ञानिक नाम देखें।"
+    },
+    "sources": [
+      {
+        "label": "PubMed 37532919",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37532919/"
+      },
+      {
+        "label": "PubMed 40594828",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40594828/"
+      }
+    ]
+  },
+  "shankhpushpi": {
+    "name": {
+      "en": "Shankhpushpi",
+      "hi": "शंखपुष्पी"
+    },
+    "aliases": [
+      "shankhpushpi",
+      "shankhapushpi",
+      "sankhapuspi",
+      "शंखपुष्पी"
+    ],
+    "candidates": [
+      "shankhpushpi",
+      "Evolvulus alsinoides",
+      "Clitoria ternatea",
+      "Canscora decussata"
+    ],
+    "note": {
+      "en": "Four different plants are sold or used as Shankhpushpi. Check the label for the botanical name.",
+      "hi": "शंखपुष्पी के नाम से चार अलग पौधे इस्तेमाल होते हैं। लेबल पर वैज्ञानिक नाम देखें।"
+    },
+    "sources": [
+      {
+        "label": "PubMed 23662279",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23662279/"
+      },
+      {
+        "label": "PubMed 19912732",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19912732/"
+      }
+    ]
+  },
+  "pudina": {
+    "name": {
+      "en": "Pudina (mint)",
+      "hi": "पुदीना"
+    },
+    "aliases": [
+      "pudina",
+      "pudhina",
+      "पुदीना"
+    ],
+    "candidates": [
+      "spearmint",
+      "peppermint",
+      "Mentha arvensis"
+    ],
+    "note": {
+      "en": "Product labels use Pudina for different mints: Mentha spicata, Mentha arvensis and Mentha piperita.",
+      "hi": "उत्पादों के लेबल पर पुदीना नाम अलग-अलग पौधों के लिए लिखा जाता है: मेंथा स्पिकाटा, मेंथा अर्वेन्सिस और मेंथा पिपेरिटा।"
+    },
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Dabur Pudina Hajmola (550 mg tablet)",
+        "url": "https://www.1mg.com/otc/dabur-pudina-hajmola-supports-digestive-health-otc174078"
+      },
+      {
+        "label": "Tata 1mg product listing: Himalaya Gasex Tablet",
+        "url": "https://www.1mg.com/otc/himalaya-gasex-tablet-for-gas-bloating-digestion-stomach-care-otc61706"
+      },
+      {
+        "label": "Tata 1mg product listing: Dabur Pudin Hara Active Liquid",
+        "url": "https://www.1mg.com/otc/dabur-pudin-hara-active-liquid-effective-cooling-relief-from-gas-indigestion-stomach-ache-otc500825"
+      }
+    ]
+  }
+}

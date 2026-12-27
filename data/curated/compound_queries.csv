@@ -1,0 +1,19 @@
+id,query,reason
+liposomal_amphotericin_b,amphotericin B,Liposomal formulation; the active compound is amphotericin B
+dexamethasone_intravitreal_implant,dexamethasone,Implant formulation; the active compound is dexamethasone
+s_etodolac,(S)-etodolac,S enantiomer
+s_metoprolol,(S)-metoprolol,S enantiomer
+levamlodipine,levamlodipine,S enantiomer
+elemental_iron,iron,Elemental form
+l_glutathione_reduced,glutathione,Reduced glutathione
+pyridoxal_5_phasphate,pyridoxal 5'-phosphate,Misspelt in source data
+pyridoxal_5_phosphate,pyridoxal 5'-phosphate,Punctuation
+s_adenosyl_l_methoinine_disulfate_tosylate,ademetionine disulfate tosylate,Misspelt in source data
+gamma_benzene_hexachloride,lindane,Same substance
+quiniodochlor,clioquinol,Same substance
+l_methyl_folate,levomefolic acid,Same substance
+silver_nitrate,silver nitrate,Salt named by the id
+trioxasalen,trioxsalen,Spelling in source data
+succinyl_choline_chloride,suxamethonium chloride,Same substance
+trithioparamethoxy_phenylpropene,anethole trithione,Same substance
+alpha_glycerylphosphorylcholine,choline alfoscerate,Same substance

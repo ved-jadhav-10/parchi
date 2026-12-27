@@ -1,0 +1,228 @@
+id,kind,reason
+adalimumab,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+ado_trastuzumab_emtansine,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+aflapin,mixture,Plant extract or plant-derived product with many constituents
+aflibercept,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+albumin,biologic,Protein or glycoprotein drug
+alginic_acid,mixture,Polymer or polysaccharide with no single formula
+allium_cepa,mixture,Plant extract or plant-derived product with many constituents
+aloe_vera,mixture,Plant extract or plant-derived product with many constituents
+alpha_beta_arteether,mixture,Mixture of two or more related compounds
+alpha_ketoanalogue,mixture,Mixture of substances
+alteplase,biologic,Protein or glycoprotein drug
+amino_acids,mixture,Mixture of substances
+anti_rh_d_immunoglobulin,biologic,Immunoglobulin or antiserum (protein mixture)
+antithymocyte_immunoglobulins,biologic,Immunoglobulin or antiserum (protein mixture)
+bacillus_calmette_guerin_strain,biologic,Vaccine or toxoid
+bacillus_clausii,biologic,Live microorganism or bacterial preparation
+bacitracin,mixture,Antibiotic made of several related compounds
+bacterial_lysate,biologic,Live microorganism or bacterial preparation
+becaplermin,biologic,Protein or glycoprotein drug
+bemiparin,mixture,Heparin-type mixture of polysaccharide chains
+benzoin,mixture,Plant extract or plant-derived product with many constituents
+bevacizumab,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+bile_constituents,mixture,Animal-derived extract or preparation
+bleomycin,mixture,Antibiotic made of several related compounds
+bromelain,biologic,Enzyme (protein)
+cadexomer_iodine,mixture,Complex or preparation with variable composition
+calamine,mixture,Mixture of substances
+calcitonin,biologic,"Peptide hormone whose source species, and so formula, is not stated"
+calcium_citrate_malate,mixture,Complex or preparation with variable composition
+calcium_phosphate,mixture,Group name that covers several different compounds
+calcium_polystyrene_sulfonate,mixture,Polymer or polysaccharide with no single formula
+capsaicin_based_rubefacients,mixture,Mixture of substances
+carbomer,mixture,Polymer or polysaccharide with no single formula
+carboxymethylcellulose,mixture,Polymer or polysaccharide with no single formula
+cerebroprotein_hydrolysate,mixture,Animal-derived extract or preparation
+cetrimide,mixture,Complex or preparation with variable composition
+cholestyramine,mixture,Polymer or polysaccharide with no single formula
+chondroitin_sulfate,mixture,Polymer or polysaccharide with no single formula
+chorionic_gonadotrophin,biologic,Protein or glycoprotein drug
+citrus_bioflavonoid,mixture,Plant extract or plant-derived product with many constituents
+co_trimoxazole,mixture,Mixture of substances
+coal_tar,mixture,Mixture of substances
+codergocrine,mixture,Complex or preparation with variable composition
+colistimethate,mixture,Antibiotic made of several related compounds
+colistin,mixture,Antibiotic made of several related compounds
+collagen_peptide,mixture,Animal-derived extract or preparation
+colostrum,biologic,Protein or glycoprotein drug
+conjugated_estrogens,mixture,Mixture of two or more related compounds
+dalteparin,mixture,Heparin-type mixture of polysaccharide chains
+daratumumab,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+darbepoetin_alfa,biologic,Protein or glycoprotein drug
+deca_peptide,not_found,Name does not say which peptide this is
+denosumab,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+dextran_70,mixture,Polymer or polysaccharide with no single formula
+diastase,biologic,Enzyme (protein)
+dill_oil,mixture,Plant extract or plant-derived product with many constituents
+dimethicone,mixture,Polymer or polysaccharide with no single formula
+dimethyl,not_found,"Name in the source data is incomplete, so the substance cannot be identified"
+diphtheria_immune_globulin,biologic,Immunoglobulin or antiserum (protein mixture)
+diphtheria_toxoid,biologic,Vaccine or toxoid
+disodium_hydrogen,not_found,"Name in the source data is incomplete, so the substance cannot be identified"
+dulaglutide,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+durvalumab,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+electrolytes,mixture,Mixture of substances
+enoxaparin,mixture,Heparin-type mixture of polysaccharide chains
+equine_rabies_immunoglobulin,biologic,Immunoglobulin or antiserum (protein mixture)
+etanercept,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+euphorbia_prostrata_extract,mixture,Plant extract or plant-derived product with many constituents
+extractum_cepae_cepalin,mixture,Plant extract or plant-derived product with many constituents
+fennel_oil,mixture,Plant extract or plant-derived product with many constituents
+feracrylum,mixture,Polymer or polysaccharide with no single formula
+ferric_carboxymaltose,mixture,Complex or preparation with variable composition
+filgrastim,biologic,Protein or glycoprotein drug
+freeze_dried_live_attenuated_hepatitis_a_vaccine,biologic,Vaccine or toxoid
+fructo_oligosaccharide,mixture,Polymer or polysaccharide with no single formula
+gentamicin,mixture,Antibiotic made of several related compounds
+ginkgo_biloba,mixture,Plant extract or plant-derived product with many constituents
+ginkgo_biloba_extract,mixture,Plant extract or plant-derived product with many constituents
+gramicidin,mixture,Antibiotic made of several related compounds
+haemophilus_influenzae_type_b_capsular_polysaccharide,biologic,Vaccine or toxoid
+haemophilus_type_b_conjugate_vaccine,biologic,Vaccine or toxoid
+hemocoagulase,biologic,Enzyme (protein)
+heparin,mixture,Heparin-type mixture of polysaccharide chains
+hepatitis_b_vaccine,biologic,Vaccine or toxoid
+human_gamma_globulin,biologic,Immunoglobulin or antiserum (protein mixture)
+human_hepatitis_b_immunoglobulin,biologic,Immunoglobulin or antiserum (protein mixture)
+human_insulin,biologic,Insulin preparation (protein); formula not shown
+human_insulin_soluble_insulin,biologic,Insulin preparation (protein); formula not shown
+human_normal_immunoglobulin,biologic,Immunoglobulin or antiserum (protein mixture)
+human_papillomavirus_bivalent_vaccine_recombinant,biologic,Vaccine or toxoid
+human_papillomavirus_quadrivalent_vaccine_recombinant,biologic,Vaccine or toxoid
+human_premix,biologic,Insulin preparation (protein); formula not shown
+human_rabies_immunoglobulin,biologic,Immunoglobulin or antiserum (protein mixture)
+hyaluronic_acid,mixture,Polymer or polysaccharide with no single formula
+hyaluronidase,biologic,Enzyme (protein)
+hydroxyethyl_starch,mixture,Polymer or polysaccharide with no single formula
+hydroxypropylmethylcellulose,mixture,Polymer or polysaccharide with no single formula
+hydroxyquinolines,mixture,Group name that covers several different compounds
+ichthyol_pale,mixture,Mixture of two or more related compounds
+inactivated_hepatitis_a_vaccine,biologic,Vaccine or toxoid
+inactivated_influenza_vaccine,biologic,Vaccine or toxoid
+inactivated_japanese_encephalitis_virus_protein,biologic,Vaccine or toxoid
+infliximab,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+insulin_aspart,biologic,Insulin preparation (protein); formula not shown
+insulin_aspart_protamine,biologic,Insulin preparation (protein); formula not shown
+insulin_degludec,biologic,Insulin preparation (protein); formula not shown
+insulin_detemir,biologic,Insulin preparation (protein); formula not shown
+insulin_glargine,biologic,Insulin preparation (protein); formula not shown
+insulin_glulisine,biologic,Insulin preparation (protein); formula not shown
+insulin_isophane,biologic,Insulin preparation (protein); formula not shown
+insulin_isophane_nph,biologic,Insulin preparation (protein); formula not shown
+insulin_lispro,biologic,Insulin preparation (protein); formula not shown
+insulin_lispro_protamine,biologic,Insulin preparation (protein); formula not shown
+interferon_alpha_2b,biologic,Protein or glycoprotein drug
+invert_sugar,mixture,Mixture of substances
+iron_isomaltoside,mixture,Complex or preparation with variable composition
+iron_sucrose,mixture,Complex or preparation with variable composition
+ispaghula,mixture,Plant extract or plant-derived product with many constituents
+ivermectin,mixture,Mixture of two or more related compounds
+kalmegh_dry_extract,mixture,Plant extract or plant-derived product with many constituents
+lactic_acid_bacillus,biologic,Live microorganism or bacterial preparation
+lacto_bacillus_rhamnosus,biologic,Live microorganism or bacterial preparation
+lactobacillus_brevis,biologic,Live microorganism or bacterial preparation
+lactobacillus_salivarius,biologic,Live microorganism or bacterial preparation
+lanolin,mixture,Mixture of substances
+lecithin,mixture,Mixture of substances
+linseed_oil,mixture,Plant extract or plant-derived product with many constituents
+liquid_paraffin,mixture,Mixture of substances
+live_attenuated_varicella_zoster_virus,biologic,Vaccine or toxoid
+live_freeze_dried_lactic_acid_bacteria_and_bifidobacteria,biologic,Live microorganism or bacterial preparation
+liver_extract,mixture,Animal-derived extract or preparation
+liver_fraction_2_derived,mixture,Animal-derived extract or preparation
+magaldrate,mixture,Complex or preparation with variable composition
+measles_vaccine,biologic,Vaccine or toxoid
+meningococcal_vaccine,biologic,Vaccine or toxoid
+menotrophin,biologic,Protein or glycoprotein drug
+methylcellulose,mixture,Polymer or polysaccharide with no single formula
+mineral_oil,mixture,Mixture of substances
+mucopolysaccharide_polysulfate,mixture,Animal-derived extract or preparation
+mumps_virus_vaccine,biologic,Vaccine or toxoid
+neomycin,mixture,Antibiotic made of several related compounds
+nivolumab,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+olive_oil,mixture,Plant extract or plant-derived product with many constituents
+omalizumab,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+omega_3_fatty_acid,mixture,Mixture of substances
+oxychloro_complex,mixture,Complex or preparation with variable composition
+oxytocics_and_prostaglandin_e1_e2_and_products_for_cervical_dilatation,mixture,Mixture of substances
+pancreatin,biologic,Enzyme (protein)
+papain,biologic,Enzyme (protein)
+pegaspargase,biologic,Enzyme (protein)
+pegfilgrastim,biologic,Protein or glycoprotein drug
+pegylated_recombinant_human_erythropoietin,biologic,Protein or glycoprotein drug
+pembrolizumab,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+pentosan_polysulfate,mixture,Polymer or polysaccharide with no single formula
+pepsin,biologic,Enzyme (protein)
+pertussis_toxoid,biologic,Vaccine or toxoid
+pine_bark_extract,mixture,Plant extract or plant-derived product with many constituents
+placenta_extracts,mixture,Animal-derived extract or preparation
+pneumococcal_13_valent_conjugate_vaccine,biologic,Vaccine or toxoid
+pneumococcal_polysaccharide_conjugate_vaccine,biologic,Vaccine or toxoid
+pneumococcal_polysaccharide_vaccine,biologic,Vaccine or toxoid
+podophyllum_resin,mixture,Plant extract or plant-derived product with many constituents
+polidocanol,mixture,Polymer or polysaccharide with no single formula
+polio_vaccine,biologic,Vaccine or toxoid
+poliomyelitis_virus_type_1,biologic,Vaccine or toxoid
+poliomyelitis_virus_type_2,biologic,Vaccine or toxoid
+polyethylene_glycol,mixture,Polymer or polysaccharide with no single formula
+polymyxin_b,mixture,Antibiotic made of several related compounds
+polypodium_leucotomos_extract,mixture,Plant extract or plant-derived product with many constituents
+polyvinyl_alcohol,mixture,Polymer or polysaccharide with no single formula
+povidone_iodine,mixture,Complex or preparation with variable composition
+proanthocyanidin,mixture,Plant extract or plant-derived product with many constituents
+protamine,biologic,Protein or glycoprotein drug
+rabies_human_monoclonal_antibody,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+rabies_vaccine_human,biologic,Vaccine or toxoid
+ranibizumab,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+recombinant_follicle_stimulating_hormone,biologic,Protein or glycoprotein drug
+recombinant_human_epidermal_growth_factor,biologic,Protein or glycoprotein drug
+recombinant_human_erythropoietin_alfa,biologic,Protein or glycoprotein drug
+reteplase,biologic,Protein or glycoprotein drug
+ringer_s_lactate,mixture,Mixture of substances
+rituximab,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+romiplostim,biologic,Protein or glycoprotein drug
+rotavirus_vaccine,biologic,Vaccine or toxoid
+rubella_vaccine,biologic,Vaccine or toxoid
+saccharomyces_boulardii,biologic,Live microorganism or bacterial preparation
+saline,mixture,Mixture of substances
+serratiopeptidase,biologic,Enzyme (protein)
+sevelamer,mixture,Polymer or polysaccharide with no single formula
+silver_colloid,mixture,Complex or preparation with variable composition
+silver_nano_particles,mixture,Complex or preparation with variable composition
+silymarin,mixture,Plant extract or plant-derived product with many constituents
+simeticone,mixture,Polymer or polysaccharide with no single formula
+sodium_hyaluronate,mixture,Polymer or polysaccharide with no single formula
+somatropin,biologic,Protein or glycoprotein drug
+spiramycin,mixture,Antibiotic made of several related compounds
+stabilized_oxychloro,mixture,Complex or preparation with variable composition
+standard_cobra_venom,biologic,Immunoglobulin or antiserum (protein mixture)
+standard_common_krait_venom,biologic,Immunoglobulin or antiserum (protein mixture)
+streptokinase,biologic,Enzyme (protein)
+sucralfate,not_found,PubChem has no compound record under this name
+sucroferric_oxyhydroxide,mixture,Complex or preparation with variable composition
+tannic_acid,mixture,Complex or preparation with variable composition
+teicoplanin,mixture,Antibiotic made of several related compounds
+tenecteplase,biologic,Protein or glycoprotein drug
+tetanus_immunoglobulin,biologic,Immunoglobulin or antiserum (protein mixture)
+tetanus_toxoid,biologic,Vaccine or toxoid
+tocilizumab,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+trastuzumab,biologic,Monoclonal antibody or fusion protein; no single small-molecule formula
+tribasic,not_found,"Name in the source data is incomplete, so the substance cannot be identified"
+trimethoprim_combinations,mixture,Mixture of substances
+trypsin,biologic,Enzyme (protein)
+trypsin_chymotrypsin,biologic,Enzyme (protein)
+turpentine_oil,mixture,Plant extract or plant-derived product with many constituents
+ulinastatin,biologic,Enzyme (protein)
+uniflexin,mixture,Plant extract or plant-derived product with many constituents
+univestin,mixture,Plant extract or plant-derived product with many constituents
+urofollitropin,biologic,Protein or glycoprotein drug
+urokinase,biologic,Enzyme (protein)
+vaccine,biologic,Vaccine or toxoid
+varicella_vaccine_attenuated,biologic,Vaccine or toxoid
+vasopressin,not_found,Name does not say which vasopressin this is
+vi_capsular_polysaccharide_of_salmonella_typhi,biologic,Vaccine or toxoid
+vi_polysaccharide_typhoid_vaccine,biologic,Vaccine or toxoid
+vitamin_b,mixture,Group name that covers several different compounds
+vitamin_d,mixture,Group name that covers several different compounds
+white_mineral_oil,mixture,Mixture of substances

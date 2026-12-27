@@ -1,0 +1,18 @@
+.comp ul { list-style: none; margin: 0; padding: 0; }
+.comp li { padding-block: var(--space-2) 0; }
+.comp li + li { margin-top: var(--space-2); border-top: 1px solid var(--color-border); padding-top: var(--space-3); }
+.comp-lead { margin: 0; color: var(--color-ink-muted); }
+.comp-main { margin: 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: var(--space-4); font-size: 1.5rem; line-height: 1.35; font-weight: 700; }
+.comp-name { overflow-wrap: anywhere; text-transform: capitalize; }
+.comp-strength { font-variant-numeric: tabular-nums; margin-left: auto; }
+.comp-strength.is-unknown { font-size: 1rem; font-weight: 500; color: var(--color-ink-muted); }
+.comp-class { margin: var(--space-1) 0 0; }
+.comp-note { margin: var(--space-1) 0 0; color: var(--color-ink-muted); }
+.comp-warn { margin: var(--space-3) 0 0; padding-left: var(--space-3); border-left: 3px solid var(--tier-inform); color: var(--tier-inform); font-weight: 600; }
+.comp-formula summary { min-height: var(--tap-min); display: flex; align-items: center; gap: var(--space-2); color: var(--color-ink-muted); cursor: pointer; list-style: none; }
+.comp-formula summary::-webkit-details-marker { display: none; }
+.comp-formula summary::after { content: '+'; font-size: 1.25rem; color: var(--color-accent-strong); }
+.comp-formula[open] summary::after { content: '−'; }
+.comp-formula p { margin: 0 0 var(--space-2); color: var(--color-ink-muted); }
+.chem { color: var(--color-ink); font-weight: 600; overflow-wrap: anywhere; }
+.chem sub, .chem sup { font-size: 0.72em; line-height: 0; }
