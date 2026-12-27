@@ -1,0 +1,121 @@
+nausea|Feeling sick|जी मिचलाना|nause\w*|feeling sick|feeling or being sick
+vomiting|Vomiting|उल्टी|vomit\w*|being sick|feeling or being sick
+diarrhoea|Loose motions (diarrhoea)|दस्त|diarrh?o?ea
+constipation|Constipation|कब्ज़|constipation
+stomach_pain|Stomach pain|पेट दर्द|stomach (pain|ache)s?|abdominal (pain|discomfort)|tummy pain|stomach cramps
+indigestion|Indigestion or heartburn|अपच या सीने में जलन|indigestion|dyspepsia|heartburn
+wind_bloating|Gas or bloating|गैस या पेट फूलना|flatulence|farting|bloat\w*
+loss_of_appetite|Loss of appetite|भूख कम लगना|loss of appetite|anorexia|decreased appetite
+increased_appetite|Feeling more hungry|भूख बढ़ना|increased appetite|eat more than usual|how hungry
+taste_change|Change in taste|स्वाद बदलना|taste|dysgeusia
+dry_mouth|Dry mouth|मुँह सूखना|dry mouth
+mouth_ulcers|Mouth sores|मुँह में छाले|mouth (ulcers|sores)|stomatitis
+oral_thrush|Fungal infection in the mouth|मुँह में फफूंद का संक्रमण|oral thrush|mouth thrush|candidiasis
+thrush|Fungal infection (thrush)|फफूंद (यीस्ट) संक्रमण|thrush|vaginitis|fungal infection|moniliasis
+headache|Headache|सिरदर्द|headaches?
+dizziness|Dizziness|चक्कर आना|dizz\w*|vertigo|lightheaded\w*
+sleepiness|Feeling sleepy|नींद आना|somnolence|drows\w*|sleepy|sedation
+sleep_problems|Trouble sleeping|नींद न आना|insomnia|sleep problems|trouble sleeping|difficulty sleeping|problems sleeping
+tiredness|Tiredness or weakness|थकान या कमज़ोरी|fatigue|tired\w*|asthenia|weakness
+shaking|Shaking hands or body|हाथ या शरीर काँपना|tremors?|shaking|shaky
+nervousness|Feeling nervous or restless|घबराहट या बेचैनी|nervousness|restless\w*|agitat\w*|anxious|anxiety|irritab\w*
+blurred_vision|Blurred vision|धुंधला दिखना|blurred vision|vision blurred|vision problems
+rash|Skin rash|त्वचा पर दाने|rash\w*
+itching|Itching|खुजली|itch\w*|pruritus
+skin_irritation|Irritation where applied|लगाने की जगह पर जलन|skin irritation|burning|stinging|application.site|irritated skin
+sweating|Sweating more than usual|ज़्यादा पसीना|sweating|hyperhidrosis
+flushing|Red, warm face|चेहरा लाल और गर्म होना|flush\w*
+hair_loss|Hair loss|बाल झड़ना|alopecia|hair loss|hair thinning
+swelling|Swollen ankles or body|पैरों या शरीर में सूजन|oedema|edema|swelling in your (ankles|legs|feet)|swollen (ankles|legs)|fluid retention
+weight_gain|Weight gain|वज़न बढ़ना|weight (gain|increase\w*)|putting on weight|increased weight
+weight_change|Change in weight|वज़न में बदलाव|weight changes
+muscle_pain|Muscle pain|मांसपेशियों में दर्द|muscle (aches|pain)|myalgia
+joint_pain|Joint pain|जोड़ों में दर्द|joint pain|arthralgia
+back_pain|Back pain|कमर दर्द|back pain
+cough|Cough|खाँसी|cough
+sore_throat|Sore throat|गले में खराश|sore throat|pharyngitis|nasopharyngitis
+blocked_nose|Blocked or runny nose|बंद या बहती नाक|blocked (or runny )?nose|nasal congestion|rhinitis|runny|stuffy nose
+nosebleed|Nosebleed|नाक से खून|nosebleeds?|epistaxis
+hoarse_voice|Hoarse voice|आवाज़ बैठना|hoarse
+respiratory_infection|Cold or chest infection|सर्दी या छाती का संक्रमण|respiratory (tract )?infection|bronchitis
+fever|Fever|बुखार|fever|high temperature|pyrexia
+palpitations|Fast or pounding heartbeat|दिल तेज़ धड़कना|palpitations|tachycardia|fast heartbeat|heart is (beating|racing)
+slow_heartbeat|Slow heartbeat|दिल धीमा धड़कना|slow heart ?(rate|beat)|bradycardia|slow(er)? heart
+cold_hands_feet|Cold hands or feet|हाथ-पैर ठंडे पड़ना|feeling cold|cold extremities|hands and feet|cold (hands|fingers)
+low_blood_sugar|Low blood sugar|ब्लड शुगर कम होना|hypoglyc\w*|low blood sugar
+frequent_urination|Passing urine often|बार-बार पेशाब आना|peeing more|urination|pollakiuria
+trouble_urinating|Trouble passing urine|पेशाब करने में दिक्कत|urinary retention|trouble peeing|cannot pee|problems peeing
+sexual_problems|Sexual problems|यौन समस्याएँ|sexual problems|impotence|libido|ejaculat\w*|erectile
+period_changes|Changes in periods|माहवारी में बदलाव|periods|menstrual
+breast_tenderness|Breast pain or swelling|स्तन में दर्द या सूजन|breast (pain|tenderness|disorders|enlargement|swelling)|gynaecomastia|gynecomastia
+movement_problems|Unusual body movements|शरीर में बेकाबू हरकतें|movements? you cannot control|extrapyramidal|controlling body movements|muscle stiffness|abnormal co-?ordination|ataxia|tardive
+memory_problems|Memory or confusion problems|याददाश्त की दिक्कत या उलझन|memory|confus\w*
+low_mood|Low mood|मन उदास रहना|depress\w*|low mood
+suicidal_thoughts|Thoughts of self-harm|खुद को नुकसान पहुँचाने के विचार|suicid\w*|harming yourself|harming or killing
+mood_changes|Mood or behaviour changes|मूड या व्यवहार में बदलाव|mood (changes|swings)|changes to mood|behaviou?r\w* (changes|disturbance)|psychiatric|mania|aggress\w*
+hallucinations|Seeing or hearing things that are not there|ऐसी चीज़ें दिखना-सुनना जो हैं नहीं|hallucinat\w*
+seizures|Fits (seizures)|दौरे पड़ना|seizures?|convulsion\w*|\bfits\b
+fainting|Fainting|बेहोश होना|faint\w*|syncope|passing out
+severe_allergy|Severe allergic reaction (swelling, trouble breathing)|गंभीर एलर्जी (सूजन, साँस में दिक्कत)|anaphyla\w*|angio-?o?edema|serious allergic|hypersensitivity reactions?|severe allergic reactions?
+severe_skin_reaction|Severe skin reaction (blisters, peeling)|त्वचा की गंभीर प्रतिक्रिया (छाले, छिलना)|stevens.johnson|severe (skin|cutaneous) (adverse )?reactions?|serious skin reactions?|peeling skin|skin reactions?|bullous|epidermal necrolysis|SCARs?\b
+liver_injury|Liver damage (yellow eyes or skin)|लिवर को नुकसान (आँखें या त्वचा पीली)|hepatotox\w*|liver (problems|injury|damage|failure)|hepatic (failure|injury|effects|reactions|impairment)|hepatitis|jaundice|turn(s|ing)? yellow
+kidney_injury|Kidney damage|गुर्दे को नुकसान|nephrotox\w*|renal (failure|toxicity|impairment|injury|function)|kidney (problems|failure|injury|damage)|nephritis
+stomach_bleeding|Stomach bleeding or ulcer|पेट में अल्सर या खून बहना|bleeding,? ulceration|gastro-?intestinal (\(GI\) )?(bleeding|haemorrhage|hemorrhage)|stomach ulcers? or bleeding|perforations?, ulcers|GI bleeding|ulcers? or bleeding
+bleeding|Unusual bleeding or bruising|असामान्य खून बहना या नील पड़ना|bleeding|bruis\w*|ha?emorrhag\w*
+blood_clot|Blood clots|खून के थक्के|blood clots?|thrombo\w*tic|deep vein thrombosis|thromboembol\w*
+heart_attack_stroke|Heart attack or stroke|दिल का दौरा या स्ट्रोक|heart attack|myocardial infarction|stroke|cardiovascular thrombotic|cardiovascular death
+heart_failure|Heart failure|दिल का ठीक से काम न करना (हार्ट फेल्योर)|heart failure
+irregular_heartbeat|Irregular heartbeat|दिल की धड़कन अनियमित होना|QT|arrhythmia\w*|irregular heartbeat|heart rhythm
+low_blood_pressure_effect|Low blood pressure|ब्लड प्रेशर कम होना|hypotension|low blood pressure
+high_blood_pressure_effect|Raised blood pressure|ब्लड प्रेशर बढ़ना|hypertension|high blood pressure|blood pressure (increase|elevation)|elevation of blood pressure
+breathing_problems|Breathing problems|साँस लेने में दिक्कत|respiratory depression|bronchospasm|wheez\w*|difficulty breathing|breathing difficult\w*|shortness of breath
+low_blood_counts|Low blood cell counts (infections, weakness)|खून की कोशिकाएँ कम होना|agranulocytosis|blood dyscrasia\w*|bone marrow (suppression|depression)|thrombocytopenia|ha?emolytic ana?emia|neutropenia|leu[ck]openia|blood cells
+serious_infection|Serious infections|गंभीर संक्रमण|serious infections?|risk of infection|immunosuppression|get infections
+bowel_infection|Severe diarrhoea from a bowel infection|आँत के संक्रमण से तेज़ दस्त|(clostri\w+ difficile)[ -]*(associated )?diarrh?o?ea|pseudomembranous colitis|colitis
+pancreatitis|Swollen pancreas (severe stomach pain)|अग्न्याशय में सूजन (तेज़ पेट दर्द)|pancreatitis
+muscle_damage|Serious muscle damage|मांसपेशियों को गंभीर नुकसान|rhabdomyolysis|myopathy|damage to the muscle\w*
+tendon_damage|Tendon pain or rupture|नस (टेंडन) में दर्द या टूटना|tendin\w*|tendon\w*
+nerve_damage|Tingling or numbness (nerve damage)|झुनझुनी या सुन्नपन (नस को नुकसान)|neuropathy|tingling|numb\w*
+dependence|Habit-forming; withdrawal symptoms|लत लगना; छोड़ने पर तकलीफ़|dependence|addiction|withdrawal (reactions|symptoms)
+lactic_acidosis|Acid build-up in blood (lactic acidosis)|खून में एसिड बढ़ना (लैक्टिक एसिडोसिस)|lactic acidosis
+ketoacidosis|Ketoacidosis (very thirsty, confused)|कीटोएसिडोसिस (बहुत प्यास, उलझन)|ketoacidosis
+serotonin_syndrome|Serotonin syndrome (fever, shaking, confusion)|सेरोटोनिन सिंड्रोम (बुखार, कंपन, उलझन)|serotonin syndrome
+high_potassium|High potassium in blood|खून में पोटैशियम बढ़ना|hyperkala?emia
+low_potassium|Low salts in blood (potassium, sodium)|खून में पोटैशियम या सोडियम कम होना|electrolyte|hypokala?emia|hyponatra?emia
+high_calcium|High calcium in blood|खून में कैल्शियम बढ़ना|hypercalca?emia
+high_blood_sugar|High blood sugar|ब्लड शुगर बढ़ना|hyperglyc\w*|diabetes mellitus
+weak_bones|Weak bones|हड्डियाँ कमज़ोर होना|osteoporosis|weakened bones|bone fracture|bone mineral density
+eye_problems|Eye problems or loss of vision|आँखों की दिक्कत या नज़र कम होना|glaucoma|cataracts?|loss of vision|retinal|eyesight|visual (loss|disturbance)
+hearing_problems|Hearing loss or ringing in ears|सुनने में कमी या कान बजना|hearing|tinnitus|ototox\w*|ringing
+adrenal_suppression|Body making less of its own steroid|शरीर में अपना स्टेरॉयड कम बनना|adrenal (insufficiency|suppression)|HPA axis|cushing\w*|endocrine function
+painful_erection|Erection lasting too long|लंबे समय तक इरेक्शन|priapism|painful erection|prolonged erection
+birth_harm|Can harm an unborn baby|गर्भ के बच्चे को नुकसान|f[eo]tal (toxicity|harm)|embryo.f[eo]tal|teratogenic\w*|birth defects|unborn baby|harm to the f[eo]tus
+sun_sensitivity|Skin burns easily in sun|धूप से त्वचा जलना|photosensitiv\w*|sensitive to (the )?sun\w*
+vitamin_b12_low|Low vitamin B12|विटामिन B12 की कमी|vitamin B12|B12 (levels|deficiency)
+for_pregnancy|Pregnant or planning a baby|गर्भवती या गर्भ की योजना|pregnan\w*
+for_breastfeeding|Breastfeeding|स्तनपान कराने वाली महिलाएँ|breast-?feed\w*|lactat\w*|nursing mothers
+for_children|Children|बच्चे|children|child\b|paediatric|pediatric
+for_older|Older people|बुज़ुर्ग|elderly|older (people|adults|patients)|geriatric|over (the age of )?(60|65)
+for_liver|Liver disease|लिवर की बीमारी|liver|hepatic
+for_kidney|Kidney disease|गुर्दे की बीमारी|kidney\w*|renal
+for_heart|Heart disease|दिल की बीमारी|heart (disease|problems?|condition|failure|attack|rhythm)|cardiac|cardiovascular|coronary|QT|slow heart
+for_blood_pressure|Blood pressure problems|ब्लड प्रेशर की समस्या|blood pressure|hyper?tension|hypotension
+for_diabetes|Diabetes|डायबिटीज़ (शुगर)|diabet\w*
+for_stomach_ulcer|Stomach ulcer or bowel disease|पेट का अल्सर या आँत की बीमारी|ulcer\w*|colitis|crohn|bowel|gastrointestinal disease
+for_asthma|Asthma or breathing problems|दमा या साँस की बीमारी|asthma|breathing problems|respiratory
+for_epilepsy|Epilepsy or past fits|मिर्गी या पहले दौरे पड़े हों|epileps\w*|seizure\w*|\bfits\b|convulsi\w*
+for_mental_health|Depression or other mental health illness|डिप्रेशन या अन्य मानसिक बीमारी|depress\w*|mental health|psychiatric|psychos\w*|bipolar|mania
+for_bleeding|Bleeding problems|खून बहने की बीमारी|bleed\w*|clotting|ha?emorrhag\w*
+for_glaucoma|Glaucoma|काला मोतिया (ग्लूकोमा)|glaucoma
+for_prostate|Prostate or urine problems|प्रोस्टेट या पेशाब की दिक्कत|prostat\w*|urinary retention|peeing|obstructive uropathy
+for_thyroid|Thyroid disease|थायरॉइड की बीमारी|thyroid
+for_myasthenia|Myasthenia gravis (muscle weakness illness)|मायस्थीनिया ग्रेविस (मांसपेशी कमज़ोरी की बीमारी)|myasthenia
+for_drug_allergy|Allergy to this or a similar medicine|इस या मिलती-जुलती दवा से एलर्जी|allergic reaction|hypersensitivity|known allergy
+for_alcohol|People who drink alcohol|शराब पीने वाले|alcohol
+for_driving|Driving or using machines|गाड़ी या मशीन चलाने वाले|driv(e|ing)|machine\w*
+for_infection|Current infection|अभी कोई संक्रमण हो|infections?|tuberculosis|\bTB\b
+low_magnesium|Low magnesium in blood|खून में मैग्नीशियम कम होना|hypomagnes
+lung_damage|Lung damage (cough, breathlessness)|फेफड़ों को नुकसान (खाँसी, साँस फूलना)|pulmonary toxicity|pulmonary reactions|lung problems|interstitial lung
+heart_inflammation|Inflammation of the heart|दिल में सूजन|myocarditis
+blocked_bowel|Blocked bowel (severe constipation)|आँत रुकना (तेज़ कब्ज़)|hypomotility|paralytic ileus|intestinal obstruction
+thyroid_problems|Thyroid problems|थायरॉइड की गड़बड़ी|thyroid abnormalit|hypothyroidism|hyperthyroidism

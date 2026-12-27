@@ -1,0 +1,478 @@
+{
+ "adrenal_suppression": {
+  "en": "Body making less of its own steroid",
+  "hi": "शरीर में अपना स्टेरॉयड कम बनना"
+ },
+ "back_pain": {
+  "en": "Back pain",
+  "hi": "कमर दर्द"
+ },
+ "bleeding": {
+  "en": "Unusual bleeding or bruising",
+  "hi": "असामान्य खून बहना या नील पड़ना"
+ },
+ "blocked_bowel": {
+  "en": "Blocked bowel (severe constipation)",
+  "hi": "आँत रुकना (तेज़ कब्ज़)"
+ },
+ "blocked_nose": {
+  "en": "Blocked or runny nose",
+  "hi": "बंद या बहती नाक"
+ },
+ "blood_clot": {
+  "en": "Blood clots",
+  "hi": "खून के थक्के"
+ },
+ "blurred_vision": {
+  "en": "Blurred vision",
+  "hi": "धुंधला दिखना"
+ },
+ "bowel_infection": {
+  "en": "Severe diarrhoea from a bowel infection",
+  "hi": "आँत के संक्रमण से तेज़ दस्त"
+ },
+ "breast_tenderness": {
+  "en": "Breast pain or swelling",
+  "hi": "स्तन में दर्द या सूजन"
+ },
+ "breathing_problems": {
+  "en": "Breathing problems",
+  "hi": "साँस लेने में दिक्कत"
+ },
+ "cold_hands_feet": {
+  "en": "Cold hands or feet",
+  "hi": "हाथ-पैर ठंडे पड़ना"
+ },
+ "constipation": {
+  "en": "Constipation",
+  "hi": "कब्ज़"
+ },
+ "cough": {
+  "en": "Cough",
+  "hi": "खाँसी"
+ },
+ "dependence": {
+  "en": "Habit-forming; withdrawal symptoms",
+  "hi": "लत लगना; छोड़ने पर तकलीफ़"
+ },
+ "diarrhoea": {
+  "en": "Loose motions (diarrhoea)",
+  "hi": "दस्त"
+ },
+ "dizziness": {
+  "en": "Dizziness",
+  "hi": "चक्कर आना"
+ },
+ "dry_mouth": {
+  "en": "Dry mouth",
+  "hi": "मुँह सूखना"
+ },
+ "eye_problems": {
+  "en": "Eye problems or loss of vision",
+  "hi": "आँखों की दिक्कत या नज़र कम होना"
+ },
+ "fainting": {
+  "en": "Fainting",
+  "hi": "बेहोश होना"
+ },
+ "fever": {
+  "en": "Fever",
+  "hi": "बुखार"
+ },
+ "flushing": {
+  "en": "Red, warm face",
+  "hi": "चेहरा लाल और गर्म होना"
+ },
+ "for_alcohol": {
+  "en": "People who drink alcohol",
+  "hi": "शराब पीने वाले"
+ },
+ "for_asthma": {
+  "en": "Asthma or breathing problems",
+  "hi": "दमा या साँस की बीमारी"
+ },
+ "for_bleeding": {
+  "en": "Bleeding problems",
+  "hi": "खून बहने की बीमारी"
+ },
+ "for_blood_pressure": {
+  "en": "Blood pressure problems",
+  "hi": "ब्लड प्रेशर की समस्या"
+ },
+ "for_breastfeeding": {
+  "en": "Breastfeeding",
+  "hi": "स्तनपान कराने वाली महिलाएँ"
+ },
+ "for_children": {
+  "en": "Children",
+  "hi": "बच्चे"
+ },
+ "for_diabetes": {
+  "en": "Diabetes",
+  "hi": "डायबिटीज़ (शुगर)"
+ },
+ "for_driving": {
+  "en": "Driving or using machines",
+  "hi": "गाड़ी या मशीन चलाने वाले"
+ },
+ "for_drug_allergy": {
+  "en": "Allergy to this or a similar medicine",
+  "hi": "इस या मिलती-जुलती दवा से एलर्जी"
+ },
+ "for_epilepsy": {
+  "en": "Epilepsy or past fits",
+  "hi": "मिर्गी या पहले दौरे पड़े हों"
+ },
+ "for_glaucoma": {
+  "en": "Glaucoma",
+  "hi": "काला मोतिया (ग्लूकोमा)"
+ },
+ "for_heart": {
+  "en": "Heart disease",
+  "hi": "दिल की बीमारी"
+ },
+ "for_infection": {
+  "en": "Current infection",
+  "hi": "अभी कोई संक्रमण हो"
+ },
+ "for_kidney": {
+  "en": "Kidney disease",
+  "hi": "गुर्दे की बीमारी"
+ },
+ "for_liver": {
+  "en": "Liver disease",
+  "hi": "लिवर की बीमारी"
+ },
+ "for_mental_health": {
+  "en": "Depression or other mental health illness",
+  "hi": "डिप्रेशन या अन्य मानसिक बीमारी"
+ },
+ "for_myasthenia": {
+  "en": "Myasthenia gravis (muscle weakness illness)",
+  "hi": "मायस्थीनिया ग्रेविस (मांसपेशी कमज़ोरी की बीमारी)"
+ },
+ "for_older": {
+  "en": "Older people",
+  "hi": "बुज़ुर्ग"
+ },
+ "for_pregnancy": {
+  "en": "Pregnant or planning a baby",
+  "hi": "गर्भवती या गर्भ की योजना"
+ },
+ "for_prostate": {
+  "en": "Prostate or urine problems",
+  "hi": "प्रोस्टेट या पेशाब की दिक्कत"
+ },
+ "for_stomach_ulcer": {
+  "en": "Stomach ulcer or bowel disease",
+  "hi": "पेट का अल्सर या आँत की बीमारी"
+ },
+ "for_thyroid": {
+  "en": "Thyroid disease",
+  "hi": "थायरॉइड की बीमारी"
+ },
+ "frequent_urination": {
+  "en": "Passing urine often",
+  "hi": "बार-बार पेशाब आना"
+ },
+ "hair_loss": {
+  "en": "Hair loss",
+  "hi": "बाल झड़ना"
+ },
+ "hallucinations": {
+  "en": "Seeing or hearing things that are not there",
+  "hi": "ऐसी चीज़ें दिखना-सुनना जो हैं नहीं"
+ },
+ "headache": {
+  "en": "Headache",
+  "hi": "सिरदर्द"
+ },
+ "hearing_problems": {
+  "en": "Hearing loss or ringing in ears",
+  "hi": "सुनने में कमी या कान बजना"
+ },
+ "heart_attack_stroke": {
+  "en": "Heart attack or stroke",
+  "hi": "दिल का दौरा या स्ट्रोक"
+ },
+ "heart_failure": {
+  "en": "Heart failure",
+  "hi": "दिल का ठीक से काम न करना (हार्ट फेल्योर)"
+ },
+ "heart_inflammation": {
+  "en": "Inflammation of the heart",
+  "hi": "दिल में सूजन"
+ },
+ "high_blood_pressure_effect": {
+  "en": "Raised blood pressure",
+  "hi": "ब्लड प्रेशर बढ़ना"
+ },
+ "high_blood_sugar": {
+  "en": "High blood sugar",
+  "hi": "ब्लड शुगर बढ़ना"
+ },
+ "high_calcium": {
+  "en": "High calcium in blood",
+  "hi": "खून में कैल्शियम बढ़ना"
+ },
+ "high_potassium": {
+  "en": "High potassium in blood",
+  "hi": "खून में पोटैशियम बढ़ना"
+ },
+ "hoarse_voice": {
+  "en": "Hoarse voice",
+  "hi": "आवाज़ बैठना"
+ },
+ "increased_appetite": {
+  "en": "Feeling more hungry",
+  "hi": "भूख बढ़ना"
+ },
+ "indigestion": {
+  "en": "Indigestion or heartburn",
+  "hi": "अपच या सीने में जलन"
+ },
+ "irregular_heartbeat": {
+  "en": "Irregular heartbeat",
+  "hi": "दिल की धड़कन अनियमित होना"
+ },
+ "itching": {
+  "en": "Itching",
+  "hi": "खुजली"
+ },
+ "joint_pain": {
+  "en": "Joint pain",
+  "hi": "जोड़ों में दर्द"
+ },
+ "ketoacidosis": {
+  "en": "Ketoacidosis (very thirsty, confused)",
+  "hi": "कीटोएसिडोसिस (बहुत प्यास, उलझन)"
+ },
+ "kidney_injury": {
+  "en": "Kidney damage",
+  "hi": "गुर्दे को नुकसान"
+ },
+ "lactic_acidosis": {
+  "en": "Acid build-up in blood (lactic acidosis)",
+  "hi": "खून में एसिड बढ़ना (लैक्टिक एसिडोसिस)"
+ },
+ "liver_injury": {
+  "en": "Liver damage (yellow eyes or skin)",
+  "hi": "लिवर को नुकसान (आँखें या त्वचा पीली)"
+ },
+ "loss_of_appetite": {
+  "en": "Loss of appetite",
+  "hi": "भूख कम लगना"
+ },
+ "low_blood_counts": {
+  "en": "Low blood cell counts (infections, weakness)",
+  "hi": "खून की कोशिकाएँ कम होना"
+ },
+ "low_blood_pressure_effect": {
+  "en": "Low blood pressure",
+  "hi": "ब्लड प्रेशर कम होना"
+ },
+ "low_blood_sugar": {
+  "en": "Low blood sugar",
+  "hi": "ब्लड शुगर कम होना"
+ },
+ "low_magnesium": {
+  "en": "Low magnesium in blood",
+  "hi": "खून में मैग्नीशियम कम होना"
+ },
+ "low_mood": {
+  "en": "Low mood",
+  "hi": "मन उदास रहना"
+ },
+ "low_potassium": {
+  "en": "Low salts in blood (potassium, sodium)",
+  "hi": "खून में पोटैशियम या सोडियम कम होना"
+ },
+ "lung_damage": {
+  "en": "Lung damage (cough, breathlessness)",
+  "hi": "फेफड़ों को नुकसान (खाँसी, साँस फूलना)"
+ },
+ "memory_problems": {
+  "en": "Memory or confusion problems",
+  "hi": "याददाश्त की दिक्कत या उलझन"
+ },
+ "mood_changes": {
+  "en": "Mood or behaviour changes",
+  "hi": "मूड या व्यवहार में बदलाव"
+ },
+ "movement_problems": {
+  "en": "Unusual body movements",
+  "hi": "शरीर में बेकाबू हरकतें"
+ },
+ "muscle_damage": {
+  "en": "Serious muscle damage",
+  "hi": "मांसपेशियों को गंभीर नुकसान"
+ },
+ "muscle_pain": {
+  "en": "Muscle pain",
+  "hi": "मांसपेशियों में दर्द"
+ },
+ "nausea": {
+  "en": "Feeling sick",
+  "hi": "जी मिचलाना"
+ },
+ "nerve_damage": {
+  "en": "Tingling or numbness (nerve damage)",
+  "hi": "झुनझुनी या सुन्नपन (नस को नुकसान)"
+ },
+ "nervousness": {
+  "en": "Feeling nervous or restless",
+  "hi": "घबराहट या बेचैनी"
+ },
+ "nosebleed": {
+  "en": "Nosebleed",
+  "hi": "नाक से खून"
+ },
+ "oral_thrush": {
+  "en": "Fungal infection in the mouth",
+  "hi": "मुँह में फफूंद का संक्रमण"
+ },
+ "painful_erection": {
+  "en": "Erection lasting too long",
+  "hi": "लंबे समय तक इरेक्शन"
+ },
+ "palpitations": {
+  "en": "Fast or pounding heartbeat",
+  "hi": "दिल तेज़ धड़कना"
+ },
+ "pancreatitis": {
+  "en": "Swollen pancreas (severe stomach pain)",
+  "hi": "अग्न्याशय में सूजन (तेज़ पेट दर्द)"
+ },
+ "period_changes": {
+  "en": "Changes in periods",
+  "hi": "माहवारी में बदलाव"
+ },
+ "rash": {
+  "en": "Skin rash",
+  "hi": "त्वचा पर दाने"
+ },
+ "respiratory_infection": {
+  "en": "Cold or chest infection",
+  "hi": "सर्दी या छाती का संक्रमण"
+ },
+ "seizures": {
+  "en": "Fits (seizures)",
+  "hi": "दौरे पड़ना"
+ },
+ "serious_infection": {
+  "en": "Serious infections",
+  "hi": "गंभीर संक्रमण"
+ },
+ "serotonin_syndrome": {
+  "en": "Serotonin syndrome (fever, shaking, confusion)",
+  "hi": "सेरोटोनिन सिंड्रोम (बुखार, कंपन, उलझन)"
+ },
+ "severe_allergy": {
+  "en": "Severe allergic reaction (swelling, trouble breathing)",
+  "hi": "गंभीर एलर्जी (सूजन, साँस में दिक्कत)"
+ },
+ "severe_skin_reaction": {
+  "en": "Severe skin reaction (blisters, peeling)",
+  "hi": "त्वचा की गंभीर प्रतिक्रिया (छाले, छिलना)"
+ },
+ "sexual_problems": {
+  "en": "Sexual problems",
+  "hi": "यौन समस्याएँ"
+ },
+ "shaking": {
+  "en": "Shaking hands or body",
+  "hi": "हाथ या शरीर काँपना"
+ },
+ "skin_irritation": {
+  "en": "Irritation where applied",
+  "hi": "लगाने की जगह पर जलन"
+ },
+ "sleep_problems": {
+  "en": "Trouble sleeping",
+  "hi": "नींद न आना"
+ },
+ "sleepiness": {
+  "en": "Feeling sleepy",
+  "hi": "नींद आना"
+ },
+ "slow_heartbeat": {
+  "en": "Slow heartbeat",
+  "hi": "दिल धीमा धड़कना"
+ },
+ "sore_throat": {
+  "en": "Sore throat",
+  "hi": "गले में खराश"
+ },
+ "stomach_bleeding": {
+  "en": "Stomach bleeding or ulcer",
+  "hi": "पेट में अल्सर या खून बहना"
+ },
+ "stomach_pain": {
+  "en": "Stomach pain",
+  "hi": "पेट दर्द"
+ },
+ "suicidal_thoughts": {
+  "en": "Thoughts of self-harm",
+  "hi": "खुद को नुकसान पहुँचाने के विचार"
+ },
+ "sun_sensitivity": {
+  "en": "Skin burns easily in sun",
+  "hi": "धूप से त्वचा जलना"
+ },
+ "sweating": {
+  "en": "Sweating more than usual",
+  "hi": "ज़्यादा पसीना"
+ },
+ "swelling": {
+  "en": "Swollen ankles or body",
+  "hi": "पैरों या शरीर में सूजन"
+ },
+ "taste_change": {
+  "en": "Change in taste",
+  "hi": "स्वाद बदलना"
+ },
+ "tendon_damage": {
+  "en": "Tendon pain or rupture",
+  "hi": "नस (टेंडन) में दर्द या टूटना"
+ },
+ "thrush": {
+  "en": "Fungal infection (thrush)",
+  "hi": "फफूंद (यीस्ट) संक्रमण"
+ },
+ "thyroid_problems": {
+  "en": "Thyroid problems",
+  "hi": "थायरॉइड की गड़बड़ी"
+ },
+ "tiredness": {
+  "en": "Tiredness or weakness",
+  "hi": "थकान या कमज़ोरी"
+ },
+ "trouble_urinating": {
+  "en": "Trouble passing urine",
+  "hi": "पेशाब करने में दिक्कत"
+ },
+ "vitamin_b12_low": {
+  "en": "Low vitamin B12",
+  "hi": "विटामिन B12 की कमी"
+ },
+ "vomiting": {
+  "en": "Vomiting",
+  "hi": "उल्टी"
+ },
+ "weak_bones": {
+  "en": "Weak bones",
+  "hi": "हड्डियाँ कमज़ोर होना"
+ },
+ "weight_change": {
+  "en": "Change in weight",
+  "hi": "वज़न में बदलाव"
+ },
+ "weight_gain": {
+  "en": "Weight gain",
+  "hi": "वज़न बढ़ना"
+ },
+ "wind_bloating": {
+  "en": "Gas or bloating",
+  "hi": "गैस या पेट फूलना"
+ }
+}
