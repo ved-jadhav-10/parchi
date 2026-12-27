@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useReducer, useRef, useState } from 'react'
 import { loadAyurveda, loadCompounds, loadIngredients } from '../../shared/data'
+import { startOffline } from '../../shared/offline'
 import { parseList } from '../identify'
 import type { Reference } from '../composition'
 import { getMatcher } from './client'
@@ -47,6 +48,7 @@ export function useMyList() {
     Promise.all([getMatcher().load(), loadIngredients(), loadCompounds(), herbal]).then(([matcher, ingredients, compounds, ayurveda]) => {
       setReference({ ingredients: ingredients.ingredients, compounds, ayurveda: matcher.ayurveda ? ayurveda : null })
       setLoad('ready')
+      startOffline()
       for (const e of entries.current) if (!e.item && !asked.current.has(e.key)) lookUp(e)
     }, fail)
   }, [fail, lookUp])

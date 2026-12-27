@@ -10,7 +10,9 @@ export default defineConfig({
   timeout: 30_000,
   reporter: 'list',
   // Uses the browser already installed on the machine; PW_CHANNEL=chrome to switch.
-  use: { baseURL: `http://localhost:${port}`, channel: process.env.PW_CHANNEL ?? 'msedge', locale: 'en-IN', trace: 'retain-on-failure' },
+  use: { baseURL: `http://localhost:${port}`, channel: process.env.PW_CHANNEL ?? 'msedge', locale: 'en-IN', trace: 'retain-on-failure',
+    // the offline worker would answer in place of the routes the specs set; its own specs allow it
+    serviceWorkers: 'block' },
   webServer: {
     command: `npm run build && npm run preview -- --port ${port} --strictPort`,
     url: `http://localhost:${port}`,

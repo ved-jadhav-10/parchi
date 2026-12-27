@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useRef, useState, type Dispatch } from 'react'
+import { beforeUpdateReload } from '../../shared/offline'
 import type { Reference } from '../composition'
 import { toSaved } from './restore'
 import type { Action, Entry } from './state'
-import { eraseStored, KEY, parseSaved, readStored, sameItems, serialise, writeStored, type SavedItem } from './storage'
+import { dropCarried, eraseStored, keepCarried, KEY, parseSaved, readCarried, readStored, sameItems, serialise, writeStored, type SavedItem } from './storage'
 
 /** 'elsewhere': another tab changed the saved list, so this one does not write over it. */
 export type SaveStatus = 'off' | 'on' | 'elsewhere' | 'newer'
@@ -18,6 +19,15 @@ export interface Opened {
 
 /** Reads what was saved, once, before the first render. */
 export function openSaved(): Opened {
+  const saved = openStored()
+  const carried = readCarried()
+  if (!carried) return saved
+  // the list as it was before the reload for a new version; if it differed from the saved one, it still does
+  const status = carried.status === 'off' || saved.status === 'off' ? 'off' : carried.status === 'on' ? 'on' : 'elsewhere'
+  return { ...saved, status, problem: null, items: carried.items }
+}
+
+function openStored(): Opened {
   const text = readStored()
   const none: Opened = { status: 'off', problem: null, items: [], text: null }
   if (text === null || text === undefined) return none
@@ -31,6 +41,9 @@ export function useSaving(opened: Opened, entries: Entry[], reference: Reference
   const [status, setStatus] = useState(opened.status)
   const [problem, setProblem] = useState(opened.problem)
   const seen = useRef(opened.text)
+
+  // once the list is in memory again
+  useEffect(dropCarried, [])
 
   // what cannot be read is not worth keeping on a shared phone
   useEffect(() => {
@@ -69,6 +82,8 @@ export function useSaving(opened: Opened, entries: Entry[], reference: Reference
     setProblem(null)
     return true
   }, [])
+
+  useEffect(() => beforeUpdateReload(() => !entries.length || keepCarried(status, current())), [status, entries.length, current])
 
   useEffect(() => {
     if (status !== 'on' || !ready) return

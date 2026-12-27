@@ -102,3 +102,33 @@ export function eraseStored(): boolean {
     return false
   }
 }
+
+// For the one reload into a new version, in this tab only, so that a list that is not saved is not lost.
+const CARRY = 'parchi.carry'
+
+export function keepCarried(status: string, list: string): boolean {
+  try {
+    sessionStorage.setItem(CARRY, JSON.stringify({ status, list }))
+    return true
+  } catch {
+    return false
+  }
+}
+
+export function readCarried(): { status: string; items: SavedItem[] } | null {
+  try {
+    const { status, list } = JSON.parse(sessionStorage.getItem(CARRY)!) as { status: string; list: string }
+    const parsed = parseSaved(list)
+    return parsed.state === 'ok' ? { status, items: parsed.items } : null
+  } catch {
+    return null
+  }
+}
+
+export function dropCarried(): void {
+  try {
+    sessionStorage.removeItem(CARRY)
+  } catch {
+    // nothing was kept, then
+  }
+}

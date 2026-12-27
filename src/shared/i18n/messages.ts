@@ -20,6 +20,16 @@ export const messages = {
   retry: { en: 'Try again', hi: 'फिर कोशिश करें' },
   crashed: { en: 'Something went wrong on this page.', hi: 'इस पेज पर कुछ गड़बड़ हो गई।' },
   reload: { en: 'Reload the page', hi: 'पेज दोबारा खोलें' },
+  goToList: { en: 'Go to the list', hi: 'सूची पर जाएँ' },
+  addedMany: { en: '{count} items added.', hi: '{count} चीज़ें जोड़ी गईं।' },
+  addedToCheck: { en: '{count} to check.', hi: '{count} को जाँचना है।' },
+  updateReady: { en: 'A new version is ready.', hi: 'नया संस्करण तैयार है।' },
+  updateKeeps: { en: 'Your list will still be here after you reload.', hi: 'पेज दोबारा खोलने पर आपकी सूची बनी रहेगी।' },
+  updateNotKept: {
+    en: 'Your list could not be kept for a reload. Print or note it first, then reload the page yourself.',
+    hi: 'दोबारा खोलने के लिए आपकी सूची रखी नहीं जा सकी। पहले उसे छाप लें या लिख लें, फिर पेज खुद दोबारा खोलें।',
+  },
+  updateReload: { en: 'Reload', hi: 'दोबारा खोलें' },
 
   slipTitle: { en: 'Your parchi', hi: 'आपकी पर्ची' },
   slipCountOne: { en: '1 item', hi: '1 चीज़' },

@@ -3,6 +3,7 @@ import { createReadStream, readdirSync, readFileSync, statSync } from 'node:fs'
 import { extname, join } from 'node:path'
 import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
+import { offline } from './scripts/offline-plugin.ts'
 
 /**
  * The files the scan feature's two readers fetch at run time, copied from node_modules to /vendor so that nothing comes
@@ -46,7 +47,7 @@ function scanFiles(): Plugin {
 }
 
 export default defineConfig({
-  plugins: [react(), scanFiles()],
+  plugins: [react(), scanFiles(), offline()],
   worker: { format: 'es' },
   // Several suites index the 32k brands; in parallel they can pass the 5 s default on a busy machine.
   test: { include: ['src/**/*.test.{ts,tsx}'], testTimeout: 20000, hookTimeout: 20000 },

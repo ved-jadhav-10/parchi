@@ -3,6 +3,7 @@ import { MyList } from '../features/my-list'
 import { Sources } from '../features/sources'
 import { useI18n } from '../shared/i18n'
 import { Header } from './Header'
+import { UpdateBar } from './UpdateBar'
 import { useRoute } from './useRoute'
 import './app.css'
 
@@ -23,6 +24,7 @@ export function App() {
   return (
     <div className="page">
       <Header />
+      <UpdateBar />
       <main>
         {/* hidden, not removed, so that the list survives a visit to the other page */}
         <div hidden={route !== 'list'}>
