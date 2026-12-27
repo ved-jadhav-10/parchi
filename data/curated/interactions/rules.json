@@ -1,0 +1,3337 @@
+{
+ "schema": 1,
+ "rules": [
+  {
+   "id": "anticoagulant_nsaid",
+   "a": [
+    "acenocoumarol",
+    "warfarin"
+   ],
+   "b": [
+    "aceclofenac",
+    "celecoxib",
+    "dexibuprofen",
+    "dexketoprofen",
+    "diclofenac",
+    "etodolac",
+    "etoricoxib",
+    "flurbiprofen",
+    "ibuprofen",
+    "indometacin",
+    "ketoprofen",
+    "ketorolac",
+    "lornoxicam",
+    "mefenamic_acid",
+    "meloxicam",
+    "naproxen",
+    "nimesulide",
+    "parecoxib",
+    "piroxicam",
+    "rofecoxib",
+    "s_etodolac",
+    "tolfenamic_acid",
+    "zaltoprofen"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "The risk of serious bleeding, including in the stomach, can rise.",
+    "hi": "पेट सहित शरीर में गंभीर रक्तस्राव का खतरा बढ़ सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: warfarin (Jantoven)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730"
+    },
+    {
+     "label": "UK product information: acenocoumarol (Sinthrome)",
+     "url": "https://www.medicines.org.uk/emc/product/2058/smpc"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+     "quote": "take other medicines that increase your risk of bleeding, including: a medicine that contains heparin",
+     "covers": [
+      "warfarin"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+     "quote": "nonsteroidal anti-inflammatory drugs (NSAIDs)",
+     "covers": [
+      "warfarin",
+      "aceclofenac",
+      "celecoxib",
+      "dexibuprofen",
+      "dexketoprofen",
+      "diclofenac",
+      "etodolac",
+      "etoricoxib",
+      "flurbiprofen",
+      "ibuprofen",
+      "indometacin",
+      "ketoprofen",
+      "ketorolac",
+      "lornoxicam",
+      "mefenamic_acid",
+      "meloxicam",
+      "naproxen",
+      "nimesulide",
+      "parecoxib",
+      "piroxicam",
+      "rofecoxib",
+      "s_etodolac",
+      "tolfenamic_acid",
+      "zaltoprofen"
+     ]
+    },
+    {
+     "source_url": "https://www.medicines.org.uk/emc/product/2058/smpc",
+     "quote": "other non-steroidal anti-inflammatory drugs (NSAIDs) including COX-2 inhibitors",
+     "covers": [
+      "acenocoumarol",
+      "aceclofenac",
+      "celecoxib",
+      "dexibuprofen",
+      "dexketoprofen",
+      "diclofenac",
+      "etodolac",
+      "etoricoxib",
+      "flurbiprofen",
+      "ibuprofen",
+      "indometacin",
+      "ketoprofen",
+      "ketorolac",
+      "lornoxicam",
+      "mefenamic_acid",
+      "meloxicam",
+      "naproxen",
+      "nimesulide",
+      "parecoxib",
+      "piroxicam",
+      "rofecoxib",
+      "s_etodolac",
+      "tolfenamic_acid",
+      "zaltoprofen"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "anticoagulant_antiplatelet",
+   "a": [
+    "acenocoumarol",
+    "warfarin"
+   ],
+   "b": [
+    "aspirin",
+    "clopidogrel",
+    "prasugrel"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Both thin the blood, so the risk of serious bleeding can rise.",
+    "hi": "दोनों खून को पतला करती हैं, इसलिए गंभीर रक्तस्राव का खतरा बढ़ सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: warfarin (Jantoven)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730"
+    },
+    {
+     "label": "UK product information: acenocoumarol (Sinthrome)",
+     "url": "https://www.medicines.org.uk/emc/product/2058/smpc"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+     "quote": "Antiplatelet Agents aspirin, cilostazol, clopidogrel, dipyridamole, prasugrel, ticlopidine",
+     "covers": [
+      "warfarin",
+      "aspirin",
+      "clopidogrel",
+      "prasugrel"
+     ]
+    },
+    {
+     "source_url": "https://www.medicines.org.uk/emc/product/2058/smpc",
+     "quote": "platelet-aggregation inhibitors (e.g. dipyridamole, clopidogrel), salicylic acid and its derivatives, (e.g. acetylsalicylic acid",
+     "covers": [
+      "acenocoumarol",
+      "aspirin",
+      "clopidogrel",
+      "prasugrel"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "coumarin_metronidazole",
+   "a": [
+    "acenocoumarol",
+    "warfarin"
+   ],
+   "b": [
+    "metronidazole"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Metronidazole can make the blood thinner work more strongly, so bleeding can happen more easily.",
+    "hi": "मेट्रोनिडाज़ोल खून पतला करने वाली दवा का असर बढ़ा सकती है, जिससे रक्तस्राव आसानी से हो सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: metronidazole (Flagyl)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2883ca1-5a9a-4259-9d80-46ab67274384"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2883ca1-5a9a-4259-9d80-46ab67274384",
+     "quote": "Metronidazole has been reported to potentiate the anticoagulant effect of warfarin and other oral coumarin anticoagulants",
+     "covers": [
+      "acenocoumarol",
+      "warfarin",
+      "metronidazole"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "coumarin_fluconazole",
+   "a": [
+    "acenocoumarol",
+    "warfarin"
+   ],
+   "b": [
+    "fluconazole"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Fluconazole can make the blood thinner work more strongly, so bleeding can happen more easily.",
+    "hi": "फ्लुकोनाज़ोल खून पतला करने वाली दवा का असर बढ़ा सकती है, जिससे रक्तस्राव आसानी से हो सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: fluconazole (Diflucan)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f694c617-3383-416c-91b6-b94fda371204"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f694c617-3383-416c-91b6-b94fda371204",
+     "quote": "Prothrombin time may be increased in patients receiving concomitant DIFLUCAN and coumarin-type anticoagulants",
+     "covers": [
+      "acenocoumarol",
+      "warfarin",
+      "fluconazole"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "clopidogrel_nsaid",
+   "a": [
+    "clopidogrel"
+   ],
+   "b": [
+    "aceclofenac",
+    "celecoxib",
+    "dexibuprofen",
+    "dexketoprofen",
+    "diclofenac",
+    "etodolac",
+    "etoricoxib",
+    "flurbiprofen",
+    "ibuprofen",
+    "indometacin",
+    "ketoprofen",
+    "ketorolac",
+    "lornoxicam",
+    "mefenamic_acid",
+    "meloxicam",
+    "naproxen",
+    "nimesulide",
+    "parecoxib",
+    "piroxicam",
+    "rofecoxib",
+    "s_etodolac",
+    "tolfenamic_acid",
+    "zaltoprofen"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "The risk of bleeding in the stomach or gut can rise.",
+    "hi": "पेट या आंत में रक्तस्राव का खतरा बढ़ सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: clopidogrel (Plavix)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227",
+     "quote": "Coadministration of Plavix and NSAIDs increases the risk of gastrointestinal bleeding.",
+     "covers": [
+      "clopidogrel",
+      "aceclofenac",
+      "celecoxib",
+      "dexibuprofen",
+      "dexketoprofen",
+      "diclofenac",
+      "etodolac",
+      "etoricoxib",
+      "flurbiprofen",
+      "ibuprofen",
+      "indometacin",
+      "ketoprofen",
+      "ketorolac",
+      "lornoxicam",
+      "mefenamic_acid",
+      "meloxicam",
+      "naproxen",
+      "nimesulide",
+      "parecoxib",
+      "piroxicam",
+      "rofecoxib",
+      "s_etodolac",
+      "tolfenamic_acid",
+      "zaltoprofen"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "clopidogrel_omeprazole",
+   "a": [
+    "clopidogrel"
+   ],
+   "b": [
+    "esomeprazole",
+    "omeprazole"
+   ],
+   "severity": "major",
+   "kind": "reduces_effect",
+   "reduces": [
+    "clopidogrel"
+   ],
+   "effect": {
+    "en": "Clopidogrel may work less well, so it may protect less against clots.",
+    "hi": "क्लोपिडोग्रेल का असर कम हो सकता है, जिससे खून के थक्के से बचाव घट सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: clopidogrel (Plavix)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227",
+     "quote": "Avoid concomitant use of Plavix with omeprazole or esomeprazole because both significantly reduce the antiplatelet",
+     "covers": [
+      "clopidogrel",
+      "omeprazole",
+      "esomeprazole"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "ibuprofen_aspirin",
+   "a": [
+    "ibuprofen"
+   ],
+   "b": [
+    "aspirin"
+   ],
+   "severity": "major",
+   "kind": "reduces_effect",
+   "reduces": [
+    "aspirin"
+   ],
+   "effect": {
+    "en": "Ibuprofen can get in the way of aspirin, so low-dose aspirin may protect the heart less.",
+    "hi": "आइबुप्रोफेन एस्पिरिन के काम में रुकावट डाल सकती है, जिससे कम खुराक वाली एस्पिरिन दिल की कम रक्षा कर सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: ibuprofen tablets",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e67aef4-c3ac-232a-e063-6394a90a3a85"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e67aef4-c3ac-232a-e063-6394a90a3a85",
+     "quote": "studies have demonstrated interference with the antiplatelet activity of aspirin when ibuprofen 400 mg, given three times daily",
+     "covers": [
+      "ibuprofen",
+      "aspirin"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "aceclofenac_aspirin",
+   "a": [
+    "aceclofenac"
+   ],
+   "b": [
+    "aspirin"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Side effects such as bleeding in the stomach or gut become more likely.",
+    "hi": "पेट या आंत में रक्तस्राव जैसे दुष्प्रभावों की आशंका बढ़ जाती है।"
+   },
+   "sources": [
+    {
+     "label": "UK product information: aceclofenac",
+     "url": "https://www.medicines.org.uk/emc/product/6578/smpc"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://www.medicines.org.uk/emc/product/6578/smpc",
+     "quote": "Avoid concomitant use of two or more NSAIDs (including aspirin) as this may increase the risk of adverse effects, including GI bleeding",
+     "covers": [
+      "aceclofenac",
+      "aspirin"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "etoricoxib_aspirin",
+   "a": [
+    "etoricoxib"
+   ],
+   "b": [
+    "aspirin"
+   ],
+   "severity": "moderate",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Stomach or gut ulcers may become more likely.",
+    "hi": "पेट या आंत में अल्सर होने की आशंका बढ़ सकती है।"
+   },
+   "sources": [
+    {
+     "label": "UK product information: etoricoxib",
+     "url": "https://www.medicines.org.uk/emc/product/100657/smpc"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://www.medicines.org.uk/emc/product/100657/smpc",
+     "quote": "concomitant administration of low-dose acetylsalicylic acid with etoricoxib may result in an increased rate of GI ulceration",
+     "covers": [
+      "etoricoxib",
+      "aspirin"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "ssri_bleeding",
+   "a": [
+    "escitalopram",
+    "fluoxetine",
+    "paroxetine",
+    "sertraline",
+    "fluvoxamine"
+   ],
+   "b": [
+    "aspirin",
+    "aceclofenac",
+    "celecoxib",
+    "dexibuprofen",
+    "dexketoprofen",
+    "diclofenac",
+    "etodolac",
+    "etoricoxib",
+    "flurbiprofen",
+    "ibuprofen",
+    "indometacin",
+    "ketoprofen",
+    "ketorolac",
+    "lornoxicam",
+    "mefenamic_acid",
+    "meloxicam",
+    "naproxen",
+    "nimesulide",
+    "parecoxib",
+    "piroxicam",
+    "rofecoxib",
+    "s_etodolac",
+    "tolfenamic_acid",
+    "zaltoprofen"
+   ],
+   "severity": "moderate",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Together they can make bleeding, for example in the stomach, more likely.",
+    "hi": "साथ लेने पर रक्तस्राव (जैसे पेट में) होने की आशंका बढ़ सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: fluoxetine (Prozac)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c88f33ed-6dfb-4c5e-bc01-d8e36dd97299"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c88f33ed-6dfb-4c5e-bc01-d8e36dd97299",
+     "quote": "SNRIs and SSRIs, including fluoxetine, may increase the risk of bleeding reactions. Concomitant use of aspirin, nonsteroidal anti-inflammatory drugs",
+     "covers": [
+      "escitalopram",
+      "fluoxetine",
+      "paroxetine",
+      "sertraline",
+      "fluvoxamine",
+      "aspirin",
+      "aceclofenac",
+      "celecoxib",
+      "dexibuprofen",
+      "dexketoprofen",
+      "diclofenac",
+      "etodolac",
+      "etoricoxib",
+      "flurbiprofen",
+      "ibuprofen",
+      "indometacin",
+      "ketoprofen",
+      "ketorolac",
+      "lornoxicam",
+      "mefenamic_acid",
+      "meloxicam",
+      "naproxen",
+      "nimesulide",
+      "parecoxib",
+      "piroxicam",
+      "rofecoxib",
+      "s_etodolac",
+      "tolfenamic_acid",
+      "zaltoprofen"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "nsaid_ras",
+   "a": [
+    "aceclofenac",
+    "celecoxib",
+    "dexibuprofen",
+    "dexketoprofen",
+    "diclofenac",
+    "etodolac",
+    "etoricoxib",
+    "flurbiprofen",
+    "ibuprofen",
+    "indometacin",
+    "ketoprofen",
+    "ketorolac",
+    "lornoxicam",
+    "mefenamic_acid",
+    "meloxicam",
+    "naproxen",
+    "nimesulide",
+    "parecoxib",
+    "piroxicam",
+    "rofecoxib",
+    "s_etodolac",
+    "tolfenamic_acid",
+    "zaltoprofen"
+   ],
+   "b": [
+    "benazepril",
+    "enalapril",
+    "lisinopril",
+    "perindopril_erbumine",
+    "quinapril",
+    "ramipril",
+    "irbesartan",
+    "losartan",
+    "olmesartan",
+    "telmisartan",
+    "valsartan"
+   ],
+   "severity": "moderate",
+   "kind": "reduces_effect",
+   "reduces": [
+    "benazepril",
+    "enalapril",
+    "lisinopril",
+    "perindopril_erbumine",
+    "quinapril",
+    "ramipril",
+    "irbesartan",
+    "losartan",
+    "olmesartan",
+    "telmisartan",
+    "valsartan"
+   ],
+   "effect": {
+    "en": "The painkiller can weaken the blood pressure medicine and can strain the kidneys.",
+    "hi": "दर्द की दवा ब्लड प्रेशर की दवा का असर घटा सकती है और गुर्दों पर ज़ोर डाल सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: lisinopril",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43e2c8d1-3704-4323-bcaf-f582572b81f7"
+    },
+    {
+     "label": "US label: telmisartan with hydrochlorothiazide (Micardis HCT)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b078dae2-664d-4144-847a-3b9d9b557402"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43e2c8d1-3704-4323-bcaf-f582572b81f7",
+     "quote": "The antihypertensive effect of ACE inhibitors, including lisinopril, may be attenuated by NSAIDs.",
+     "covers": [
+      "benazepril",
+      "enalapril",
+      "lisinopril",
+      "perindopril_erbumine",
+      "quinapril",
+      "ramipril",
+      "aceclofenac",
+      "celecoxib",
+      "dexibuprofen",
+      "dexketoprofen",
+      "diclofenac",
+      "etodolac",
+      "etoricoxib",
+      "flurbiprofen",
+      "ibuprofen",
+      "indometacin",
+      "ketoprofen",
+      "ketorolac",
+      "lornoxicam",
+      "mefenamic_acid",
+      "meloxicam",
+      "naproxen",
+      "nimesulide",
+      "parecoxib",
+      "piroxicam",
+      "rofecoxib",
+      "s_etodolac",
+      "tolfenamic_acid",
+      "zaltoprofen"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b078dae2-664d-4144-847a-3b9d9b557402",
+     "quote": "co-administration of NSAIDs, including selective COX-2 inhibitors, with ARBs, including telmisartan, may result in deterioration of renal function",
+     "covers": [
+      "irbesartan",
+      "losartan",
+      "olmesartan",
+      "telmisartan",
+      "valsartan",
+      "aceclofenac",
+      "celecoxib",
+      "dexibuprofen",
+      "dexketoprofen",
+      "diclofenac",
+      "etodolac",
+      "etoricoxib",
+      "flurbiprofen",
+      "ibuprofen",
+      "indometacin",
+      "ketoprofen",
+      "ketorolac",
+      "lornoxicam",
+      "mefenamic_acid",
+      "meloxicam",
+      "naproxen",
+      "nimesulide",
+      "parecoxib",
+      "piroxicam",
+      "rofecoxib",
+      "s_etodolac",
+      "tolfenamic_acid",
+      "zaltoprofen"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "nsaid_ras_diuretic",
+   "a": [
+    "aceclofenac",
+    "celecoxib",
+    "dexibuprofen",
+    "dexketoprofen",
+    "diclofenac",
+    "etodolac",
+    "etoricoxib",
+    "flurbiprofen",
+    "ibuprofen",
+    "indometacin",
+    "ketoprofen",
+    "ketorolac",
+    "lornoxicam",
+    "mefenamic_acid",
+    "meloxicam",
+    "naproxen",
+    "nimesulide",
+    "parecoxib",
+    "piroxicam",
+    "rofecoxib",
+    "s_etodolac",
+    "tolfenamic_acid",
+    "zaltoprofen"
+   ],
+   "b": [
+    "benazepril",
+    "enalapril",
+    "lisinopril",
+    "perindopril_erbumine",
+    "quinapril",
+    "ramipril",
+    "irbesartan",
+    "losartan",
+    "olmesartan",
+    "telmisartan",
+    "valsartan"
+   ],
+   "c": [
+    "chlortalidone",
+    "furosemide",
+    "hydrochlorothiazide",
+    "spironolactone",
+    "torasemide"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "A painkiller of this type, a blood pressure medicine and a water tablet together can harm the kidneys, even causing sudden kidney failure. The risk is higher in older people, with dehydration, or if the kidneys are already weak.",
+    "hi": "इस तरह की दर्द की दवा, ब्लड प्रेशर की दवा और पेशाब बढ़ाने वाली दवा एक साथ गुर्दों को नुकसान पहुँचा सकती हैं, अचानक किडनी फेल भी हो सकती है। बुज़ुर्गों में, शरीर में पानी की कमी होने पर या गुर्दे पहले से कमज़ोर होने पर खतरा ज़्यादा है।"
+   },
+   "sources": [
+    {
+     "label": "US label: lisinopril",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43e2c8d1-3704-4323-bcaf-f582572b81f7"
+    },
+    {
+     "label": "US label: telmisartan with hydrochlorothiazide (Micardis HCT)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b078dae2-664d-4144-847a-3b9d9b557402"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43e2c8d1-3704-4323-bcaf-f582572b81f7",
+     "quote": "volume-depleted (including those on diuretic therapy), or with compromised renal function, coadministration of NSAIDs, including selective COX-2 inhibitors, with ACE inhibitors",
+     "covers": [
+      "benazepril",
+      "enalapril",
+      "lisinopril",
+      "perindopril_erbumine",
+      "quinapril",
+      "ramipril",
+      "aceclofenac",
+      "celecoxib",
+      "dexibuprofen",
+      "dexketoprofen",
+      "diclofenac",
+      "etodolac",
+      "etoricoxib",
+      "flurbiprofen",
+      "ibuprofen",
+      "indometacin",
+      "ketoprofen",
+      "ketorolac",
+      "lornoxicam",
+      "mefenamic_acid",
+      "meloxicam",
+      "naproxen",
+      "nimesulide",
+      "parecoxib",
+      "piroxicam",
+      "rofecoxib",
+      "s_etodolac",
+      "tolfenamic_acid",
+      "zaltoprofen",
+      "chlortalidone",
+      "furosemide",
+      "hydrochlorothiazide",
+      "spironolactone",
+      "torasemide"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b078dae2-664d-4144-847a-3b9d9b557402",
+     "quote": "volume-depleted (including those on diuretic therapy), or with compromised renal function, co-administration of NSAIDs, including selective COX-2 inhibitors, with ARBs",
+     "covers": [
+      "irbesartan",
+      "losartan",
+      "olmesartan",
+      "telmisartan",
+      "valsartan",
+      "aceclofenac",
+      "celecoxib",
+      "dexibuprofen",
+      "dexketoprofen",
+      "diclofenac",
+      "etodolac",
+      "etoricoxib",
+      "flurbiprofen",
+      "ibuprofen",
+      "indometacin",
+      "ketoprofen",
+      "ketorolac",
+      "lornoxicam",
+      "mefenamic_acid",
+      "meloxicam",
+      "naproxen",
+      "nimesulide",
+      "parecoxib",
+      "piroxicam",
+      "rofecoxib",
+      "s_etodolac",
+      "tolfenamic_acid",
+      "zaltoprofen",
+      "chlortalidone",
+      "furosemide",
+      "hydrochlorothiazide",
+      "spironolactone",
+      "torasemide"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b078dae2-664d-4144-847a-3b9d9b557402",
+     "quote": "may result in deterioration of renal function, including possible acute renal failure",
+     "covers": [
+      "irbesartan",
+      "losartan",
+      "olmesartan",
+      "telmisartan",
+      "valsartan",
+      "aceclofenac",
+      "celecoxib",
+      "dexibuprofen",
+      "dexketoprofen",
+      "diclofenac",
+      "etodolac",
+      "etoricoxib",
+      "flurbiprofen",
+      "ibuprofen",
+      "indometacin",
+      "ketoprofen",
+      "ketorolac",
+      "lornoxicam",
+      "mefenamic_acid",
+      "meloxicam",
+      "naproxen",
+      "nimesulide",
+      "parecoxib",
+      "piroxicam",
+      "rofecoxib",
+      "s_etodolac",
+      "tolfenamic_acid",
+      "zaltoprofen"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "nsaid_thiazide",
+   "a": [
+    "aceclofenac",
+    "celecoxib",
+    "dexibuprofen",
+    "dexketoprofen",
+    "diclofenac",
+    "etodolac",
+    "etoricoxib",
+    "flurbiprofen",
+    "ibuprofen",
+    "indometacin",
+    "ketoprofen",
+    "ketorolac",
+    "lornoxicam",
+    "mefenamic_acid",
+    "meloxicam",
+    "naproxen",
+    "nimesulide",
+    "parecoxib",
+    "piroxicam",
+    "rofecoxib",
+    "s_etodolac",
+    "tolfenamic_acid",
+    "zaltoprofen"
+   ],
+   "b": [
+    "hydrochlorothiazide"
+   ],
+   "severity": "moderate",
+   "kind": "reduces_effect",
+   "reduces": [
+    "hydrochlorothiazide"
+   ],
+   "effect": {
+    "en": "The painkiller can weaken the effect of the water tablet.",
+    "hi": "दर्द की दवा पेशाब बढ़ाने वाली दवा का असर घटा सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: telmisartan with hydrochlorothiazide (Micardis HCT)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b078dae2-664d-4144-847a-3b9d9b557402"
+    },
+    {
+     "label": "US label: ibuprofen tablets",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e67aef4-c3ac-232a-e063-6394a90a3a85"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b078dae2-664d-4144-847a-3b9d9b557402",
+     "quote": "Reduced diuretic, natriuretic, and antihypertensive effects; increased risk of renal impairment",
+     "covers": [
+      "aceclofenac",
+      "celecoxib",
+      "dexibuprofen",
+      "dexketoprofen",
+      "diclofenac",
+      "etodolac",
+      "etoricoxib",
+      "flurbiprofen",
+      "ibuprofen",
+      "indometacin",
+      "ketoprofen",
+      "ketorolac",
+      "lornoxicam",
+      "mefenamic_acid",
+      "meloxicam",
+      "naproxen",
+      "nimesulide",
+      "parecoxib",
+      "piroxicam",
+      "rofecoxib",
+      "s_etodolac",
+      "tolfenamic_acid",
+      "zaltoprofen",
+      "hydrochlorothiazide"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e67aef4-c3ac-232a-e063-6394a90a3a85",
+     "quote": "can reduce the natriuretic effect-of furosemide and thiazides in some patients",
+     "covers": [
+      "ibuprofen",
+      "hydrochlorothiazide"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "ibuprofen_furosemide",
+   "a": [
+    "ibuprofen"
+   ],
+   "b": [
+    "furosemide"
+   ],
+   "severity": "moderate",
+   "kind": "reduces_effect",
+   "reduces": [
+    "furosemide"
+   ],
+   "effect": {
+    "en": "Ibuprofen can weaken the effect of the water tablet.",
+    "hi": "आइबुप्रोफेन पेशाब बढ़ाने वाली दवा का असर घटा सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: ibuprofen tablets",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e67aef4-c3ac-232a-e063-6394a90a3a85"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e67aef4-c3ac-232a-e063-6394a90a3a85",
+     "quote": "can reduce the natriuretic effect-of furosemide and thiazides in some patients",
+     "covers": [
+      "ibuprofen",
+      "furosemide"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "aceclofenac_diuretic",
+   "a": [
+    "aceclofenac"
+   ],
+   "b": [
+    "furosemide",
+    "torasemide",
+    "chlortalidone"
+   ],
+   "severity": "moderate",
+   "kind": "reduces_effect",
+   "reduces": [
+    "furosemide",
+    "torasemide",
+    "chlortalidone"
+   ],
+   "effect": {
+    "en": "The painkiller can weaken the water tablet and can strain the kidneys.",
+    "hi": "दर्द की दवा पेशाब बढ़ाने वाली दवा का असर घटा सकती है और गुर्दों पर ज़ोर डाल सकती है।"
+   },
+   "sources": [
+    {
+     "label": "UK product information: aceclofenac",
+     "url": "https://www.medicines.org.uk/emc/product/6578/smpc"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://www.medicines.org.uk/emc/product/6578/smpc",
+     "quote": "Aceclofenac, like other NSAIDs, may inhibit the activity of diuretics. Diuretics can increase the risk of nephrotoxicity of NSAIDs.",
+     "covers": [
+      "aceclofenac",
+      "furosemide",
+      "torasemide",
+      "chlortalidone"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "ras_spironolactone",
+   "a": [
+    "benazepril",
+    "enalapril",
+    "lisinopril",
+    "perindopril_erbumine",
+    "quinapril",
+    "ramipril",
+    "irbesartan",
+    "losartan",
+    "olmesartan",
+    "telmisartan",
+    "valsartan"
+   ],
+   "b": [
+    "spironolactone"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Potassium in the blood can rise too high, which can disturb the heartbeat.",
+    "hi": "खून में पोटैशियम बहुत बढ़ सकता है, जिससे दिल की धड़कन बिगड़ सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: spironolactone (Aldactone)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc",
+     "quote": "Examples of drugs that can increase potassium include: • ACE inhibitors • angiotensin receptor blockers",
+     "covers": [
+      "benazepril",
+      "enalapril",
+      "lisinopril",
+      "perindopril_erbumine",
+      "quinapril",
+      "ramipril",
+      "irbesartan",
+      "losartan",
+      "olmesartan",
+      "telmisartan",
+      "valsartan",
+      "spironolactone"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc",
+     "quote": "Concomitant administration of ALDACTONE with potassium supplementation or drugs that can increase potassium may lead to severe hyperkalemia.",
+     "covers": [
+      "benazepril",
+      "enalapril",
+      "lisinopril",
+      "perindopril_erbumine",
+      "quinapril",
+      "ramipril",
+      "irbesartan",
+      "losartan",
+      "olmesartan",
+      "telmisartan",
+      "valsartan",
+      "spironolactone"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "ras_potassium",
+   "a": [
+    "enalapril",
+    "lisinopril",
+    "ramipril",
+    "irbesartan",
+    "losartan",
+    "olmesartan",
+    "telmisartan",
+    "valsartan"
+   ],
+   "b": [
+    "amiloride",
+    "eplerenone",
+    "potassium_chloride",
+    "potassium_citrate",
+    "potassium_magnesium_citrate",
+    "triamterene"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Potassium in the blood can rise too high, which can disturb the heartbeat.",
+    "hi": "खून में पोटैशियम बहुत बढ़ सकता है, जिससे दिल की धड़कन बिगड़ सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: ramipril",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45707435-4fc8-457e-9ff2-02d7be9b4a6e"
+    },
+    {
+     "label": "US label: enalapril (Vasotec)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39631f1f-5d19-43c1-b504-bf56d991ed97"
+    },
+    {
+     "label": "US label: lisinopril",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43e2c8d1-3704-4323-bcaf-f582572b81f7"
+    },
+    {
+     "label": "US label: valsartan (Diovan)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213"
+    },
+    {
+     "label": "US label: olmesartan (Benicar)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df"
+    },
+    {
+     "label": "US label: telmisartan with hydrochlorothiazide (Micardis HCT)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b078dae2-664d-4144-847a-3b9d9b557402"
+    },
+    {
+     "label": "US label: losartan",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e7f6b25b-ec4c-4c3a-a541-617d2d9ab393"
+    },
+    {
+     "label": "US label: irbesartan (Avapro)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45707435-4fc8-457e-9ff2-02d7be9b4a6e",
+     "quote": "Concomitant administration of ramipril capsules with potassium supplements, potassium salt substitutes, or potassium-sparing diuretics",
+     "covers": [
+      "ramipril",
+      "amiloride",
+      "eplerenone",
+      "potassium_chloride",
+      "potassium_citrate",
+      "potassium_magnesium_citrate",
+      "triamterene"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39631f1f-5d19-43c1-b504-bf56d991ed97",
+     "quote": "potassium supplements, or potassium-containing salt substitutes may lead to significant",
+     "covers": [
+      "enalapril",
+      "amiloride",
+      "eplerenone",
+      "potassium_chloride",
+      "potassium_citrate",
+      "potassium_magnesium_citrate",
+      "triamterene"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39631f1f-5d19-43c1-b504-bf56d991ed97",
+     "quote": "Potassium-sparing diuretics (e.g., spironolactone, triamterene, or amiloride)",
+     "covers": [
+      "enalapril",
+      "amiloride",
+      "eplerenone",
+      "potassium_chloride",
+      "potassium_citrate",
+      "potassium_magnesium_citrate",
+      "triamterene"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43e2c8d1-3704-4323-bcaf-f582572b81f7",
+     "quote": "concomitant use of potassium-sparing diuretics, potassium supplements and/or potassium-containing salt substitutes",
+     "covers": [
+      "lisinopril",
+      "amiloride",
+      "eplerenone",
+      "potassium_chloride",
+      "potassium_citrate",
+      "potassium_magnesium_citrate",
+      "triamterene"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213",
+     "quote": "potassium-sparing diuretics (e.g., spironolactone, triamterene, amiloride), potassium supplements, salt substitutes containing potassium",
+     "covers": [
+      "valsartan",
+      "amiloride",
+      "eplerenone",
+      "potassium_chloride",
+      "potassium_citrate",
+      "potassium_magnesium_citrate",
+      "triamterene"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df",
+     "quote": "potassium-sparing diuretics (e.g., spironolactone, triamterene, amiloride), potassium supplements, salt substitutes containing potassium",
+     "covers": [
+      "olmesartan",
+      "amiloride",
+      "eplerenone",
+      "potassium_chloride",
+      "potassium_citrate",
+      "potassium_magnesium_citrate",
+      "triamterene"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b078dae2-664d-4144-847a-3b9d9b557402",
+     "quote": "Co-administration of telmisartan with other drugs that raise serum potassium levels may result in hyperkalemia.",
+     "covers": [
+      "telmisartan",
+      "amiloride",
+      "eplerenone",
+      "potassium_chloride",
+      "potassium_citrate",
+      "potassium_magnesium_citrate",
+      "triamterene"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e7f6b25b-ec4c-4c3a-a541-617d2d9ab393",
+     "quote": "Coadministration of losartan with other drugs that raise serum potassium levels may result in hyperkalemia.",
+     "covers": [
+      "losartan",
+      "amiloride",
+      "eplerenone",
+      "potassium_chloride",
+      "potassium_citrate",
+      "potassium_magnesium_citrate",
+      "triamterene"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98",
+     "quote": "Coadministration of AVAPRO with other drugs that raise serum potassium levels may result in hyperkalemia",
+     "covers": [
+      "irbesartan",
+      "amiloride",
+      "eplerenone",
+      "potassium_chloride",
+      "potassium_citrate",
+      "potassium_magnesium_citrate",
+      "triamterene"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "ace_arb",
+   "a": [
+    "benazepril",
+    "enalapril",
+    "lisinopril",
+    "perindopril_erbumine",
+    "quinapril",
+    "ramipril"
+   ],
+   "b": [
+    "irbesartan",
+    "losartan",
+    "olmesartan",
+    "telmisartan",
+    "valsartan",
+    "azilsartan"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Two medicines that act on the same blood pressure system can cause low blood pressure, high potassium and kidney injury.",
+    "hi": "ब्लड प्रेशर के एक ही तंत्र पर काम करने वाली दो दवाएं ब्लड प्रेशर बहुत गिरा सकती हैं, पोटैशियम बढ़ा सकती हैं और गुर्दों को चोट पहुँचा सकती हैं।"
+   },
+   "sources": [
+    {
+     "label": "US label: valsartan (Diovan)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213",
+     "quote": "Dual blockade of the RAS with angiotensin receptor blockers, ACE inhibitors, or aliskiren is associated with increased risks of hypotension, hyperkalemia",
+     "covers": [
+      "benazepril",
+      "enalapril",
+      "lisinopril",
+      "perindopril_erbumine",
+      "quinapril",
+      "ramipril",
+      "irbesartan",
+      "losartan",
+      "olmesartan",
+      "telmisartan",
+      "valsartan",
+      "azilsartan"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "sacubitril_ace",
+   "a": [
+    "sacubitril"
+   ],
+   "b": [
+    "benazepril",
+    "enalapril",
+    "lisinopril",
+    "perindopril_erbumine",
+    "quinapril",
+    "ramipril"
+   ],
+   "severity": "major",
+   "kind": "contraindicated",
+   "effect": {
+    "en": "The medicine labels rule out using these together: they can cause sudden swelling of the face and throat (angioedema).",
+    "hi": "दवा की आधिकारिक जानकारी इन्हें साथ लेने से मना करती है: इनसे चेहरे और गले में अचानक सूजन (एंजियोएडिमा) हो सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: sacubitril and valsartan (Entresto)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f"
+    },
+    {
+     "label": "US label: lisinopril",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43e2c8d1-3704-4323-bcaf-f582572b81f7"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f",
+     "quote": "ENTRESTO is contraindicated with concomitant use of an angiotensin-converting enzyme (ACE) inhibitor.",
+     "covers": [
+      "sacubitril",
+      "benazepril",
+      "enalapril",
+      "lisinopril",
+      "perindopril_erbumine",
+      "quinapril",
+      "ramipril"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43e2c8d1-3704-4323-bcaf-f582572b81f7",
+     "quote": "Lisinopril tablets are contraindicated in combination with a neprilysin inhibitor (e.g., sacubitril).",
+     "covers": [
+      "sacubitril",
+      "lisinopril"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "lithium_nsaid",
+   "a": [
+    "lithium_carbonate"
+   ],
+   "b": [
+    "aceclofenac",
+    "celecoxib",
+    "dexibuprofen",
+    "dexketoprofen",
+    "diclofenac",
+    "etodolac",
+    "etoricoxib",
+    "flurbiprofen",
+    "ibuprofen",
+    "indometacin",
+    "ketoprofen",
+    "ketorolac",
+    "lornoxicam",
+    "mefenamic_acid",
+    "meloxicam",
+    "naproxen",
+    "nimesulide",
+    "parecoxib",
+    "piroxicam",
+    "rofecoxib",
+    "s_etodolac",
+    "tolfenamic_acid",
+    "zaltoprofen"
+   ],
+   "severity": "major",
+   "kind": "raises_level",
+   "effect": {
+    "en": "Lithium can build up in the blood and become toxic.",
+    "hi": "खून में लिथियम जमा होकर ज़हरीले स्तर तक पहुँच सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: lithium (Lithobid)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7f5b69a-c2a1-4586-a189-1475d41387c0"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7f5b69a-c2a1-4586-a189-1475d41387c0",
+     "quote": "lithium toxicity has resulted from interactions between a NSAID and lithium",
+     "covers": [
+      "lithium_carbonate",
+      "aceclofenac",
+      "celecoxib",
+      "dexibuprofen",
+      "dexketoprofen",
+      "diclofenac",
+      "etodolac",
+      "etoricoxib",
+      "flurbiprofen",
+      "ibuprofen",
+      "indometacin",
+      "ketoprofen",
+      "ketorolac",
+      "lornoxicam",
+      "mefenamic_acid",
+      "meloxicam",
+      "naproxen",
+      "nimesulide",
+      "parecoxib",
+      "piroxicam",
+      "rofecoxib",
+      "s_etodolac",
+      "tolfenamic_acid",
+      "zaltoprofen"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "lithium_bp",
+   "a": [
+    "lithium_carbonate"
+   ],
+   "b": [
+    "benazepril",
+    "enalapril",
+    "lisinopril",
+    "perindopril_erbumine",
+    "quinapril",
+    "ramipril",
+    "irbesartan",
+    "losartan",
+    "olmesartan",
+    "telmisartan",
+    "valsartan",
+    "chlortalidone",
+    "furosemide",
+    "hydrochlorothiazide",
+    "torasemide"
+   ],
+   "severity": "major",
+   "kind": "raises_level",
+   "effect": {
+    "en": "Lithium levels in the blood can rise.",
+    "hi": "खून में लिथियम का स्तर बढ़ सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: lithium (Lithobid)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7f5b69a-c2a1-4586-a189-1475d41387c0"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7f5b69a-c2a1-4586-a189-1475d41387c0",
+     "quote": "Diuretic-, ACE-, and ARB-induced sodium loss may increase serum lithium concentrations.",
+     "covers": [
+      "lithium_carbonate",
+      "benazepril",
+      "enalapril",
+      "lisinopril",
+      "perindopril_erbumine",
+      "quinapril",
+      "ramipril",
+      "irbesartan",
+      "losartan",
+      "olmesartan",
+      "telmisartan",
+      "valsartan",
+      "chlortalidone",
+      "furosemide",
+      "hydrochlorothiazide",
+      "spironolactone",
+      "torasemide"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "pde5_nitrate",
+   "a": [
+    "sildenafil",
+    "tadalafil"
+   ],
+   "b": [
+    "isosorbide_dinitrate",
+    "isosorbide_mononitrate",
+    "nitroglycerin"
+   ],
+   "severity": "major",
+   "kind": "contraindicated",
+   "effect": {
+    "en": "The medicine labels rule out using these together: blood pressure can fall to a dangerous level.",
+    "hi": "दवा की आधिकारिक जानकारी इन्हें साथ लेने से मना करती है: ब्लड प्रेशर खतरनाक स्तर तक गिर सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: sildenafil (Viagra)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b0be196-0c62-461c-94f4-9a35339b4501"
+    },
+    {
+     "label": "US label: tadalafil (Cialis)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b0be196-0c62-461c-94f4-9a35339b4501",
+     "quote": "Administration of VIAGRA to patients using nitric oxide donors, such as organic nitrates or organic nitrites in any form.",
+     "covers": [
+      "sildenafil",
+      "isosorbide_dinitrate",
+      "isosorbide_mononitrate",
+      "nitroglycerin"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895",
+     "quote": "Administration of CIALIS to patients using any form of organic nitrate is contraindicated.",
+     "covers": [
+      "tadalafil",
+      "isosorbide_dinitrate",
+      "isosorbide_mononitrate",
+      "nitroglycerin"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "pde5_nicorandil",
+   "a": [
+    "sildenafil",
+    "tadalafil"
+   ],
+   "b": [
+    "nicorandil"
+   ],
+   "severity": "major",
+   "kind": "contraindicated",
+   "effect": {
+    "en": "The medicine labels rule out using these together: blood pressure can fall to a dangerous level.",
+    "hi": "दवा की आधिकारिक जानकारी इन्हें साथ लेने से मना करती है: ब्लड प्रेशर खतरनाक स्तर तक गिर सकता है।"
+   },
+   "sources": [
+    {
+     "label": "UK product information: nicorandil",
+     "url": "https://www.medicines.org.uk/emc/product/652/smpc"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://www.medicines.org.uk/emc/product/652/smpc",
+     "quote": "Concurrent use of nicorandil and phosphodiesterase 5 inhibitors, e.g. sildenafil, tadalafil, vardenafil, is contraindicated",
+     "covers": [
+      "sildenafil",
+      "tadalafil",
+      "nicorandil"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "simvastatin_strong_cyp3a4",
+   "a": [
+    "simvastatin"
+   ],
+   "b": [
+    "clarithromycin",
+    "erythromycin",
+    "itraconazole",
+    "ketoconazole",
+    "posaconazole",
+    "voriconazole"
+   ],
+   "severity": "major",
+   "kind": "contraindicated",
+   "effect": {
+    "en": "The statin can build up and cause serious muscle damage.",
+    "hi": "स्टैटिन (कोलेस्ट्रॉल की दवा) शरीर में जमा होकर मांसपेशियों को गंभीर नुकसान पहुँचा सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: simvastatin (Zocor)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f55d5de-5a4f-4a39-8c84-c53976dd6af9"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f55d5de-5a4f-4a39-8c84-c53976dd6af9",
+     "quote": "Select azole anti-fungals (e.g., itraconazole, ketoconazole, posaconazole, and voriconazole), select macrolide antibiotics (e.g., erythromycin and clarithromycin)",
+     "covers": [
+      "simvastatin",
+      "clarithromycin",
+      "erythromycin",
+      "itraconazole",
+      "ketoconazole",
+      "posaconazole",
+      "voriconazole"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f55d5de-5a4f-4a39-8c84-c53976dd6af9",
+     "quote": "The concomitant use of strong CYP3A4 inhibitors with ZOCOR is contraindicated",
+     "covers": [
+      "simvastatin"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "atorvastatin_cyp3a4",
+   "a": [
+    "atorvastatin"
+   ],
+   "b": [
+    "clarithromycin",
+    "itraconazole"
+   ],
+   "severity": "major",
+   "kind": "raises_level",
+   "effect": {
+    "en": "The statin can build up and cause serious muscle damage.",
+    "hi": "स्टैटिन (कोलेस्ट्रॉल की दवा) शरीर में जमा होकर मांसपेशियों को गंभीर नुकसान पहुँचा सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: atorvastatin (Lipitor)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65"
+    },
+    {
+     "label": "US label: clarithromycin (Biaxin)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e899f4a-a2e9-445c-a0ed-6ad811e997e6"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
+     "quote": "In patients taking clarithromycin or itraconazole, do not exceed LIPITOR 20 mg",
+     "covers": [
+      "atorvastatin",
+      "clarithromycin",
+      "itraconazole"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e899f4a-a2e9-445c-a0ed-6ad811e997e6",
+     "quote": "rhabdomyolysis with simvastatin, lovastatin, and atorvastatin",
+     "covers": [
+      "atorvastatin",
+      "clarithromycin"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "simvastatin_heart_medicines",
+   "a": [
+    "simvastatin"
+   ],
+   "b": [
+    "amiodarone",
+    "amlodipine",
+    "diltiazem",
+    "verapamil"
+   ],
+   "severity": "moderate",
+   "kind": "raises_level",
+   "effect": {
+    "en": "Simvastatin levels can rise, which makes muscle damage more likely.",
+    "hi": "सिमवास्टेटिन का स्तर बढ़ सकता है, जिससे मांसपेशियों को नुकसान की आशंका बढ़ती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: simvastatin (Zocor)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f55d5de-5a4f-4a39-8c84-c53976dd6af9"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f55d5de-5a4f-4a39-8c84-c53976dd6af9",
+     "quote": "ZOCOR dosage modifications are recommended for patients taking lomitapide, verapamil, diltiazem, dronedarone, amiodarone, amlodipine or ranolazine",
+     "covers": [
+      "simvastatin",
+      "verapamil",
+      "diltiazem",
+      "amiodarone",
+      "amlodipine"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "colchicine_cyp3a4",
+   "a": [
+    "colchicine"
+   ],
+   "b": [
+    "clarithromycin",
+    "itraconazole",
+    "ketoconazole"
+   ],
+   "severity": "major",
+   "kind": "raises_level",
+   "effect": {
+    "en": "Colchicine can build up to toxic levels; this has caused deaths, mainly with kidney or liver disease.",
+    "hi": "कोल्चिसिन ज़हरीले स्तर तक जमा हो सकती है; इससे मौतें हुई हैं, खासकर गुर्दे या लिवर की बीमारी में।"
+   },
+   "sources": [
+    {
+     "label": "US label: clarithromycin (Biaxin)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e899f4a-a2e9-445c-a0ed-6ad811e997e6"
+    },
+    {
+     "label": "US label: itraconazole",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ab38a8a-3708-4b97-9f7f-8e554a15348d"
+    },
+    {
+     "label": "US label: colchicine (Colcrys)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ecaa34e-1bed-49a5-b97c-a8f8c0d885a7"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e899f4a-a2e9-445c-a0ed-6ad811e997e6",
+     "quote": "Concomitant administration of clarithromycin and colchicine is contraindicated in patients with renal or hepatic impairment",
+     "covers": [
+      "colchicine",
+      "clarithromycin"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ab38a8a-3708-4b97-9f7f-8e554a15348d",
+     "quote": "Colchicine Patients with renal or hepatic impairment: Contraindicated during and 2 weeks after itraconazole treatment.",
+     "covers": [
+      "colchicine",
+      "itraconazole"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ecaa34e-1bed-49a5-b97c-a8f8c0d885a7",
+     "quote": "Indinavir Itraconazole Ketoconazole Lopinavir/ Ritonavir",
+     "covers": [
+      "colchicine",
+      "itraconazole",
+      "ketoconazole"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ecaa34e-1bed-49a5-b97c-a8f8c0d885a7",
+     "quote": "should not be given COLCRYS in conjunction with P-gp or strong CYP3A4 inhibitors",
+     "covers": [
+      "colchicine"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "tizanidine_cyp1a2",
+   "a": [
+    "tizanidine"
+   ],
+   "b": [
+    "ciprofloxacin",
+    "fluvoxamine"
+   ],
+   "severity": "major",
+   "kind": "contraindicated",
+   "effect": {
+    "en": "The medicine labels rule out using these together: tizanidine builds up and can cause very low blood pressure and heavy drowsiness.",
+    "hi": "दवा की आधिकारिक जानकारी इन्हें साथ लेने से मना करती है: टिज़ैनिडीन जमा होकर ब्लड प्रेशर बहुत गिरा सकती है और गहरी नींद ला सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: tizanidine (Zanaflex)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60c27d35-7349-4fc6-86ad-70fffdbe3e08"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60c27d35-7349-4fc6-86ad-70fffdbe3e08",
+     "quote": "Concomitant use of Zanaflex with strong cytochrome P450 1A2 (CYP1A2) inhibitors (e.g., fluvoxamine, ciprofloxacin) is contraindicated.",
+     "covers": [
+      "tizanidine",
+      "ciprofloxacin",
+      "fluvoxamine"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "theophylline_ciprofloxacin",
+   "a": [
+    "theophylline"
+   ],
+   "b": [
+    "ciprofloxacin"
+   ],
+   "severity": "major",
+   "kind": "raises_level",
+   "effect": {
+    "en": "Theophylline levels can rise and cause toxic effects.",
+    "hi": "थियोफिलिन का स्तर बढ़कर ज़हरीले असर कर सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: theophylline",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63517422-45a0-4e78-8505-eca054068ee9"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63517422-45a0-4e78-8505-eca054068ee9",
+     "quote": "Ciprofloxacin Similar to cimetidine. 40% increase",
+     "covers": [
+      "theophylline",
+      "ciprofloxacin"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "digoxin_levels",
+   "a": [
+    "digoxin"
+   ],
+   "b": [
+    "amiodarone",
+    "clarithromycin",
+    "itraconazole",
+    "verapamil"
+   ],
+   "severity": "major",
+   "kind": "raises_level",
+   "effect": {
+    "en": "Digoxin levels can rise and become toxic.",
+    "hi": "डिगॉक्सिन का स्तर बढ़कर ज़हरीला हो सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: digoxin (Lanoxin)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc"
+    },
+    {
+     "label": "US label: verapamil",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0343397-897b-46d6-943f-a87e07e1de10"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc",
+     "quote": "Amiodarone 70% NA Measure serum digoxin concentrations before initiating concomitant drugs.",
+     "covers": [
+      "digoxin",
+      "amiodarone"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc",
+     "quote": "Clarithromycin NA 70% Dronedarone NA 150%",
+     "covers": [
+      "digoxin",
+      "clarithromycin"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc",
+     "quote": "Itraconazole 80% NA",
+     "covers": [
+      "digoxin",
+      "itraconazole"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0343397-897b-46d6-943f-a87e07e1de10",
+     "quote": "chronic verapamil treatment can increase serum digoxin levels by 50% to 75% during the first week of therapy",
+     "covers": [
+      "digoxin",
+      "verapamil"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "azathioprine_xo",
+   "a": [
+    "azathioprine"
+   ],
+   "b": [
+    "allopurinol",
+    "febuxostat"
+   ],
+   "severity": "major",
+   "kind": "raises_level",
+   "effect": {
+    "en": "Azathioprine can build up and badly lower blood cell counts.",
+    "hi": "एज़ाथायोप्रिन जमा होकर खून की कोशिकाओं को बहुत घटा सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: azathioprine (Imuran)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606101a0-6244-7eff-e053-2a91aa0acadd"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606101a0-6244-7eff-e053-2a91aa0acadd",
+     "quote": "One of the pathways for inactivation of azathioprine is inhibited by XO inhibitors (allopurinol or febuxostat).",
+     "covers": [
+      "azathioprine",
+      "allopurinol",
+      "febuxostat"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606101a0-6244-7eff-e053-2a91aa0acadd",
+     "quote": "Inhibition of XO may cause increased plasma concentrations of azathioprine or its metabolite, 6-MP, leading to toxicity.",
+     "covers": [
+      "azathioprine",
+      "allopurinol",
+      "febuxostat"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "methotrexate_sulfonamide",
+   "a": [
+    "methotrexate"
+   ],
+   "b": [
+    "sulfamethoxazole"
+   ],
+   "severity": "major",
+   "kind": "raises_level",
+   "effect": {
+    "en": "Methotrexate can build up and cause serious side effects.",
+    "hi": "मेथोट्रेक्सेट जमा होकर गंभीर दुष्प्रभाव कर सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: methotrexate (Trexall)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e942f8db-510f-44d6-acb5-b822196f5e8c"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e942f8db-510f-44d6-acb5-b822196f5e8c",
+     "quote": "may increase methotrexate plasma concentrations, which may increase the risk of methotrexate severe adverse reactions",
+     "covers": [
+      "methotrexate",
+      "sulfamethoxazole"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e942f8db-510f-44d6-acb5-b822196f5e8c",
+     "quote": "Oral or intravenous penicillin or sulfonamide antibiotics",
+     "covers": [
+      "methotrexate",
+      "sulfamethoxazole"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "methotrexate_nsaid",
+   "a": [
+    "methotrexate"
+   ],
+   "b": [
+    "aspirin",
+    "aceclofenac",
+    "celecoxib",
+    "dexibuprofen",
+    "dexketoprofen",
+    "diclofenac",
+    "etodolac",
+    "etoricoxib",
+    "flurbiprofen",
+    "ibuprofen",
+    "indometacin",
+    "ketoprofen",
+    "ketorolac",
+    "lornoxicam",
+    "mefenamic_acid",
+    "meloxicam",
+    "naproxen",
+    "nimesulide",
+    "parecoxib",
+    "piroxicam",
+    "rofecoxib",
+    "s_etodolac",
+    "tolfenamic_acid",
+    "zaltoprofen"
+   ],
+   "severity": "moderate",
+   "kind": "raises_level",
+   "effect": {
+    "en": "Painkillers of this type can raise methotrexate levels and its side effects.",
+    "hi": "इस तरह की दर्द की दवाएं मेथोट्रेक्सेट का स्तर और उसके दुष्प्रभाव बढ़ा सकती हैं।"
+   },
+   "sources": [
+    {
+     "label": "US label: methotrexate (Trexall)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e942f8db-510f-44d6-acb5-b822196f5e8c"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e942f8db-510f-44d6-acb5-b822196f5e8c",
+     "quote": "may increase methotrexate plasma concentrations, which may increase the risk of methotrexate severe adverse reactions",
+     "covers": [
+      "methotrexate"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e942f8db-510f-44d6-acb5-b822196f5e8c",
+     "quote": "Aspirin and other nonsteroidal anti-inflammatory drugs",
+     "covers": [
+      "methotrexate",
+      "aspirin",
+      "aceclofenac",
+      "celecoxib",
+      "dexibuprofen",
+      "dexketoprofen",
+      "diclofenac",
+      "etodolac",
+      "etoricoxib",
+      "flurbiprofen",
+      "ibuprofen",
+      "indometacin",
+      "ketoprofen",
+      "ketorolac",
+      "lornoxicam",
+      "mefenamic_acid",
+      "meloxicam",
+      "naproxen",
+      "nimesulide",
+      "parecoxib",
+      "piroxicam",
+      "rofecoxib",
+      "s_etodolac",
+      "tolfenamic_acid",
+      "zaltoprofen"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "rate_medicines_beta_blockers",
+   "a": [
+    "diltiazem",
+    "verapamil"
+   ],
+   "b": [
+    "atenolol",
+    "betaxolol",
+    "bisoprolol",
+    "carvedilol",
+    "labetalol",
+    "metoprolol",
+    "nebivolol",
+    "propranolol",
+    "s_metoprolol",
+    "sotalol"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "The heart can slow down too much.",
+    "hi": "दिल की धड़कन बहुत धीमी हो सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: diltiazem (Cardizem)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2"
+    },
+    {
+     "label": "US label: digoxin (Lanoxin)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+     "quote": "there may be additive effects in prolonging AV conduction when using beta-blockers or digitalis concomitantly with CARDIZEM",
+     "covers": [
+      "diltiazem",
+      "atenolol",
+      "betaxolol",
+      "bisoprolol",
+      "carvedilol",
+      "labetalol",
+      "metoprolol",
+      "nebivolol",
+      "propranolol",
+      "s_metoprolol",
+      "sotalol"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc",
+     "quote": "Beta-adrenergic blockers and calcium channel blockers Additive effects on AV node conduction can result in bradycardia",
+     "covers": [
+      "diltiazem",
+      "verapamil",
+      "atenolol",
+      "betaxolol",
+      "bisoprolol",
+      "carvedilol",
+      "labetalol",
+      "metoprolol",
+      "nebivolol",
+      "propranolol",
+      "s_metoprolol",
+      "sotalol"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "digoxin_rate",
+   "a": [
+    "digoxin"
+   ],
+   "b": [
+    "diltiazem"
+   ],
+   "severity": "moderate",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Together they can slow the heart.",
+    "hi": "साथ लेने पर दिल की धड़कन धीमी हो सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: diltiazem (Cardizem)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+     "quote": "there may be additive effects in prolonging AV conduction when using beta-blockers or digitalis concomitantly with CARDIZEM",
+     "covers": [
+      "digoxin",
+      "diltiazem"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "domperidone_cyp3a4",
+   "a": [
+    "domperidone"
+   ],
+   "b": [
+    "clarithromycin",
+    "erythromycin",
+    "fluconazole",
+    "itraconazole",
+    "ketoconazole",
+    "posaconazole",
+    "ritonavir",
+    "voriconazole"
+   ],
+   "severity": "major",
+   "kind": "contraindicated",
+   "effect": {
+    "en": "The medicine labels rule out using these together: domperidone can build up and cause a dangerous heart rhythm.",
+    "hi": "दवा की आधिकारिक जानकारी इन्हें साथ लेने से मना करती है: डोमपेरिडोन जमा होकर दिल की खतरनाक अनियमित धड़कन कर सकती है।"
+   },
+   "sources": [
+    {
+     "label": "UK product information: domperidone",
+     "url": "https://www.medicines.org.uk/emc/product/101741/smpc"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://www.medicines.org.uk/emc/product/101741/smpc",
+     "quote": "Potent CYP3A4 inhibitors (regardless of their QT prolonging effects), i.e: • protease inhibitors • systemic azole antifungals • some macrolides (erythromycin, clarithromycin",
+     "covers": [
+      "domperidone",
+      "clarithromycin",
+      "erythromycin",
+      "fluconazole",
+      "itraconazole",
+      "ketoconazole",
+      "posaconazole",
+      "ritonavir",
+      "voriconazole"
+     ]
+    },
+    {
+     "source_url": "https://www.medicines.org.uk/emc/product/101741/smpc",
+     "quote": "Co-administration with potent CYP3A4 inhibitors (regardless of their QT prolonging effects)",
+     "covers": [
+      "domperidone"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "domperidone_qt",
+   "a": [
+    "domperidone"
+   ],
+   "b": [
+    "amiodarone",
+    "escitalopram",
+    "erythromycin",
+    "haloperidol",
+    "levofloxacin",
+    "moxifloxacin",
+    "sotalol"
+   ],
+   "severity": "major",
+   "kind": "contraindicated",
+   "effect": {
+    "en": "The medicine labels rule out using these together: both can upset the heart rhythm, which can be dangerous.",
+    "hi": "दवा की आधिकारिक जानकारी इन्हें साथ लेने से मना करती है: दोनों दिल की धड़कन की लय बिगाड़ सकती हैं, जो खतरनाक हो सकता है।"
+   },
+   "sources": [
+    {
+     "label": "UK product information: domperidone",
+     "url": "https://www.medicines.org.uk/emc/product/101741/smpc"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://www.medicines.org.uk/emc/product/101741/smpc",
+     "quote": "Co-administration with QT-prolonging drugs, at the exception of apomorphine",
+     "covers": [
+      "domperidone"
+     ]
+    },
+    {
+     "source_url": "https://www.medicines.org.uk/emc/product/101741/smpc",
+     "quote": "anti-arrhythmics class III (e.g., amiodarone, dofetilide",
+     "covers": [
+      "amiodarone",
+      "sotalol"
+     ]
+    },
+    {
+     "source_url": "https://www.medicines.org.uk/emc/product/101741/smpc",
+     "quote": "certain anti-psychotics (e.g., haloperidol, pimozide, sertindole) • certain anti-depressants (e.g., citalopram, escitalopram)",
+     "covers": [
+      "haloperidol",
+      "escitalopram"
+     ]
+    },
+    {
+     "source_url": "https://www.medicines.org.uk/emc/product/101741/smpc",
+     "quote": "certain antibiotics (e.g., erythromycin, levofloxacin, moxifloxacin, spiramycin)",
+     "covers": [
+      "erythromycin",
+      "levofloxacin",
+      "moxifloxacin"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "ssri_tramadol",
+   "a": [
+    "escitalopram",
+    "fluoxetine",
+    "paroxetine",
+    "sertraline",
+    "fluvoxamine"
+   ],
+   "b": [
+    "tramadol"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Together they can cause serotonin syndrome: agitation, fever, fast heartbeat, stiff or jerking muscles.",
+    "hi": "साथ लेने पर सेरोटोनिन सिंड्रोम हो सकता है: बेचैनी, बुखार, तेज़ धड़कन, मांसपेशियों में अकड़न या झटके।"
+   },
+   "sources": [
+    {
+     "label": "US label: tramadol",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6cbd5de-8ae5-49e3-b89b-e35536b115d8"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6cbd5de-8ae5-49e3-b89b-e35536b115d8",
+     "quote": "particularly during concomitant use with serotonergic drugs. Serotonergic drugs include selective serotonin reuptake inhibitors (SSRIs)",
+     "covers": [
+      "escitalopram",
+      "fluoxetine",
+      "paroxetine",
+      "sertraline",
+      "fluvoxamine",
+      "tramadol"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "linezolid_serotonergic",
+   "a": [
+    "linezolid"
+   ],
+   "b": [
+    "escitalopram",
+    "fluoxetine",
+    "paroxetine",
+    "sertraline",
+    "fluvoxamine",
+    "tramadol"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Together they can cause serotonin syndrome: agitation, fever, fast heartbeat, stiff or jerking muscles.",
+    "hi": "साथ लेने पर सेरोटोनिन सिंड्रोम हो सकता है: बेचैनी, बुखार, तेज़ धड़कन, मांसपेशियों में अकड़न या झटके।"
+   },
+   "sources": [
+    {
+     "label": "US label: linezolid (Zyvox)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e70e63b-bfd5-478d-a8ee-8ba22c9efabd"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e70e63b-bfd5-478d-a8ee-8ba22c9efabd",
+     "quote": "concomitant serotonergic agents, including antidepressants such as selective serotonin reuptake inhibitors (SSRIs) and opioids, and ZYVOX",
+     "covers": [
+      "linezolid",
+      "escitalopram",
+      "fluoxetine",
+      "paroxetine",
+      "sertraline",
+      "fluvoxamine",
+      "tramadol"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "opioid_benzodiazepine",
+   "a": [
+    "buprenorphine",
+    "butorphanol",
+    "codeine",
+    "dextropropoxyphene",
+    "diphenoxylate",
+    "ethylmorphine",
+    "fentanyl",
+    "morphine",
+    "nalbuphine",
+    "pentazocine",
+    "pholcodine",
+    "tapentadol",
+    "tramadol"
+   ],
+   "b": [
+    "alprazolam",
+    "chlordiazepoxide",
+    "clobazam",
+    "clonazepam",
+    "diazepam",
+    "etizolam",
+    "lorazepam",
+    "midazolam",
+    "nitrazepam"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Together they can cause heavy sleepiness and slow breathing, which can be life-threatening.",
+    "hi": "साथ लेने पर बहुत ज़्यादा नींद आ सकती है और साँस धीमी पड़ सकती है, जो जानलेवा हो सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: alprazolam (Xanax)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5cf72e-3a41-41a8-9a38-80f974eca33f"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5cf72e-3a41-41a8-9a38-80f974eca33f",
+     "quote": "Concomitant use of benzodiazepines and opioids may result in profound sedation, respiratory depression, coma, and death.",
+     "covers": [
+      "buprenorphine",
+      "butorphanol",
+      "codeine",
+      "dextropropoxyphene",
+      "diphenoxylate",
+      "ethylmorphine",
+      "fentanyl",
+      "morphine",
+      "nalbuphine",
+      "pentazocine",
+      "pholcodine",
+      "tapentadol",
+      "tramadol",
+      "alprazolam",
+      "chlordiazepoxide",
+      "clobazam",
+      "clonazepam",
+      "diazepam",
+      "etizolam",
+      "lorazepam",
+      "midazolam",
+      "nitrazepam"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "opioid_gabapentinoid",
+   "a": [
+    "buprenorphine",
+    "butorphanol",
+    "codeine",
+    "dextropropoxyphene",
+    "diphenoxylate",
+    "ethylmorphine",
+    "fentanyl",
+    "morphine",
+    "nalbuphine",
+    "pentazocine",
+    "pholcodine",
+    "tapentadol",
+    "tramadol"
+   ],
+   "b": [
+    "gabapentin",
+    "pregabalin"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Together they can cause heavy sleepiness and slow breathing, which can be life-threatening.",
+    "hi": "साथ लेने पर बहुत ज़्यादा नींद आ सकती है और साँस धीमी पड़ सकती है, जो जानलेवा हो सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: gabapentin (Neurontin)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97935fd9-1d4a-43b6-a5d9-de994591187b"
+    },
+    {
+     "label": "US label: pregabalin (Lyrica)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4734e7d-5079-455e-8ff5-8f4539c998a9"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97935fd9-1d4a-43b6-a5d9-de994591187b",
+     "quote": "fatal respiratory depression when coadministered with CNS depressants, including opioids",
+     "covers": [
+      "gabapentin",
+      "buprenorphine",
+      "butorphanol",
+      "codeine",
+      "dextropropoxyphene",
+      "diphenoxylate",
+      "ethylmorphine",
+      "fentanyl",
+      "morphine",
+      "nalbuphine",
+      "pentazocine",
+      "pholcodine",
+      "tapentadol",
+      "tramadol"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4734e7d-5079-455e-8ff5-8f4539c998a9",
+     "quote": "fatal respiratory depression when co-administered with central nervous system (CNS) depressants, including opioids",
+     "covers": [
+      "pregabalin",
+      "buprenorphine",
+      "butorphanol",
+      "codeine",
+      "dextropropoxyphene",
+      "diphenoxylate",
+      "ethylmorphine",
+      "fentanyl",
+      "morphine",
+      "nalbuphine",
+      "pentazocine",
+      "pholcodine",
+      "tapentadol",
+      "tramadol"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "zolpidem_sedatives",
+   "a": [
+    "zolpidem"
+   ],
+   "b": [
+    "alprazolam",
+    "chlordiazepoxide",
+    "clobazam",
+    "clonazepam",
+    "diazepam",
+    "etizolam",
+    "lorazepam",
+    "midazolam",
+    "nitrazepam",
+    "buprenorphine",
+    "butorphanol",
+    "codeine",
+    "dextropropoxyphene",
+    "diphenoxylate",
+    "ethylmorphine",
+    "fentanyl",
+    "morphine",
+    "nalbuphine",
+    "pentazocine",
+    "pholcodine",
+    "tapentadol",
+    "tramadol"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Together they can cause much more drowsiness and poor alertness.",
+    "hi": "साथ लेने पर नींद और सुस्ती बहुत बढ़ सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: zolpidem (Ambien)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=747949c5-2c91-4909-8a07-71b6826f8e97"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=747949c5-2c91-4909-8a07-71b6826f8e97",
+     "quote": "Coadministration with other CNS depressants (e.g., benzodiazepines, opioids, tricyclic antidepressants, alcohol) increases the risk of CNS depression",
+     "covers": [
+      "zolpidem",
+      "alprazolam",
+      "chlordiazepoxide",
+      "clobazam",
+      "clonazepam",
+      "diazepam",
+      "etizolam",
+      "lorazepam",
+      "midazolam",
+      "nitrazepam",
+      "buprenorphine",
+      "butorphanol",
+      "codeine",
+      "dextropropoxyphene",
+      "diphenoxylate",
+      "ethylmorphine",
+      "fentanyl",
+      "morphine",
+      "nalbuphine",
+      "pentazocine",
+      "pholcodine",
+      "tapentadol",
+      "tramadol"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "benzodiazepine_sedating_antihistamine",
+   "a": [
+    "alprazolam",
+    "chlordiazepoxide",
+    "clobazam",
+    "clonazepam",
+    "diazepam",
+    "etizolam",
+    "lorazepam",
+    "midazolam",
+    "nitrazepam"
+   ],
+   "b": [
+    "chlorphenamine",
+    "cyproheptadine",
+    "dexchlorphenamine",
+    "dimenhydrinate",
+    "diphenhydramine",
+    "doxylamine",
+    "hydroxyzine",
+    "pheniramine",
+    "promethazine",
+    "triprolidine"
+   ],
+   "severity": "moderate",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Both cause sleepiness, so drowsiness can become much stronger.",
+    "hi": "दोनों से नींद आती है, इसलिए सुस्ती बहुत बढ़ सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: alprazolam (Xanax)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5cf72e-3a41-41a8-9a38-80f974eca33f"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5cf72e-3a41-41a8-9a38-80f974eca33f",
+     "quote": "The benzodiazepines, including alprazolam, produce additive CNS depressant effects when coadministered with other CNS depressants.",
+     "covers": [
+      "alprazolam",
+      "chlordiazepoxide",
+      "clobazam",
+      "clonazepam",
+      "diazepam",
+      "etizolam",
+      "lorazepam",
+      "midazolam",
+      "nitrazepam"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5cf72e-3a41-41a8-9a38-80f974eca33f",
+     "quote": "anticonvulsants, antihistaminics, ethanol, and other drugs which themselves produce CNS depression",
+     "covers": [
+      "alprazolam",
+      "chlordiazepoxide",
+      "clobazam",
+      "clonazepam",
+      "diazepam",
+      "etizolam",
+      "lorazepam",
+      "midazolam",
+      "nitrazepam",
+      "chlorphenamine",
+      "cyproheptadine",
+      "dexchlorphenamine",
+      "dimenhydrinate",
+      "diphenhydramine",
+      "doxylamine",
+      "hydroxyzine",
+      "pheniramine",
+      "promethazine",
+      "triprolidine"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "levothyroxine_binders",
+   "a": [
+    "levothyroxine"
+   ],
+   "b": [
+    "calcium",
+    "calcium_carbonate",
+    "calcium_citrate",
+    "calcium_citrate_malate",
+    "elemental_iron",
+    "ferrous_ascorbate",
+    "ferrous_bisglycinate",
+    "ferrous_fumarate",
+    "ferrous_sulfate",
+    "iron",
+    "aluminium_hydroxide",
+    "magaldrate",
+    "magnesium_hydroxide",
+    "sucralfate"
+   ],
+   "severity": "moderate",
+   "kind": "reduces_effect",
+   "reduces": [
+    "levothyroxine"
+   ],
+   "effect": {
+    "en": "Less levothyroxine may be absorbed, so the thyroid may be under-treated.",
+    "hi": "लेवोथायरॉक्सिन कम सोखी जा सकती है, जिससे थायरॉइड का इलाज अधूरा रह सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: levothyroxine",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=412fc3f4-d9e0-49c5-b042-a6010aea7e5e"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=412fc3f4-d9e0-49c5-b042-a6010aea7e5e",
+     "quote": "iron and calcium supplements and antacids can decrease the absorption of levothyroxine",
+     "covers": [
+      "levothyroxine",
+      "calcium",
+      "calcium_carbonate",
+      "calcium_citrate",
+      "calcium_citrate_malate",
+      "elemental_iron",
+      "ferrous_ascorbate",
+      "ferrous_bisglycinate",
+      "ferrous_fumarate",
+      "ferrous_sulfate",
+      "iron",
+      "aluminium_hydroxide",
+      "magaldrate",
+      "magnesium_hydroxide"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=412fc3f4-d9e0-49c5-b042-a6010aea7e5e",
+     "quote": "Sucralfate, antacids and proton pump inhibitors may cause hypochlorhydria, affect intragastric pH, and reduce levothyroxine absorption.",
+     "covers": [
+      "levothyroxine",
+      "sucralfate",
+      "aluminium_hydroxide",
+      "magaldrate",
+      "magnesium_hydroxide"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "ciprofloxacin_minerals",
+   "a": [
+    "ciprofloxacin"
+   ],
+   "b": [
+    "calcium",
+    "calcium_carbonate",
+    "calcium_citrate",
+    "calcium_citrate_malate",
+    "elemental_iron",
+    "ferrous_ascorbate",
+    "ferrous_bisglycinate",
+    "ferrous_fumarate",
+    "ferrous_sulfate",
+    "iron",
+    "elemental_zinc",
+    "zinc",
+    "zinc_acetate",
+    "zinc_gluconate",
+    "zinc_sulfate",
+    "zinc_sulfate_monohydrate",
+    "aluminium_hydroxide",
+    "magaldrate",
+    "magnesium_hydroxide",
+    "sucralfate"
+   ],
+   "severity": "moderate",
+   "kind": "reduces_effect",
+   "reduces": [
+    "ciprofloxacin"
+   ],
+   "effect": {
+    "en": "Less of the antibiotic may be absorbed, so the infection may not clear.",
+    "hi": "एंटीबायोटिक कम सोखी जा सकती है, जिससे संक्रमण ठीक न हो पाए।"
+   },
+   "sources": [
+    {
+     "label": "US label: ciprofloxacin",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=348e810c-e572-f3d2-e063-6394a90a0855"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=348e810c-e572-f3d2-e063-6394a90a0855",
+     "quote": "sucralfate; Videx ® (didanosine) chewable/buffered tablets or pediatric powder",
+     "covers": [
+      "ciprofloxacin",
+      "sucralfate"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=348e810c-e572-f3d2-e063-6394a90a0855",
+     "quote": "Products Containing Multivalent Cations (magnesium/aluminum antacids; polymeric phosphate binders",
+     "covers": [
+      "ciprofloxacin",
+      "aluminium_hydroxide",
+      "magaldrate",
+      "magnesium_hydroxide"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=348e810c-e572-f3d2-e063-6394a90a0855",
+     "quote": "products containing calcium, iron, or zinc and dairy products) Ciprofloxacin should be taken at least two hours before",
+     "covers": [
+      "ciprofloxacin",
+      "calcium",
+      "calcium_carbonate",
+      "calcium_citrate",
+      "calcium_citrate_malate",
+      "elemental_iron",
+      "ferrous_ascorbate",
+      "ferrous_bisglycinate",
+      "ferrous_fumarate",
+      "ferrous_sulfate",
+      "iron",
+      "elemental_zinc",
+      "zinc",
+      "zinc_acetate",
+      "zinc_gluconate",
+      "zinc_sulfate",
+      "zinc_sulfate_monohydrate"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=348e810c-e572-f3d2-e063-6394a90a0855",
+     "quote": "Decrease ciprofloxacin absorption, resulting in lower serum and urine levels",
+     "covers": [
+      "ciprofloxacin"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "levofloxacin_minerals",
+   "a": [
+    "levofloxacin"
+   ],
+   "b": [
+    "elemental_iron",
+    "ferrous_ascorbate",
+    "ferrous_bisglycinate",
+    "ferrous_fumarate",
+    "ferrous_sulfate",
+    "iron",
+    "elemental_zinc",
+    "zinc",
+    "zinc_acetate",
+    "zinc_gluconate",
+    "zinc_sulfate",
+    "zinc_sulfate_monohydrate",
+    "aluminium_hydroxide",
+    "magaldrate",
+    "magnesium_hydroxide",
+    "sucralfate"
+   ],
+   "severity": "moderate",
+   "kind": "reduces_effect",
+   "reduces": [
+    "levofloxacin"
+   ],
+   "effect": {
+    "en": "Less of the antibiotic may be absorbed, so the infection may not clear.",
+    "hi": "एंटीबायोटिक कम सोखी जा सकती है, जिससे संक्रमण ठीक न हो पाए।"
+   },
+   "sources": [
+    {
+     "label": "US label: levofloxacin",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=067e260c-dc47-4957-a9ff-5a79f17b4ca0"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=067e260c-dc47-4957-a9ff-5a79f17b4ca0",
+     "quote": "antacids containing magnesium, aluminum, as well as sucralfate, metal cations such as iron, and multivitamin preparations with zinc",
+     "covers": [
+      "levofloxacin",
+      "elemental_iron",
+      "ferrous_ascorbate",
+      "ferrous_bisglycinate",
+      "ferrous_fumarate",
+      "ferrous_sulfate",
+      "iron",
+      "elemental_zinc",
+      "zinc",
+      "zinc_acetate",
+      "zinc_gluconate",
+      "zinc_sulfate",
+      "zinc_sulfate_monohydrate",
+      "aluminium_hydroxide",
+      "magaldrate",
+      "magnesium_hydroxide",
+      "sucralfate"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=067e260c-dc47-4957-a9ff-5a79f17b4ca0",
+     "quote": "may substantially interfere with the gastrointestinal absorption of levofloxacin",
+     "covers": [
+      "levofloxacin"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "tetracyclines_minerals",
+   "a": [
+    "doxycycline",
+    "tetracycline"
+   ],
+   "b": [
+    "calcium",
+    "calcium_carbonate",
+    "calcium_citrate",
+    "calcium_citrate_malate",
+    "elemental_iron",
+    "ferrous_ascorbate",
+    "ferrous_bisglycinate",
+    "ferrous_fumarate",
+    "ferrous_sulfate",
+    "iron",
+    "aluminium_hydroxide",
+    "magaldrate",
+    "magnesium_hydroxide"
+   ],
+   "severity": "moderate",
+   "kind": "reduces_effect",
+   "reduces": [
+    "doxycycline",
+    "tetracycline"
+   ],
+   "effect": {
+    "en": "Less of the antibiotic may be absorbed, so the infection may not clear.",
+    "hi": "एंटीबायोटिक कम सोखी जा सकती है, जिससे संक्रमण ठीक न हो पाए।"
+   },
+   "sources": [
+    {
+     "label": "US label: tetracycline",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32a409a0-fea6-411a-8218-c1c7df46d664"
+    },
+    {
+     "label": "US label: doxycycline",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b70a3a12-76a2-4558-bf2c-eaa38a9ba0a0"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32a409a0-fea6-411a-8218-c1c7df46d664",
+     "quote": "Absorption of tetracyclines is impaired by antacids containing aluminum, calcium or magnesium and preparations containing iron",
+     "covers": [
+      "doxycycline",
+      "tetracycline",
+      "calcium",
+      "calcium_carbonate",
+      "calcium_citrate",
+      "calcium_citrate_malate",
+      "elemental_iron",
+      "ferrous_ascorbate",
+      "ferrous_bisglycinate",
+      "ferrous_fumarate",
+      "ferrous_sulfate",
+      "iron",
+      "aluminium_hydroxide",
+      "magaldrate",
+      "magnesium_hydroxide"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b70a3a12-76a2-4558-bf2c-eaa38a9ba0a0",
+     "quote": "Absorption of tetracyclines is impaired by antacids containing aluminum, calcium, or magnesium, and iron-containing preparations.",
+     "covers": [
+      "doxycycline",
+      "calcium",
+      "calcium_carbonate",
+      "calcium_citrate",
+      "calcium_citrate_malate",
+      "elemental_iron",
+      "ferrous_ascorbate",
+      "ferrous_bisglycinate",
+      "ferrous_fumarate",
+      "ferrous_sulfate",
+      "iron",
+      "aluminium_hydroxide",
+      "magaldrate",
+      "magnesium_hydroxide"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "sulfonylurea_fluconazole",
+   "a": [
+    "glibenclamide",
+    "glimepiride",
+    "glipizide"
+   ],
+   "b": [
+    "fluconazole"
+   ],
+   "severity": "major",
+   "kind": "adds_effect",
+   "effect": {
+    "en": "Blood sugar can fall too low.",
+    "hi": "ब्लड शुगर बहुत कम हो सकती है।"
+   },
+   "sources": [
+    {
+     "label": "US label: fluconazole (Diflucan)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f694c617-3383-416c-91b6-b94fda371204"
+    },
+    {
+     "label": "US label: glimepiride",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b74fbac-9e04-4927-9981-1e3dace89c6d"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f694c617-3383-416c-91b6-b94fda371204",
+     "quote": "Clinically significant hypoglycemia may be precipitated by the use of DIFLUCAN with oral hypoglycemic agents",
+     "covers": [
+      "glibenclamide",
+      "glipizide",
+      "fluconazole"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b74fbac-9e04-4927-9981-1e3dace89c6d",
+     "quote": "There may be an interaction between glimepiride and inhibitors (e.g., fluconazole)",
+     "covers": [
+      "glimepiride",
+      "fluconazole"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "rifampicin_contraceptives",
+   "a": [
+    "rifampicin"
+   ],
+   "b": [
+    "desogestrel",
+    "ethinylestradiol",
+    "levonorgestrel",
+    "norethisterone"
+   ],
+   "severity": "major",
+   "kind": "reduces_effect",
+   "reduces": [
+    "desogestrel",
+    "ethinylestradiol",
+    "levonorgestrel",
+    "norethisterone"
+   ],
+   "effect": {
+    "en": "The contraceptive may work less well, so pregnancy can happen.",
+    "hi": "गर्भनिरोधक का असर कम हो सकता है, जिससे गर्भ ठहर सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: rifampicin (Rifadin)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b074c23-dd35-43c9-820c-0e603481fdd3"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b074c23-dd35-43c9-820c-0e603481fdd3",
+     "quote": "Systemic hormonal contraceptives including oestrogens and progestogens: Rifampicin treatment reduces the systemic exposure of oral contraceptives.",
+     "covers": [
+      "rifampicin",
+      "desogestrel",
+      "ethinylestradiol",
+      "levonorgestrel",
+      "norethisterone"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "carbamazepine_contraceptives",
+   "a": [
+    "carbamazepine"
+   ],
+   "b": [
+    "desogestrel",
+    "ethinylestradiol",
+    "levonorgestrel",
+    "norethisterone"
+   ],
+   "severity": "major",
+   "kind": "reduces_effect",
+   "reduces": [
+    "desogestrel",
+    "ethinylestradiol",
+    "levonorgestrel",
+    "norethisterone"
+   ],
+   "effect": {
+    "en": "The contraceptive may work less well, so pregnancy can happen.",
+    "hi": "गर्भनिरोधक का असर कम हो सकता है, जिससे गर्भ ठहर सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: carbamazepine (Tegretol)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8d409411-aa9f-4f3a-a52c-fbcb0c3ec053"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8d409411-aa9f-4f3a-a52c-fbcb0c3ec053",
+     "quote": "Concomitant use of Tegretol with hormonal contraceptive products (e.g., oral, and levonorgestrel subdermal implant contraceptives) may render the contraceptives",
+     "covers": [
+      "carbamazepine",
+      "desogestrel",
+      "ethinylestradiol",
+      "levonorgestrel",
+      "norethisterone"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "nonselective_beta_blocker_reliever",
+   "a": [
+    "propranolol",
+    "timolol"
+   ],
+   "b": [
+    "formoterol",
+    "levosalbutamol",
+    "salbutamol",
+    "terbutaline"
+   ],
+   "severity": "major",
+   "kind": "reduces_effect",
+   "reduces": [
+    "formoterol",
+    "levosalbutamol",
+    "salbutamol",
+    "terbutaline"
+   ],
+   "non_systemic": [
+    "timolol"
+   ],
+   "effect": {
+    "en": "The breathing medicine may not work, and breathing can get suddenly worse in asthma. Timolol eye drops can do this too.",
+    "hi": "साँस की दवा काम न करे और दमा में साँस अचानक बिगड़ सकती है। टिमोलोल आई ड्रॉप से भी ऐसा हो सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: salbutamol (ProAir)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9324e2eb-26fd-4f14-9f10-e5aa467306f4"
+    },
+    {
+     "label": "US label: timolol eye drops (Timoptic)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45ac65b3-19f7-4f33-aebf-cadd3daa4bf1"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9324e2eb-26fd-4f14-9f10-e5aa467306f4",
+     "quote": "Beta-adrenergic-receptor blocking agents not only block the pulmonary effect of beta-agonists",
+     "covers": [
+      "propranolol",
+      "timolol",
+      "formoterol",
+      "levosalbutamol",
+      "salbutamol",
+      "terbutaline"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45ac65b3-19f7-4f33-aebf-cadd3daa4bf1",
+     "quote": "this drug is absorbed systemically. The same adverse reactions found with systemic administration of beta-adrenergic blocking agents may occur",
+     "covers": [
+      "timolol"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "id": "timolol_oral_beta_blocker",
+   "a": [
+    "timolol"
+   ],
+   "b": [
+    "atenolol",
+    "betaxolol",
+    "bisoprolol",
+    "carvedilol",
+    "labetalol",
+    "metoprolol",
+    "nebivolol",
+    "propranolol",
+    "s_metoprolol",
+    "sotalol"
+   ],
+   "severity": "moderate",
+   "kind": "adds_effect",
+   "non_systemic": [
+    "timolol"
+   ],
+   "effect": {
+    "en": "Timolol eye drops enter the body and can add to the other beta-blocker, slowing the pulse or lowering blood pressure.",
+    "hi": "टिमोलोल आई ड्रॉप शरीर में पहुँचकर दूसरी बीटा-ब्लॉकर दवा का असर बढ़ा सकती है, जिससे नब्ज़ धीमी या ब्लड प्रेशर कम हो सकता है।"
+   },
+   "sources": [
+    {
+     "label": "US label: timolol eye drops (Timoptic)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45ac65b3-19f7-4f33-aebf-cadd3daa4bf1"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45ac65b3-19f7-4f33-aebf-cadd3daa4bf1",
+     "quote": "Patients who are receiving a beta-adrenergic blocking agent orally and TIMOPTIC should be observed for potential additive effects",
+     "covers": [
+      "timolol",
+      "atenolol",
+      "betaxolol",
+      "bisoprolol",
+      "carvedilol",
+      "labetalol",
+      "metoprolol",
+      "nebivolol",
+      "propranolol",
+      "s_metoprolol",
+      "sotalol"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  }
+ ]
+}

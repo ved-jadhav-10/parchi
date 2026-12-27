@@ -1,0 +1,262 @@
+{
+ "warfarin": {
+  "label": "US label: warfarin (Jantoven)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730"
+ },
+ "clopidogrel": {
+  "label": "US label: clopidogrel (Plavix)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227"
+ },
+ "metronidazole": {
+  "label": "US label: metronidazole (Flagyl)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2883ca1-5a9a-4259-9d80-46ab67274384"
+ },
+ "fluconazole": {
+  "label": "US label: fluconazole (Diflucan)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f694c617-3383-416c-91b6-b94fda371204"
+ },
+ "ramipril": {
+  "label": "US label: ramipril",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45707435-4fc8-457e-9ff2-02d7be9b4a6e"
+ },
+ "enalapril": {
+  "label": "US label: enalapril (Vasotec)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39631f1f-5d19-43c1-b504-bf56d991ed97"
+ },
+ "lisinopril": {
+  "label": "US label: lisinopril",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43e2c8d1-3704-4323-bcaf-f582572b81f7"
+ },
+ "telmisartan": {
+  "label": "US label: telmisartan with hydrochlorothiazide (Micardis HCT)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b078dae2-664d-4144-847a-3b9d9b557402"
+ },
+ "losartan": {
+  "label": "US label: losartan",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e7f6b25b-ec4c-4c3a-a541-617d2d9ab393"
+ },
+ "olmesartan": {
+  "label": "US label: olmesartan (Benicar)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df"
+ },
+ "valsartan": {
+  "label": "US label: valsartan (Diovan)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213"
+ },
+ "irbesartan": {
+  "label": "US label: irbesartan (Avapro)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98"
+ },
+ "spironolactone": {
+  "label": "US label: spironolactone (Aldactone)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc"
+ },
+ "entresto": {
+  "label": "US label: sacubitril and valsartan (Entresto)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f"
+ },
+ "sildenafil": {
+  "label": "US label: sildenafil (Viagra)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b0be196-0c62-461c-94f4-9a35339b4501"
+ },
+ "tadalafil": {
+  "label": "US label: tadalafil (Cialis)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895"
+ },
+ "simvastatin": {
+  "label": "US label: simvastatin (Zocor)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f55d5de-5a4f-4a39-8c84-c53976dd6af9"
+ },
+ "atorvastatin": {
+  "label": "US label: atorvastatin (Lipitor)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65"
+ },
+ "clarithromycin": {
+  "label": "US label: clarithromycin (Biaxin)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e899f4a-a2e9-445c-a0ed-6ad811e997e6"
+ },
+ "itraconazole": {
+  "label": "US label: itraconazole",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ab38a8a-3708-4b97-9f7f-8e554a15348d"
+ },
+ "tramadol": {
+  "label": "US label: tramadol",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6cbd5de-8ae5-49e3-b89b-e35536b115d8"
+ },
+ "alprazolam": {
+  "label": "US label: alprazolam (Xanax)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5cf72e-3a41-41a8-9a38-80f974eca33f"
+ },
+ "zolpidem": {
+  "label": "US label: zolpidem (Ambien)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=747949c5-2c91-4909-8a07-71b6826f8e97"
+ },
+ "gabapentin": {
+  "label": "US label: gabapentin (Neurontin)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97935fd9-1d4a-43b6-a5d9-de994591187b"
+ },
+ "pregabalin": {
+  "label": "US label: pregabalin (Lyrica)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4734e7d-5079-455e-8ff5-8f4539c998a9"
+ },
+ "linezolid": {
+  "label": "US label: linezolid (Zyvox)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e70e63b-bfd5-478d-a8ee-8ba22c9efabd"
+ },
+ "fluoxetine": {
+  "label": "US label: fluoxetine (Prozac)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c88f33ed-6dfb-4c5e-bc01-d8e36dd97299"
+ },
+ "levothyroxine": {
+  "label": "US label: levothyroxine",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=412fc3f4-d9e0-49c5-b042-a6010aea7e5e"
+ },
+ "ciprofloxacin": {
+  "label": "US label: ciprofloxacin",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=348e810c-e572-f3d2-e063-6394a90a0855"
+ },
+ "levofloxacin": {
+  "label": "US label: levofloxacin",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=067e260c-dc47-4957-a9ff-5a79f17b4ca0"
+ },
+ "tetracycline": {
+  "label": "US label: tetracycline",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32a409a0-fea6-411a-8218-c1c7df46d664"
+ },
+ "doxycycline": {
+  "label": "US label: doxycycline",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b70a3a12-76a2-4558-bf2c-eaa38a9ba0a0"
+ },
+ "glimepiride": {
+  "label": "US label: glimepiride",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b74fbac-9e04-4927-9981-1e3dace89c6d"
+ },
+ "methotrexate": {
+  "label": "US label: methotrexate (Trexall)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e942f8db-510f-44d6-acb5-b822196f5e8c"
+ },
+ "digoxin": {
+  "label": "US label: digoxin (Lanoxin)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc"
+ },
+ "verapamil": {
+  "label": "US label: verapamil",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0343397-897b-46d6-943f-a87e07e1de10"
+ },
+ "diltiazem": {
+  "label": "US label: diltiazem (Cardizem)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2"
+ },
+ "colchicine": {
+  "label": "US label: colchicine (Colcrys)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ecaa34e-1bed-49a5-b97c-a8f8c0d885a7"
+ },
+ "tizanidine": {
+  "label": "US label: tizanidine (Zanaflex)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60c27d35-7349-4fc6-86ad-70fffdbe3e08"
+ },
+ "theophylline": {
+  "label": "US label: theophylline",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63517422-45a0-4e78-8505-eca054068ee9"
+ },
+ "carbamazepine": {
+  "label": "US label: carbamazepine (Tegretol)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8d409411-aa9f-4f3a-a52c-fbcb0c3ec053"
+ },
+ "rifampin": {
+  "label": "US label: rifampicin (Rifadin)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b074c23-dd35-43c9-820c-0e603481fdd3"
+ },
+ "albuterol": {
+  "label": "US label: salbutamol (ProAir)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9324e2eb-26fd-4f14-9f10-e5aa467306f4"
+ },
+ "timolol": {
+  "label": "US label: timolol eye drops (Timoptic)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45ac65b3-19f7-4f33-aebf-cadd3daa4bf1"
+ },
+ "azathioprine": {
+  "label": "US label: azathioprine (Imuran)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606101a0-6244-7eff-e053-2a91aa0acadd"
+ },
+ "lithium": {
+  "label": "US label: lithium (Lithobid)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7f5b69a-c2a1-4586-a189-1475d41387c0"
+ },
+ "amlodipine": {
+  "label": "US label: amlodipine",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c6b1a481-670f-423a-9262-8b7fd8d595c7"
+ },
+ "domperidone": {
+  "label": "UK product information: domperidone",
+  "url": "https://www.medicines.org.uk/emc/product/101741/smpc"
+ },
+ "acenocoumarol": {
+  "label": "UK product information: acenocoumarol (Sinthrome)",
+  "url": "https://www.medicines.org.uk/emc/product/2058/smpc"
+ },
+ "ibuprofen": {
+  "label": "US label: ibuprofen tablets",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e67aef4-c3ac-232a-e063-6394a90a3a85"
+ },
+ "aceclofenac": {
+  "label": "UK product information: aceclofenac",
+  "url": "https://www.medicines.org.uk/emc/product/6578/smpc"
+ },
+ "etoricoxib": {
+  "label": "UK product information: etoricoxib",
+  "url": "https://www.medicines.org.uk/emc/product/100657/smpc"
+ },
+ "nicorandil": {
+  "label": "UK product information: nicorandil",
+  "url": "https://www.medicines.org.uk/emc/product/652/smpc"
+ },
+ "atc_M01A": {
+  "label": "WHO ATC classification: M01A",
+  "url": "https://atcddd.fhi.no/atc_ddd_index/?code=M01A"
+ },
+ "atc_A02BC": {
+  "label": "WHO ATC classification: A02BC",
+  "url": "https://atcddd.fhi.no/atc_ddd_index/?code=A02BC"
+ },
+ "atc_A02BA": {
+  "label": "WHO ATC classification: A02BA",
+  "url": "https://atcddd.fhi.no/atc_ddd_index/?code=A02BA"
+ },
+ "atc_R06A": {
+  "label": "WHO ATC classification: R06A",
+  "url": "https://atcddd.fhi.no/atc_ddd_index/?code=R06A"
+ },
+ "atc_N05BA": {
+  "label": "WHO ATC classification: N05BA",
+  "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA"
+ },
+ "atc_N06AB": {
+  "label": "WHO ATC classification: N06AB",
+  "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AB"
+ },
+ "atc_C10AA": {
+  "label": "WHO ATC classification: C10AA",
+  "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C10AA"
+ },
+ "atc_C09AA": {
+  "label": "WHO ATC classification: C09AA",
+  "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C09AA"
+ },
+ "atc_C09CA": {
+  "label": "WHO ATC classification: C09CA",
+  "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C09CA"
+ },
+ "atc_J01MA": {
+  "label": "WHO ATC classification: J01MA",
+  "url": "https://atcddd.fhi.no/atc_ddd_index/?code=J01MA"
+ },
+ "atc_J01D": {
+  "label": "WHO ATC classification: J01D",
+  "url": "https://atcddd.fhi.no/atc_ddd_index/?code=J01D"
+ },
+ "atc_J01FA": {
+  "label": "WHO ATC classification: J01FA",
+  "url": "https://atcddd.fhi.no/atc_ddd_index/?code=J01FA"
+ }
+}

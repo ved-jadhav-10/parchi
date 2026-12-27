@@ -9,7 +9,15 @@
     "preview": "vite preview",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "data:compounds:fetch": "node --experimental-strip-types data/scripts/fetch-compounds.ts",
+    "data:compounds:build": "node --experimental-strip-types data/scripts/build-compounds.ts",
+    "data:compounds:validate": "node --experimental-strip-types data/scripts/validate-compounds.ts",
+    "data:ayurveda": "node --experimental-strip-types data/scripts/validate-ayurveda.ts && node --experimental-strip-types data/scripts/build-ayurveda.ts",
+    "data:herb-safety": "node --experimental-strip-types data/scripts/validate-herb-safety-ayurveda.ts && node --experimental-strip-types data/scripts/build-herb-safety-ayurveda.ts",
+    "data:interactions:fetch": "node --experimental-strip-types data/scripts/fetch-interactions.ts",
+    "data:interactions": "node --experimental-strip-types data/scripts/build-interactions.ts",
+    "data:interactions:check": "node --experimental-strip-types data/scripts/validate-interactions.ts"
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "^5.3.0",

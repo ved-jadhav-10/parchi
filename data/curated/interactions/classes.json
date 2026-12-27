@@ -1,0 +1,233 @@
+{
+ "schema": 1,
+ "classes": [
+  {
+   "class": "nsaid",
+   "sources": [
+    {
+     "label": "WHO ATC classification: M01A",
+     "url": "https://atcddd.fhi.no/atc_ddd_index/?code=M01A"
+    },
+    {
+     "label": "UK product information: aceclofenac",
+     "url": "https://www.medicines.org.uk/emc/product/6578/smpc"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://atcddd.fhi.no/atc_ddd_index/?code=M01A",
+     "quote": "ANTIINFLAMMATORY AND ANTIRHEUMATIC PRODUCTS, NON-STEROIDS"
+    },
+    {
+     "source_url": "https://www.medicines.org.uk/emc/product/6578/smpc",
+     "quote": "Avoid concomitant use of two or more NSAIDs (including aspirin)"
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "class": "ppi",
+   "sources": [
+    {
+     "label": "WHO ATC classification: A02BC",
+     "url": "https://atcddd.fhi.no/atc_ddd_index/?code=A02BC"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://atcddd.fhi.no/atc_ddd_index/?code=A02BC",
+     "quote": "Proton pump inhibitors"
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "class": "h2_blocker",
+   "sources": [
+    {
+     "label": "WHO ATC classification: A02BA",
+     "url": "https://atcddd.fhi.no/atc_ddd_index/?code=A02BA"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://atcddd.fhi.no/atc_ddd_index/?code=A02BA",
+     "quote": "H2-receptor antagonists"
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "class": "antihistamine",
+   "sources": [
+    {
+     "label": "WHO ATC classification: R06A",
+     "url": "https://atcddd.fhi.no/atc_ddd_index/?code=R06A"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://atcddd.fhi.no/atc_ddd_index/?code=R06A",
+     "quote": "ANTIHISTAMINES FOR SYSTEMIC USE"
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "class": "benzodiazepine",
+   "sources": [
+    {
+     "label": "WHO ATC classification: N05BA",
+     "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA",
+     "quote": "Benzodiazepine derivatives"
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "class": "ssri",
+   "sources": [
+    {
+     "label": "WHO ATC classification: N06AB",
+     "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AB"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AB",
+     "quote": "Selective serotonin reuptake inhibitors"
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "class": "statin",
+   "sources": [
+    {
+     "label": "WHO ATC classification: C10AA",
+     "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C10AA"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://atcddd.fhi.no/atc_ddd_index/?code=C10AA",
+     "quote": "HMG CoA reductase inhibitors"
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "class": "ace_inhibitor",
+   "sources": [
+    {
+     "label": "WHO ATC classification: C09AA",
+     "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C09AA"
+    },
+    {
+     "label": "US label: valsartan (Diovan)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://atcddd.fhi.no/atc_ddd_index/?code=C09AA",
+     "quote": "ACE inhibitors, plain"
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213",
+     "quote": "Dual blockade of the RAS with angiotensin receptor blockers, ACE inhibitors, or aliskiren is associated with increased risks of hypotension, hyperkalemia"
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "class": "arb",
+   "sources": [
+    {
+     "label": "WHO ATC classification: C09CA",
+     "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C09CA"
+    },
+    {
+     "label": "US label: valsartan (Diovan)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://atcddd.fhi.no/atc_ddd_index/?code=C09CA",
+     "quote": "Angiotensin II receptor blockers (ARBs), plain"
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213",
+     "quote": "Dual blockade of the RAS with angiotensin receptor blockers, ACE inhibitors, or aliskiren is associated with increased risks of hypotension, hyperkalemia"
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "class": "fluoroquinolone",
+   "sources": [
+    {
+     "label": "WHO ATC classification: J01MA",
+     "url": "https://atcddd.fhi.no/atc_ddd_index/?code=J01MA"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://atcddd.fhi.no/atc_ddd_index/?code=J01MA",
+     "quote": "Fluoroquinolones"
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "class": "cephalosporin",
+   "sources": [
+    {
+     "label": "WHO ATC classification: J01D",
+     "url": "https://atcddd.fhi.no/atc_ddd_index/?code=J01D"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://atcddd.fhi.no/atc_ddd_index/?code=J01D",
+     "quote": "First-generation cephalosporins"
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  },
+  {
+   "class": "macrolide",
+   "sources": [
+    {
+     "label": "WHO ATC classification: J01FA",
+     "url": "https://atcddd.fhi.no/atc_ddd_index/?code=J01FA"
+    }
+   ],
+   "evidence": [
+    {
+     "source_url": "https://atcddd.fhi.no/atc_ddd_index/?code=J01FA",
+     "quote": "Macrolides"
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "reviewed": false
+  }
+ ]
+}
