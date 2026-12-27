@@ -5,6 +5,8 @@ export interface IngredientInfo {
   curated: boolean
   atc?: string[]
   classes?: string[]
+  /** strengths under `below` mg are written in mcg on packs, in these forms (all forms when not set) */
+  mcg?: { below: number; forms?: string[] }
 }
 
 export interface IngredientsData {

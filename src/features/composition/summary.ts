@@ -14,7 +14,7 @@ export function strengthText(lang: Lang, s: Strength): string {
 export function shortComposition(lang: Lang, ingredients: Ingredient[], form: string | undefined, ref: Reference['ingredients']): string {
   return ingredients
     .map((i) => {
-      const s = strengthOf(i, form)
+      const s = strengthOf(i, form, ref)
       const name = ingredientName(i.id, ref)
       return s.kind === 'unknown' ? name : `${name} ${strengthText(lang, s)}`
     })

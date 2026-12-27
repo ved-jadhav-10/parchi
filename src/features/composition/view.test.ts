@@ -38,14 +38,14 @@ describe('compositionView', () => {
   })
 
   it('converts spoon liquids to 5 ml and leaves drops as written', () => {
-    expect(strengthOf({ id: 'x', mg: 100, per_volume_ml: 1 }, 'syrup')).toMatchObject({ amount: 500, per: '5ml' })
-    expect(strengthOf({ id: 'x', mg: 100, per_volume_ml: 1 }, 'oral_drops')).toMatchObject({ amount: 100, per: 1 })
-    expect(strengthOf({ id: 'x', mg: 4, per_volume_ml: 5, per_volume_assumed: true }, 'syrup')).toMatchObject({ assumed: true })
+    expect(strengthOf({ id: 'x', mg: 100, per_volume_ml: 1 }, 'syrup', {})).toMatchObject({ amount: 500, per: '5ml' })
+    expect(strengthOf({ id: 'x', mg: 100, per_volume_ml: 1 }, 'oral_drops', {})).toMatchObject({ amount: 100, per: 1 })
+    expect(strengthOf({ id: 'x', mg: 4, per_volume_ml: 5, per_volume_assumed: true }, 'syrup', {})).toMatchObject({ assumed: true })
   })
 
   it('handles other units and unknown strengths', () => {
-    expect(strengthOf({ id: 'x', mg: 0, other_unit: { unit: 'percent_ww', amount: 2 } })).toMatchObject({ amount: 2 })
-    expect(strengthOf({ id: 'x', mg: 5, strength_unknown: true })).toEqual({ kind: 'unknown' })
+    expect(strengthOf({ id: 'x', mg: 0, other_unit: { unit: 'percent_ww', amount: 2 } }, undefined, {})).toMatchObject({ amount: 2 })
+    expect(strengthOf({ id: 'x', mg: 5, strength_unknown: true }, undefined, {})).toEqual({ kind: 'unknown' })
   })
 
   it('writes a short line in either language', () => {

@@ -37,7 +37,20 @@ const SPOON_FORMS = new Set(['syrup', 'suspension', 'dry_syrup', 'oral_solution'
 
 const round = (n: number) => Number(n.toPrecision(4))
 
-export function strengthOf(i: Ingredient, form?: string): Strength {
+/**
+ * The strength as the pack writes it. Indian packs write some medicines in mcg, and "0.05 mg" copied onto paper
+ * invites a tenfold mistake. Which ones is decided per ingredient in ingredients.json; the stored value stays in mg.
+ */
+export function strengthOf(i: Ingredient, form: string | undefined, ingredients: Reference['ingredients']): Strength {
+  const strength = inMg(i, form)
+  const mcg = ingredients[i.id]?.mcg
+  if (!mcg || strength.kind !== 'amount' || strength.unit !== 'mg' || strength.amount >= mcg.below) return strength
+  // a name typed with no form says nothing about which it is
+  if (mcg.forms && form && !mcg.forms.includes(form)) return strength
+  return { ...strength, amount: round(strength.amount * 1000), unit: 'mcg' }
+}
+
+function inMg(i: Ingredient, form?: string): Strength {
   if (i.strength_unknown) return { kind: 'unknown' }
   if (i.other_unit) {
     const { amount, unit } = i.other_unit
@@ -68,7 +81,7 @@ export function compositionView(
   const rows = item.ingredients.map((i) => ({
     id: i.id,
     name: ingredientName(i.id, ref.ingredients),
-    strength: strengthOf(i, item.form),
+    strength: strengthOf(i, item.form, ref.ingredients),
     classes: ref.ingredients[i.id]?.classes ?? [],
     formula: formulaOf(i.id, ref.compounds),
   }))

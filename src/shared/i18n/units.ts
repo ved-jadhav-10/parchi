@@ -5,6 +5,7 @@ const same = (s: string) => l(s, s)
 
 /** Units other than mg. Symbols stay as printed on packs. */
 export const unitNames: Record<string, Localized> = {
+  mcg: same('mcg'),
   percent_ww: same('% w/w'),
   iu: same('IU'),
   'i.u': same('IU'),
