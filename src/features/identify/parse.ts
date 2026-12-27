@@ -23,6 +23,23 @@ export const HINT_FORMS: Record<string, Set<string>> = {
   inhaled: new Set(['inhaler', 'respules']),
 }
 
+/** "T. Pan 40" and "C. Becosules": the prescription shorthand for tablet and capsule, when a word follows it. */
+const SHORTHAND = /^\s*([tc])(\.\s*|\s+)(?=[a-z]{2})/i
+
+export interface Shorthand {
+  /** the word the letter stands for, and the letter as typed: brands such as "T Pan" begin with it too */
+  form: 'tab' | 'cap'
+  letter: string
+  dotted: boolean
+  rest: string
+}
+
+export function shorthand(raw: string): Shorthand | null {
+  const m = SHORTHAND.exec(raw)
+  if (!m) return null
+  return { form: m[1].toLowerCase() === 't' ? 'tab' : 'cap', letter: m[1], dotted: m[2].startsWith('.'), rest: raw.slice(m[0].length) }
+}
+
 const STRENGTH_RE = /^(\d+(?:\.\d+)?)(mg|mcg|g|gm|ml|iu|%)?$/
 
 export interface ParsedName {
@@ -47,7 +64,11 @@ function toMg(value: number, unit: string | undefined): number | null {
 
 /** Split a brand name or typed query into identity tokens and strengths. */
 export function parseName(raw: string): ParsedName {
-  let t = transliterateDevanagari(replaceHindiWords(raw)).toLowerCase()
+  const short = shorthand(raw)
+  // with the dot it is a form word; without one it is left as typed, since a brand may begin with the letter
+  const written = short?.dotted ? `${short.form} ${short.rest}` : raw
+  // "E/D" is eye drops
+  let t = transliterateDevanagari(replaceHindiWords(written)).toLowerCase().replace(/\be\/d\b/g, 'drops')
   t = t.replace(/&/g, ' & ').replace(/(\d)\s+(mg|mcg|gm|g|ml|iu)\b/g, '$1$2').replace(/(\d)\s+%/g, '$1%')
   t = t.replace(/\b([a-z]{2,})(\d{2,})/g, '$1 $2') // "dolo650" -> "dolo 650"; "b12", "d3" stay whole
   // split "650mg/5ml"-style or "500/125" strengths into separate number tokens

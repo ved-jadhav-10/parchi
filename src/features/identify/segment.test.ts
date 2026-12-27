@@ -22,6 +22,17 @@ describe('splitBrandAndSig', () => {
   })
 })
 
+describe('tablet and capsule shorthand', () => {
+  it('reads "T" as a form word on a numbered or dosed line, and leaves it alone otherwise', () => {
+    expect(parseList('1) T. PAN 40 1-0-0\n2 T Dolo 650\nT Pan 40 SOS\nT Pan 40')).toEqual(['T. PAN 40', 'T. Dolo 650', 'T. Pan 40', 'T Pan 40'])
+    expect(parseList('3. C Becosules 0-1-0')).toEqual(['C. Becosules'])
+  })
+
+  it('leaves no "at" behind when the line is cut at the time of day', () => {
+    expect(parseList('Tab. Storvas 20 at night')).toEqual(['Tab. Storvas 20'])
+  })
+})
+
 describe('splitLines', () => {
   it('splits on semicolons, newlines and list numbering', () => {
     expect(splitLines('1. Dolo 650 TDS\n2) Pan D OD; Omez 20 OD\n\n')).toEqual(['Dolo 650 TDS', 'Pan D OD', 'Omez 20 OD'])

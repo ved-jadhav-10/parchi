@@ -217,3 +217,21 @@ describe('a name that is not the whole of a product name', () => {
     expect(silent.map(([word]) => word)).toEqual([])
   })
 })
+
+describe('tablet and capsule shorthand', () => {
+  const identify = (text: string) => testIdentifier().identify(text)
+
+  it('reads "T." and "C." as form words', () => {
+    expect(identify('T. Dolo 650')).toMatchObject({ name: 'Dolo 650', status: 'sure' })
+    expect(identify('C. Becosules')).toMatchObject({ name: 'Becosules', status: 'sure' })
+    expect(identify('T. Montair LC')).toMatchObject({ name: 'Montair-LC', status: 'sure' })
+  })
+
+  it('asks when the letter may also begin a brand, whichever way it was written', () => {
+    for (const [typed, first, second] of [['T. PAN 40', 'PAN 40', 'T Pan 40mg'], ['T Pan 40', 'T Pan 40mg', 'PAN 40']]) {
+      const item = identify(typed)
+      expect(item).toMatchObject({ name: first, status: 'confirm' })
+      expect(item.candidates[0].name).toBe(second)
+    }
+  })
+})

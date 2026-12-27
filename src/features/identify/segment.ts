@@ -45,11 +45,20 @@ function splitCommas(line: string): string[] {
   return out
 }
 
+/** "1." and "2)", and a bare number before "T" or "C". */
+const NUMBERED = /^\s*\d{1,2}(?:[.)]\s*(?=\D)|\s+(?=[TC]\.?\s*[A-Za-z]{2}))/i
+const dotted = (line: string) => line.replace(/^([TC])\s+(?=[A-Za-z]{2})/i, '$1. ')
+
 export function splitLines(text: string): string[] {
   return text
     .split(/\r?\n|;|।|॥/)
     .flatMap(splitCommas)
-    .map((l) => l.replace(/^\s*(?:\d{1,2}[.)]|[-*•])\s+/, '').trim())
+    .map((l) => {
+      const numbered = NUMBERED.test(l)
+      const rest = l.replace(NUMBERED, '').replace(/^\s*[-*•]\s+/, '').trim()
+      // on a numbered line "T Pan" means a tablet of Pan, as "T. Pan" does
+      return numbered ? dotted(rest) : rest
+    })
     .filter((l) => l.length > 0)
 }
 
@@ -87,7 +96,9 @@ export function splitBrandAndSig(line: string): { brand: string; sig: string } {
       // a small mL amount is the dose, unless another dose follows it ("drops 15ml 0.6 ml": 15 mL is the pack)
       (ml > 0 && !doseAt(i + ml))
     if (isSig) {
-      return { brand: line.slice(0, tokens[i].start).trim(), sig: line.slice(tokens[i].start).trim() }
+      // "Storvas 20 at night" is cut at "night", which leaves the "at"
+      const brand = line.slice(0, tokens[i].start).trim().replace(/(?<=\S)\s+(?:at|in|on|the|and|to|every|each)$/i, '')
+      return { brand, sig: line.slice(tokens[i].start).trim() }
     }
   }
   return { brand: line.trim(), sig: '' }
@@ -103,6 +114,10 @@ function dropLeadingHindiSig(line: string): string {
 /** The names in a pasted list, one per item, without dosing words. */
 export function parseList(text: string): string[] {
   return splitLines(text)
-    .map((line) => splitBrandAndSig(dropLeadingHindiSig(line)).brand.replace(/[\s,.:;-]+$/, ''))
+    .map((line) => {
+      const { brand, sig } = splitBrandAndSig(dropLeadingHindiSig(line))
+      // so does "T" on a line that says when to take it
+      return (sig ? dotted(brand) : brand).replace(/[\s,.:;-]+$/, '')
+    })
     .filter((name) => name.length > 0)
 }

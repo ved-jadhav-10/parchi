@@ -8,7 +8,7 @@ import { LIQUID_FORMS, SOLID_FORMS } from './forms'
 import { createGenericMatcher, type GenericMatcher } from './generic'
 import { createSoundMatcher, isClearBest, soundsAsClose, type SoundMatch } from './hindi'
 import { note } from './notes'
-import { HINT_FORMS, parseName, type ParsedName } from './parse'
+import { HINT_FORMS, parseName, shorthand, type ParsedName } from './parse'
 import { differentIngredients, preferTypedStrength, scoreBrands, signature, strengthFit, unlistedReason, type Scored } from './scoring'
 
 /** Below this no brand is named at all; only candidates are returned. */
@@ -267,9 +267,36 @@ export function createMedicineMatcher(brands: BrandRecord[], ingredients: Ingred
     return brandItem(index, raw, q, preferTypedStrength(q, scored))
   }
 
+  /**
+   * "T Pan 40" is the brand T Pan, or a tablet of Pan 40. Where both exist the user is asked: with the dot the
+   * shorthand is put forward, without it the brand, and neither is ever taken as read.
+   */
+  function eitherReading(raw: string): IdentifiedItem | null {
+    const short = shorthand(raw)
+    if (!short) return null
+    const named = `${short.letter} ${short.rest}`
+    if (!index.byCompact.has(parseName(named).compact)) return null
+    const brand = match(named)
+    const asForm = match(`${short.form} ${short.rest}`)
+    if (!asForm.name || !brand.name || asForm.name === brand.name) return null
+    if (!short.dotted && !isListedName(asForm.name) && !index.byCompact.has(parseName(`${short.form} ${short.rest}`).compact)) return null
+    const [first, second] = short.dotted ? [asForm, brand] : [brand, asForm]
+    const other = { name: second.name!, form: second.form, kind: second.kind, ingredients: second.ingredients }
+    const rest = first.candidates.filter((c) => c.name !== other.name)
+    return {
+      ...first,
+      raw,
+      status: 'confirm',
+      notes: [note('look_alike', { names: `${first.name}; ${second.name}` }), ...first.notes.filter((n) => n.code !== 'look_alike')],
+      candidates: [other, ...rest].slice(0, 5),
+    }
+  }
+
   /** The script cannot tell some products apart and the nukta is often left out, so Hindi input is always checked. */
   function identify(input: string): IdentifiedItem {
     const raw = input.trim()
+    const either = eitherReading(raw)
+    if (either) return either
     const item = familyFirst(raw, match(raw))
     if (item.status !== 'sure' || !DEVANAGARI.test(raw)) return item
     const readAs = item.notes.some((n) => n.code === 'read_as') ? [] : [note('read_as', { raw, name: item.name! })]
