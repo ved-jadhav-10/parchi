@@ -371,8 +371,8 @@
     "aspirin"
    ],
    "effect": {
-    "en": "Ibuprofen can get in the way of aspirin, so low-dose aspirin may protect the heart less.",
-    "hi": "आइबुप्रोफेन एस्पिरिन के काम में रुकावट डाल सकती है, जिससे कम खुराक वाली एस्पिरिन दिल की कम रक्षा कर सकती है।"
+    "en": "Ibuprofen can get in the way of aspirin, so low-dose aspirin may protect the heart less. Side effects of both become more likely too.",
+    "hi": "आइबुप्रोफेन एस्पिरिन के काम में रुकावट डाल सकती है, जिससे कम खुराक वाली एस्पिरिन दिल की कम रक्षा कर सकती है। दोनों के साइड इफ़ेक्ट की आशंका भी बढ़ जाती है।"
    },
    "sources": [
     {
@@ -384,6 +384,14 @@
     {
      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e67aef4-c3ac-232a-e063-6394a90a3a85",
      "quote": "studies have demonstrated interference with the antiplatelet activity of aspirin when ibuprofen 400 mg, given three times daily",
+     "covers": [
+      "ibuprofen",
+      "aspirin"
+     ]
+    },
+    {
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e67aef4-c3ac-232a-e063-6394a90a3a85",
+     "quote": "concomitant administration of ibuprofen and aspirin is not generally recommended because of the potential for increased adverse effects",
      "covers": [
       "ibuprofen",
       "aspirin"
