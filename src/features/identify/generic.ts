@@ -8,7 +8,7 @@ import { parseName, type ParsedName } from './parse'
 
 const FORM_BY_HINT: Record<string, string> = {
   tablet: 'tablet', capsule: 'capsule', liquid: 'syrup', drops: 'oral_drops',
-  injection: 'injection', topical: 'cream', inhaler: 'inhaler', respules: 'respules',
+  injection: 'injection', topical: 'cream', inhaler: 'inhaler', inhalation_capsule: 'inhalation_capsule', respules: 'respules',
 }
 
 export interface GenericMatcher {

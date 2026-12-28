@@ -7,6 +7,8 @@ import { strengthText } from './summary'
 import { compositionView, type Formula, type Reference } from './view'
 import './composition.css'
 
+const LEAD = { tablet: 'inEachTablet', capsule: 'inEachCapsule', inhalation_capsule: 'inEachInhalerCapsule' } as const
+
 function FormulaLine({ formula }: { formula: Formula }) {
   const { t } = useI18n()
   if (formula.kind !== 'formula') {
@@ -35,7 +37,8 @@ export function Composition({ item, reference }: { item: IdentifiedItem; referen
   if (!view.rows.length) return <p className="comp-note">{t('noIngredients')}</p>
   return (
     <div className="comp">
-      <p className="comp-lead">{t(view.unit === 'tablet' ? 'inEachTablet' : view.unit === 'capsule' ? 'inEachCapsule' : 'contains')}</p>
+      {view.unit === 'inhalation_capsule' && <p className="comp-warn">{t('inhalerCapsuleUse')}</p>}
+      <p className="comp-lead">{t(view.unit ? LEAD[view.unit] : 'contains')}</p>
       <ul>
         {view.rows.map((row) => (
           <li key={row.id}>

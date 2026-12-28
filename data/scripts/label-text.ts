@@ -78,9 +78,12 @@ export function nhsPage(id: string, kind: 'faq' | 'about'): Doc | null {
 
 const flat = (v: unknown) => (Array.isArray(v) ? v.join(' ') : '').replace(/\s+/g, ' ')
 
-export function fdaDoc(id: string, name: string, route?: string, setId?: string): Doc | null {
+/** `routed` adds the labels fetched for one route alone, which only a key for that route reads. */
+export function fdaDoc(id: string, name: string, route?: string, setId?: string, routed = false): Doc | null {
   const results: any[] = []
-  for (const file of [`${id}.json`, `${id}.otc.json`]) {
+  const files = [`${id}.json`, `${id}.otc.json`]
+  if (routed) files.push(`${id}.${(route ?? 'oral').toLowerCase()}.json`)
+  for (const file of files) {
     const path = cache('openfda', file)
     if (!existsSync(path)) continue
     const record = readJson(path)

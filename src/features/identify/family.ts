@@ -3,7 +3,7 @@
 import type { BrandIndex, Line } from './brand-index'
 import { foldSpelling } from './devanagari'
 import type { SoundMatch } from './hindi'
-import { LIQUID_FORMS, SOLID_FORMS } from './forms'
+import { formRank } from './forms'
 import type { ParsedName } from './parse'
 import { strengthFit, type Scored } from './scoring'
 
@@ -15,7 +15,6 @@ export const familyKey = (stem: string) =>
 const MIN_STEM = 4
 
 const STRENGTH_RANK: Record<Scored['strength'], number> = { match: 0, none: 0, partial: 1, mismatch: 2 }
-const formRank = (f: string) => (SOLID_FORMS.has(f) ? 0 : LIQUID_FORMS.has(f) ? 1 : 2)
 
 export function createFamilyFinder(index: BrandIndex) {
   const families = new Map<string, Line[]>()

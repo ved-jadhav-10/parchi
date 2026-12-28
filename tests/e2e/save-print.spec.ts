@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import { expect, test, type Page } from '@playwright/test'
 
 const items = (page: Page) => page.getByTestId('item')
@@ -131,7 +132,8 @@ test('the Sources page keeps the list, moves focus, and the back button works', 
   const heading = page.getByRole('heading', { level: 1, name: 'Where this information comes from' })
   await expect(heading).toBeFocused()
   await expect(page).toHaveTitle('Where this information comes from - Parchi')
-  await expect(page.getByText('32,019 names')).toBeVisible()
+  const { brands } = JSON.parse(readFileSync('public/data/brands.json', 'utf8'))
+  await expect(page.getByText(`${brands.length.toLocaleString('en-IN')} names`)).toBeVisible()
   await expect(page.getByText('Contains public sector information licensed under the Open Government Licence v3.0.')).toBeVisible()
   await page.goBack()
   await expect(items(page)).toHaveCount(1)

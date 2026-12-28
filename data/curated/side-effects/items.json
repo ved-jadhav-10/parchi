@@ -535,6 +535,27 @@
   ],
   "reviewed": false
  },
+ "beclometasone@topical": {
+  "common": [],
+  "serious": [
+   "adrenal_suppression",
+   "eye_problems",
+   "skin_thinning"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_children",
+   "for_drug_allergy",
+   "for_infection"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): beclomethasone",
+    "url": "https://www.medicines.org.uk/emc/product/12942/smpc"
+   }
+  ],
+  "reviewed": false
+ },
  "betahistine": {
   "common": [
    "nausea",
@@ -575,6 +596,42 @@
    {
     "label": "NHS: betamethasone skin",
     "url": "https://www.nhs.uk/medicines/betamethasone-skin/"
+   }
+  ],
+  "reviewed": false
+ },
+ "betamethasone@oral": {
+  "common": [
+   "weight_gain",
+   "increased_appetite",
+   "indigestion",
+   "nausea"
+  ],
+  "serious": [
+   "serious_infection",
+   "adrenal_suppression",
+   "stomach_bleeding",
+   "suicidal_thoughts",
+   "mood_changes",
+   "severe_allergy",
+   "eye_problems",
+   "weak_bones"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_children",
+   "for_drug_allergy",
+   "for_heart",
+   "for_stomach_ulcer",
+   "for_mental_health",
+   "for_glaucoma",
+   "for_diabetes",
+   "for_infection"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): betamethasone",
+    "url": "https://www.medicines.org.uk/emc/product/9098/smpc"
    }
   ],
   "reviewed": false
@@ -1029,6 +1086,29 @@
   ],
   "reviewed": false
  },
+ "chloramphenicol@injection": {
+  "common": [],
+  "serious": [
+   "low_blood_counts",
+   "severe_allergy",
+   "nerve_damage"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_children",
+   "for_drug_allergy",
+   "for_kidney",
+   "for_liver",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: chloramphenicol sodium succinate",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aed29594-211d-49ef-813f-131975a8d0e3"
+   }
+  ],
+  "reviewed": false
+ },
  "chlordiazepoxide": {
   "common": [],
   "serious": [],
@@ -1161,6 +1241,27 @@
   ],
   "reviewed": false
  },
+ "ciprofloxacin@eye": {
+  "common": [
+   "skin_irritation",
+   "itching"
+  ],
+  "serious": [
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: ciprofloxacin hydrochloride",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=41363a06-d6f5-4bc6-b0e9-34e5616ae387"
+   }
+  ],
+  "reviewed": false
+ },
  "citicoline": {
   "common": [],
   "serious": [],
@@ -1249,6 +1350,25 @@
    {
     "label": "US drug label: clindamycin palmitate hydrochloride",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0800afad-e4cd-4f70-aaa1-a14547be4729"
+   }
+  ],
+  "reviewed": false
+ },
+ "clindamycin@topical": {
+  "common": [
+   "headache",
+   "skin_irritation"
+  ],
+  "serious": [
+   "bowel_infection"
+  ],
+  "careful": [
+   "for_stomach_ulcer"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: clindamycin phosphate",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e6f96d0-d928-4775-a7db-3e998fce675b"
    }
   ],
   "reviewed": false
@@ -1357,6 +1477,28 @@
    {
     "label": "NHS: clotrimazole",
     "url": "https://www.nhs.uk/medicines/clotrimazole/"
+   }
+  ],
+  "reviewed": false
+ },
+ "clotrimazole@vaginal": {
+  "common": [
+   "skin_irritation",
+   "itching"
+  ],
+  "serious": [
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_children",
+   "for_drug_allergy",
+   "for_older"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): clotrimazole",
+    "url": "https://www.medicines.org.uk/emc/product/2205/smpc"
    }
   ],
   "reviewed": false
@@ -1619,6 +1761,30 @@
   ],
   "reviewed": false
  },
+ "dexamethasone@eye": {
+  "common": [
+   "skin_irritation"
+  ],
+  "serious": [
+   "eye_problems",
+   "serious_infection",
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_glaucoma",
+   "for_infection",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: dexamethasone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35e47fcd-e020-43e5-8322-41f8060d220d"
+   }
+  ],
+  "reviewed": false
+ },
  "dexchlorphenamine": {
   "common": [],
   "serious": [],
@@ -1748,6 +1914,40 @@
    {
     "label": "NHS: side effects of diclofenac",
     "url": "https://www.nhs.uk/medicines/diclofenac/side-effects-of-diclofenac/"
+   }
+  ],
+  "reviewed": false
+ },
+ "diclofenac@topical": {
+  "common": [
+   "skin_irritation",
+   "rash"
+  ],
+  "serious": [
+   "heart_attack_stroke",
+   "stomach_bleeding",
+   "liver_injury",
+   "kidney_injury",
+   "severe_allergy",
+   "severe_skin_reaction",
+   "high_blood_pressure_effect",
+   "heart_failure"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_heart",
+   "for_kidney",
+   "for_liver",
+   "for_stomach_ulcer",
+   "for_asthma",
+   "for_blood_pressure",
+   "for_older"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: diclofenac sodium",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0416ce03-c345-9d9e-e063-6294a90ad940"
    }
   ],
   "reviewed": false
@@ -2439,6 +2639,36 @@
    {
     "label": "NHS: side effects of fluticasone nasal spray and drops",
     "url": "https://www.nhs.uk/medicines/fluticasone-nasal-spray-and-drops/side-effects-of-fluticasone-nasal-spray-and-drops/"
+   }
+  ],
+  "reviewed": false
+ },
+ "fluticasone@inhaled": {
+  "common": [
+   "oral_thrush",
+   "sore_throat",
+   "headache",
+   "cough",
+   "nausea",
+   "respiratory_infection"
+  ],
+  "serious": [
+   "severe_allergy",
+   "adrenal_suppression",
+   "eye_problems",
+   "weak_bones",
+   "serious_infection"
+  ],
+  "careful": [
+   "for_children",
+   "for_drug_allergy",
+   "for_glaucoma",
+   "for_infection"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: fluticasone propionate",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=348cbd8c-edeb-499c-961d-3aeb5cc2cef1"
    }
   ],
   "reviewed": false
@@ -3323,6 +3553,35 @@
   ],
   "reviewed": false
  },
+ "ketoconazole@oral": {
+  "common": [
+   "nausea",
+   "vomiting",
+   "diarrhoea",
+   "stomach_pain",
+   "headache"
+  ],
+  "serious": [
+   "liver_injury",
+   "irregular_heartbeat",
+   "severe_allergy",
+   "adrenal_suppression"
+  ],
+  "careful": [
+   "for_drug_allergy",
+   "for_heart",
+   "for_liver",
+   "for_breastfeeding",
+   "for_alcohol"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: ketoconazole",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=369f31da-d3c3-49b8-956f-f70598760164"
+   }
+  ],
+  "reviewed": false
+ },
  "ketoprofen": {
   "common": [],
   "serious": [],
@@ -3360,6 +3619,29 @@
    {
     "label": "US drug label: ketorolac tromethamine",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04d5114e-332b-4ed0-85df-b276c1dc296c"
+   }
+  ],
+  "reviewed": false
+ },
+ "ketorolac@eye": {
+  "common": [
+   "skin_irritation"
+  ],
+  "serious": [
+   "bleeding",
+   "breathing_problems",
+   "eye_problems"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_bleeding",
+   "for_asthma"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: ketorolac tromethamine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1580b751-15ff-4193-8f22-25a9a468989a"
    }
   ],
   "reviewed": false
@@ -3544,6 +3826,7 @@
    "for_drug_allergy",
    "for_heart"
   ],
+  "route": "inhaled",
   "sources": [
    {
     "label": "US drug label: levalbuterol",
@@ -4174,6 +4457,26 @@
   ],
   "reviewed": false
  },
+ "moxifloxacin@eye": {
+  "common": [
+   "blurred_vision",
+   "skin_irritation",
+   "itching"
+  ],
+  "serious": [
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_drug_allergy"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: moxifloxacin hydrochloride",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f92f110-32d6-4d0c-a415-7a9a4cafb9b8"
+   }
+  ],
+  "reviewed": false
+ },
  "naproxen": {
   "common": [
    "constipation",
@@ -4385,6 +4688,26 @@
    {
     "label": "UK product information (eMC): ofloxacin",
     "url": "https://www.medicines.org.uk/emc/product/8481/smpc"
+   }
+  ],
+  "reviewed": false
+ },
+ "ofloxacin@eye": {
+  "common": [
+   "skin_irritation"
+  ],
+  "serious": [
+   "severe_allergy",
+   "severe_skin_reaction"
+  ],
+  "careful": [
+   "for_drug_allergy",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: ofloxacin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c01de7a-a885-4bf0-8df0-7c62170b7850"
    }
   ],
   "reviewed": false
@@ -5436,6 +5759,39 @@
   ],
   "reviewed": false
  },
+ "salbutamol@oral": {
+  "common": [
+   "shaking",
+   "nervousness",
+   "headache",
+   "palpitations",
+   "nausea",
+   "dizziness"
+  ],
+  "serious": [
+   "breathing_problems",
+   "irregular_heartbeat",
+   "severe_allergy",
+   "severe_skin_reaction",
+   "low_potassium"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_heart",
+   "for_epilepsy",
+   "for_blood_pressure",
+   "for_diabetes",
+   "for_thyroid"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: albuterol",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=230d66fc-f62c-42a6-adb3-0a0f879c8ad4"
+   }
+  ],
+  "reviewed": false
+ },
  "salicylic_acid": {
   "common": [],
   "serious": [],
@@ -5695,6 +6051,30 @@
   ],
   "reviewed": false
  },
+ "tacrolimus@topical": {
+  "common": [
+   "skin_irritation",
+   "itching",
+   "headache"
+  ],
+  "serious": [
+   "cancer_risk"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_children",
+   "for_drug_allergy",
+   "for_infection",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: tacrolimus",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=80e6817a-9b1e-4f0f-e053-2a91aa0a3d15"
+   }
+  ],
+  "reviewed": false
+ },
  "tadalafil": {
   "common": [
    "indigestion",
@@ -5818,6 +6198,25 @@
    {
     "label": "NHS: side effects of terbinafine",
     "url": "https://www.nhs.uk/medicines/terbinafine/side-effects-of-terbinafine/"
+   }
+  ],
+  "reviewed": false
+ },
+ "terbinafine@topical": {
+  "common": [
+   "itching",
+   "skin_irritation"
+  ],
+  "serious": [
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_drug_allergy"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): terbinafine",
+    "url": "https://www.medicines.org.uk/emc/product/6326/smpc"
    }
   ],
   "reviewed": false

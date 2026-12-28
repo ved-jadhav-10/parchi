@@ -4,3 +4,5 @@ KIT 150mg,tablet,"The name is only a form word and a number, so ordinary words o
 Vigore,spray,"The row says sildenafil, but the spray of this name sold is a lidocaine spray with no sildenafil"
 TusQ-DX,tablet,"The row lacks dextromethorphan, the cough medicine in it; a corrected row is in extra_brands.csv"
 TusQ-DX DT,tablet,"The row lacks dextromethorphan, the cough medicine in it; a corrected row is in extra_brands.csv"
+Unipuff SF 50mg/250mcg,capsule,"The row says 50 mg of salmeterol, a thousand times what an inhaler gives, and no page of the product was found to correct it from"
+Unipuff SF 50mg/250mcg,inhalation_capsule,"The row says 50 mg of salmeterol, a thousand times what an inhaler gives, and no page of the product was found to correct it from"

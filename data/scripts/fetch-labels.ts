@@ -7,7 +7,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { ROOT, readCsv, readJson } from './compounds-lib.ts'
-import { rankIngredients, usName, nhsSlug } from './side-effects-lib.ts'
+import { SIDE_DIR, rankIngredients, splitKey, usName, nhsSlug } from './side-effects-lib.ts'
 
 const sleep = (ms: number) => new Promise(r => setTimeout(r, ms))
 const UA = { 'User-Agent': 'label-data-fetcher/1.0' }
@@ -68,7 +68,7 @@ for (const id of new Set([...EXTRA, ...rankIngredients().slice(0, Number(process
   if (existsSync(file) && JSON.parse(readFileSync(file, 'utf8')).status === 404) {
     await get(`https://api.fda.gov/drug/label.json?search=${search}&limit=15`, join(ROOT, 'data', 'cache', 'openfda', `${id}.otc.json`))
   }
-  const slug = nhsSlug(id, info[id].name)
+  const slug = nhsSlug(id, info[id].name)!
   // inhaler pages use the plural in their addresses
   const [side, who] = id === 'salbutamol' ? [`side-effects-of-${slug}s`, `who-can-and-cannot-use-${slug}s`] : [`side-effects-of-${slug}`, `who-can-and-cannot-take-${slug}`]
   await get(`https://www.nhs.uk/medicines/${slug}/${side}/`, join(ROOT, 'data', 'cache', 'web', `${id}.nhs-side.json`))
@@ -76,13 +76,33 @@ for (const id of new Set([...EXTRA, ...rankIngredients().slice(0, Number(process
   await mainPage(NHS_MAIN[id] ?? slug, join(ROOT, 'data', 'cache', 'web', `${id}.nhs-side.json`))
   if (++n % 20 === 0) console.log(n)
 }
+// entries for one route: labels for that route alone, and an NHS page only where one is named for it
+for (const line of readFileSync(join(SIDE_DIR, 'picks.txt'), 'utf8').split(/\r?\n/)) {
+  const [key, source] = line.split('|')
+  if (line.startsWith('#') || !key.includes('@')) continue
+  const { id } = splitKey(key)
+  const [kind, route = 'oral'] = source.split(':')
+  if (kind === 'f') {
+    const search = `openfda.generic_name:"${usName(id, info[id].name)}"+AND+openfda.route:"${route.toUpperCase()}"`.replace(/ /g, '%20')
+    const file = join(ROOT, 'data', 'cache', 'openfda', `${id}.${route.toLowerCase()}.json`)
+    await get(`https://api.fda.gov/drug/label.json?search=${search}+AND+_exists_:adverse_reactions&limit=15`, file)
+    // over the counter labels have no section of adverse reactions
+    if (existsSync(file) && JSON.parse(readFileSync(file, 'utf8')).status === 404) await get(`https://api.fda.gov/drug/label.json?search=${search}&limit=15`, file)
+  }
+  const slug = nhsSlug(key, info[id].name)
+  if (slug) {
+    await get(`https://www.nhs.uk/medicines/${slug}/side-effects-of-${slug}/`, join(ROOT, 'data', 'cache', 'web', `${key}.nhs-side.json`))
+    await get(`https://www.nhs.uk/medicines/${slug}/who-can-and-cannot-take-${slug}/`, join(ROOT, 'data', 'cache', 'web', `${key}.nhs-who.json`))
+    await mainPage(slug, join(ROOT, 'data', 'cache', 'web', `${key}.nhs-side.json`))
+  }
+}
 // UK and EU regulator pages for ingredients that have no US label
 for (const { id, url } of readCsv(join(ROOT, 'data', 'curated', 'side-effects', 'pages.csv'))) {
   await get(url, join(ROOT, 'data', 'cache', 'web', `${id}.other.json`))
 }
 // dependence, driving and similar are often only on the common-questions page
 for (const id of ['diazepam', 'clonazepam', 'lorazepam', 'zolpidem', 'tramadol', 'codeine', 'pregabalin', 'gabapentin']) {
-  const slug = nhsSlug(id, info[id].name)
+  const slug = nhsSlug(id, info[id].name)!
   await get(`https://www.nhs.uk/medicines/${slug}/common-questions-about-${slug}/`, join(ROOT, 'data', 'cache', 'web', `${id}.nhs-faq.json`))
   await get(`https://www.nhs.uk/medicines/${slug}/about-${slug}/`, join(ROOT, 'data', 'cache', 'web', `${id}.nhs-about.json`))
 }

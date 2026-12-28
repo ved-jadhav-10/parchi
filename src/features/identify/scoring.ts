@@ -2,7 +2,7 @@ import type { BrandRecord } from '../../shared/data'
 import type { Ingredient } from '../../shared/types'
 import { startsWithWords, type BrandIndex, type Line, type Variant } from './brand-index'
 import { foldSpelling } from './devanagari'
-import { LIQUID_FORMS, SOLID_FORMS } from './forms'
+import { formRank } from './forms'
 import { HINT_FORMS, MODIFIERS, parseName, type ParsedName } from './parse'
 import { phoneticCodes, similarity, trigrams, typoDistance } from './similarity'
 
@@ -93,7 +93,7 @@ const spelled = (q: ParsedName, v: Variant) =>
   SWALLOWED.has(v.rec.form) && v.literal === q.literal &&
   (q.numbers.length ? numberHits(q, v.nameNumbers) === q.numbers.length : v.base)
 
-const formPreference = (v: Variant): number => (SOLID_FORMS.has(v.rec.form) ? 0 : LIQUID_FORMS.has(v.rec.form) ? 1 : 2)
+const formPreference = (v: Variant): number => formRank(v.rec.form)
 
 function compare(a: Scored, b: Scored): number {
   return (

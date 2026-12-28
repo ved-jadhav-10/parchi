@@ -133,13 +133,28 @@ function Disclosure({ title, children }: { title: string; children: ReactNode })
   )
 }
 
+const BORROWED = {
+  systemic: 'fxFromSystemic', eye: 'fxFromEye', ear: 'fxFromEar',
+  assumed_topical: 'fxAssumedSkin', assumed_eye: 'fxAssumedEye', assumed_nasal: 'fxAssumedNose', assumed_inhaled: 'fxAssumedInhaled',
+} as const
+
 function Medicine({ view }: { view: Of<'medicine'> }) {
   const { t } = useI18n()
   const known = view.common.length + view.serious.length + view.careful.length > 0
   return (
     <>
+      {view.borrowed.map((b) => (
+        <p key={b.from} className="fx-basis">
+          <Mixed text={t(BORROWED[b.from], { name: b.names.join(', ') })} />
+        </p>
+      ))}
       <Serious effects={view.serious} lead={t('fxHelpIf')} />
       <NoData names={view.noData} medicine />
+      {view.otherForm.length > 0 && (
+        <p className="fx-none">
+          <Mixed text={t(view.otherForm.length > 1 ? 'fxOtherFormMany' : 'fxOtherForm', { name: view.otherForm.join(', ') })} />
+        </p>
+      )}
       {known && (
         <Disclosure title={t(view.common.length ? 'fxMore' : view.careful.length ? 'fxCareful' : 'fxAbout')}>
           {!view.common.length && <p className="fx-none">{t('fxNoCommon')}</p>}

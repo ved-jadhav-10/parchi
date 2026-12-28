@@ -3,7 +3,7 @@ import { distance } from 'fastest-levenshtein'
 import type { BrandRecord, IngredientsData } from '../../shared/data'
 import type { Ingredient, ItemKind } from '../../shared/types'
 import { DEVANAGARI, foldSpelling, soundKey, transliterateDevanagari } from './devanagari'
-import { LIQUID_FORMS, SOLID_FORMS } from './forms'
+import { formRank } from './forms'
 
 export interface Suggestion {
   name: string
@@ -53,7 +53,6 @@ function buildEntries(brands: BrandRecord[], data: IngredientsData): Entry[] {
     })
   }
 
-  const formRank = (f: string) => (SOLID_FORMS.has(f) ? 0 : LIQUID_FORMS.has(f) ? 1 : 2)
   const brandGroup = (r: BrandRecord) => {
     const tier = r.curated ? 0 : r.tier + (r.discontinued ? 2 : 0)
     return tier === 0 ? 1 : tier === 1 ? 2 : 2 + tier

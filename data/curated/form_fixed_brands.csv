@@ -158,3 +158,89 @@ Zovi 5%,powder,dusting_powder,Contains only medicines that are put on the skin
 Zovi 10%,oral_solution,topical_solution,Contains only medicines that are put on the skin
 Zylo-P 5%,oral_solution,topical_solution,Contains only medicines that are put on the skin
 Digene Gel,suspension,oral_gel,"Antacid gel that is swallowed; its name says gel, so typing gel must fit it"
+Airtec FB 400 Instacap,other,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Airtec FB 200 Instacap,other,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Airz,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Airz-FF,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Besvil 100 Octacap,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Budamate Forte Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Budamate 400 Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Budamate 200 Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Budamate 100 Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Budate Forte Transpules 2ml,other,respules,"Transpules are nebuliser liquid, not swallowed"
+Budate 400 Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Budate 200 Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Budate 100mcg Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Budate Transpules,other,respules,"Transpules are nebuliser liquid, not swallowed"
+Budetrol 12mcg/400mcg,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Budetrol Forte,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Combihale FF 250 Redicaps,other,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Combihale FF 500 Redicaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Combihale FF 100 Redicaps,other,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Duomate Forte Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Duomate Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Esiflo 250 Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Esiflo 500 Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Esiflo 100 Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Fluticort F 250,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Flutrol 250,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Flutrol 500,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Flutrol 50mcg/100mcg,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Fomtide 200 Octacap,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Fomtide 400 Octacaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Formoflo Forte Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Formoflo 250 Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Formoflo 6mcg/100mcg Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Formoflo 6mcg/200mcg Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Formonide 200,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Glycoflo Neb 25mcg/2ml Transpules,other,respules,"Transpules are nebuliser liquid, not swallowed"
+Glycohale FB,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Indamet 160,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Indamet 320,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Indamet 80,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Loftair,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Nistami Ecopack,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Pulmosmart 200 Pulmicaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Pulmosmart 400 Pulmicaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Quikhale FB 200,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Quikhale FB 400,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Quikhale SF 50mcg/250mcg,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Quikhale SF 50 mcg/500 mcg,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Quikhale T 18mcg,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Salbair I Neb 0.63mg Transpules 2.5ml,other,respules,"Transpules are nebuliser liquid, not swallowed"
+Salbair I Neb 1.25 Transpules 2.5ml,other,respules,"Transpules are nebuliser liquid, not swallowed"
+Salbair-I 100mcg/40mcg Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Salbair Neb 0.31 Transpules,other,respules,"Transpules are nebuliser liquid, not swallowed"
+Salbair Neb 1.25mg Transpules,other,respules,"Transpules are nebuliser liquid, not swallowed"
+Salbair 100mcg Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Seretide 50mcg/500mcg Accuhaler,capsule,inhaler,"Accuhaler is a multi-dose dry powder inhaler device, not a capsule or anything swallowed"
+Seretide 50mcg/250mcg Accuhaler,capsule,inhaler,"Accuhaler is a multi-dose dry powder inhaler device, not a capsule or anything swallowed"
+Seretide 50mcg/100mcg Accuhaler,capsule,inhaler,"Accuhaler is a multi-dose dry powder inhaler device, not a capsule or anything swallowed"
+Tiate 18mcg Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Tiate 9mcg Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Tiomate Transcaps,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Unipuff FB 6mcg/200mcg,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Unipuff FB 6mcg/400mcg,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Unipuff FF 6mcg/250mcg,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Unipuff FG 6mcg/25mcg,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Vent FB 6 mcg/200 mcg,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Ventiflo 100mcg,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Ventiflo 250mcg,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Ventiflo 50mcg,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Vilor-F,capsule,inhalation_capsule,Dry powder capsule for an inhaler device; checked on pharmacy listing and inhaler strength
+Combimist-L Respicap,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+ForAir 250 Respicap,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+ForAir 500 Respicap,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+ForAir 100 Respicap,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Forglyn Forte Respicap,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Forglyn Plus Respicap,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Forglyn Respicap,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Formonide Forte Respicap,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Formonide 400 Respicaps,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Formosone Forte Respicap,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Formosone 250 Respicap,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Formosone 6mcg/100mcg Respicap,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Formost 200 Respicap,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Formost 400 Respicap,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+FORMOST 6MCG/100MCG RESPICAP,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so
+Glynium Respicap,inhaler,inhalation_capsule,Dry powder capsule for an inhaler device; its name says so

@@ -30,6 +30,7 @@ export const formNames = {
   soap: l('soap', 'साबुन'),
   injection: l('injection', 'इंजेक्शन'),
   inhaler: l('inhaler', 'इन्हेलर'),
+  inhalation_capsule: l('inhaler capsule', 'इन्हेलर वाला कैप्सूल'),
   respules: l('respules for a nebuliser', 'नेबुलाइज़र वाली दवा (respules)'),
   lozenge: l('lozenge', 'चूसने वाली गोली'),
   oromucosal: l('mouth application', 'मुँह के अंदर लगाने की दवा'),

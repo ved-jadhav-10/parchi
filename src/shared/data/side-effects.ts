@@ -7,6 +7,8 @@ export interface SideEffectEntry {
   serious: string[]
   careful: string[]
   sources: Source[]
+  /** the route the data is about; absent for the medicine taken by mouth or injected */
+  route?: string
   no_data?: boolean
 }
 

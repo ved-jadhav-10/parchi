@@ -6,8 +6,8 @@
  */
 import { readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { ROOT, readJson } from './compounds-lib.ts'
-import { FIELDS, SIDE_DIR, rankIngredients, squash, type Doc, type Field } from './side-effects-lib.ts'
+import { ROOT, readCsv, readJson } from './compounds-lib.ts'
+import { FIELDS, SIDE_DIR, rankIngredients, splitKey, squash, type Doc, type Field } from './side-effects-lib.ts'
 import { fdaDoc, nhsDoc, nhsPage, otherDoc } from './label-text.ts'
 
 const info = readJson(join(ROOT, 'public', 'data', 'ingredients.json')).ingredients
@@ -54,16 +54,22 @@ function quote(doc: Doc, field: Field, re: RegExp): string | null {
 
 const WEIGHT = ['pregnancy', 'children', 'drug_allergy', 'heart', 'kidney', 'liver', 'bleeding', 'stomach_ulcer', 'asthma', 'mental_health',
   'epilepsy', 'myasthenia', 'glaucoma', 'prostate', 'blood_pressure', 'diabetes', 'thyroid', 'infection', 'older', 'breastfeeding', 'alcohol', 'driving'].map(t => `for_${t}`)
+const today = new Date().toISOString().slice(0, 10)
+const checked = new Map(readCsv(join(SIDE_DIR, 'evidence.csv')).map(e => [`${e.id}|${e.field}|${e.term}|${e.quote}`, e.checked_on]))
 const items: Record<string, any> = {}
 const evidence: string[][] = []
 const problems: string[] = []
 for (const line of lines('picks.txt')) {
   const [id, source, route, ...lists] = line.split('|')
-  if (!info[id]) throw new Error(`unknown ingredient ${id}`)
-  const [src, fdaRoute] = source.split(':')
+  const key = splitKey(id)
+  if (!info[key.id]) throw new Error(`unknown ingredient ${id}`)
+  if (key.route && route) throw new Error(`${id}: the route is in the key`)
+  // a label is named by its set id where the best scored one is for another product than the route says
+  const [src, fdaRoute, setId] = source.split(':')
+  const name = info[key.id].name
   const docs: Record<string, Doc | null> = {}
   const doc = (kind: string) =>
-    (kind in docs ? docs[kind] : (docs[kind] = kind === 'n' ? nhsDoc(id) : kind === 'f' ? fdaDoc(id, info[id].name, fdaRoute) : kind === 'q' ? nhsPage(id, 'faq') : kind === 'a' ? nhsPage(id, 'about') : otherDoc(id, info[id].name)))
+    (kind in docs ? docs[kind] : (docs[kind] = kind === 'n' ? nhsDoc(id) : kind === 'f' ? fdaDoc(key.id, name, fdaRoute, setId, !!key.route) : kind === 'q' ? nhsPage(id, 'faq') : kind === 'a' ? nhsPage(id, 'about') : otherDoc(id, name)))
   const item: any = { common: [], serious: [], careful: [] }
   if (route) item.route = route
   const used = new Map<string, string>()
@@ -80,7 +86,7 @@ for (const line of lines('picks.txt')) {
       if (field !== 'careful' && item[field].length === (field === 'serious' ? 8 : 6)) { problems.push(`${id} ${field}: too many`); continue }
       item[field].push(id2)
       used.set(d!.url, d!.label)
-      evidence.push([id, field, id2, d!.url, found, '2026-12-27', anchor ?? ''])
+      evidence.push([id, field, id2, d!.url, found, checked.get(`${id}|${field}|${id2}|${found}`) ?? today, anchor ?? ''])
     }
   })
   // one effect is shown once: under "get medical help" rather than under "common"

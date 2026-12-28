@@ -141,3 +141,20 @@ test('does not promise common effects when there are none listed', async ({ page
   await fx.locator('summary').click()
   await expect(fx.getByText('We have no list of common side effects for this.')).toBeVisible()
 })
+
+test('says when the data is only for another form, in English and Hindi', async ({ page }) => {
+  const json = { ...FIXTURE, items: { paracetamol: { ...FIXTURE.items.paracetamol, route: 'topical' } } }
+  await standIn(page, json)
+  await add(page, 'Dolo 650')
+  const fx = effects(page)
+  await expect(fx).toContainText(
+    'Our side effect data for Paracetamol is only for another form of it (for example a cream), not for this one. That does not mean it has none.',
+  )
+  await expect(fx).not.toContainText('Test sleepiness')
+  await expect(fx.locator('summary')).toHaveCount(0)
+
+  await page.getByRole('button', { name: 'हिन्दी' }).click()
+  const hindi = page.getByRole('region', { name: 'साइड इफ़ेक्ट' })
+  await expect(hindi).toContainText('Paracetamol के साइड इफ़ेक्ट की जो जानकारी हमारे पास है, वह इसके किसी दूसरे रूप (जैसे क्रीम) की है, इस रूप की नहीं।')
+  await expect(hindi).not.toContainText('परीक्षण')
+})

@@ -20,10 +20,10 @@ const AYURVEDIC = /\b(?:churna|churnam|vati|guggulu?|arishtam?|aristha|asava[m]?
 const EXPIRY = /^(?:(?:0?[1-9]|1[0-2])[/-](?:20)?\d{2}|(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*[ /-]?(?:20)?\d{2})$/i
 const DOSE_PATTERN = /(?:^|\s)[\d½] ?- ?[\d½] ?- ?[\d½]/
 /** Signs on a line that the paper is about medicines. */
-const MEDICINE_SIGN = /\b(?:rx|tab|tablets?|caps?|capsules?|syp|syrup|inj|churna|od|bd|tds|sos|expiry|exp)\b|^[tc]\. ?[a-z]{2}/i
+const MEDICINE_SIGN = /\b(?:rx|tab|tablets?|caps?|capsules?|rotacaps?|syp|syrup|inj|churna|od|bd|tds|sos|expiry|exp)\b|^[tc]\. ?[a-z]{2}/i
 const LETTERS = /[A-Za-z]{3,}|[\u0900-\u097F]{2,}/
 /** Words that fill a dose, timing or size column. A cell holding nothing else is not a name. */
-const FILLER = /\b(?:tab|tabs|tablet|tablets|cap|caps|capsule|capsules|syp|syrup|inj|drops?|days?|weeks?|months?|daily|once|twice|thrice|before|after|with|food|meals?|breakfast|lunch|dinner|morning|night|noon|evening|bedtime|when|needed|nos|strips?|pack|size)\b/gi
+const FILLER = /\b(?:tab|tabs|tablet|tablets|cap|caps|capsule|capsules|rotacap|rotacaps|syp|syrup|inj|drops?|days?|weeks?|months?|daily|once|twice|thrice|before|after|with|food|meals?|breakfast|lunch|dinner|morning|night|noon|evening|bedtime|when|needed|nos|strips?|pack|size)\b/gi
 /** A column heading over the names. */
 export const NAME_HEADING = /^(?:particulars?|items?(?: ?name| description)?|products?(?: ?name| description)?|description(?: of goods)?|medicines?(?: name)?|medications?|drugs?(?: name)?|name of (?:the )?(?:medicine|drug|item|product)s?)$/i
 

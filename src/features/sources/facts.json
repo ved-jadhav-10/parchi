@@ -1,6 +1,6 @@
 {
   "brands": {
-    "entries": 32019,
+    "entries": 32018,
     "byHand": 85,
     "ingredients": 1288,
     "checkedByHand": "2026-12-27"
@@ -11,7 +11,7 @@
   },
   "sideEffects": {
     "ingredients": 204,
-    "checked": "2026-12-27"
+    "checked": "2026-12-28"
   },
   "interactions": {
     "rules": 52,

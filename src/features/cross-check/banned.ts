@@ -2,7 +2,7 @@
 // must equal the banned set, and strengths and dosage form must match when the notification names them.
 import type { BannedData, BannedEntry } from '../../shared/data'
 import type { Line } from './lines'
-import { routeOf } from './routes'
+import { routeOf } from '../../shared/routes'
 import type { CrossCheckData, Finding } from './types'
 
 function formMatches(banned: BannedData, entry: BannedEntry, form: string): boolean {

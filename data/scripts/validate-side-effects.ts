@@ -6,7 +6,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { ROOT, readCsv, readJson } from './compounds-lib.ts'
-import { FIELDS, SIDE_DIR, squash, type Doc } from './side-effects-lib.ts'
+import { FIELDS, SIDE_DIR, splitKey, squash, type Doc } from './side-effects-lib.ts'
 import { fdaDoc, nhsDoc, nhsPage, otherDoc } from './label-text.ts'
 
 const data = readJson(join(ROOT, 'public', 'data', 'side_effects.json'))
@@ -25,7 +25,9 @@ for (const id of Object.keys(info).filter(i => info[i].curated)) if (!data.items
 const rows = new Set(evidence.map(e => `${e.id}|${e.field}|${e.term}`))
 const listed = new Set<string>()
 for (const [id, item] of Object.entries<any>(data.items)) {
-  if (!info[id]) fail(`${id}: unknown ingredient`)
+  const key = splitKey(id)
+  if (!info[key.id]) fail(`${id}: unknown ingredient`)
+  if (key.route && item.route) fail(`${id}: the route is in the key`)
   const total = FIELDS.reduce((n, f) => n + item[f].length, 0)
   if (!!item.no_data !== (total === 0)) fail(`${id}: no_data must be set exactly when there are no terms`)
   if (total && !item.sources.length) fail(`${id}: no source`)
@@ -47,7 +49,7 @@ for (const [id, item] of Object.entries<any>(data.items)) {
 
 const routes = new Map(
   readFileSync(join(SIDE_DIR, 'picks.txt'), 'utf8').split(/\r?\n/).filter(l => l && !l.startsWith('#'))
-    .map(l => [l.split('|')[0], l.split('|')[1].split(':')[1]]),
+    .map(l => [l.split('|')[0], l.split('|')[1].split(':')]),
 )
 const patterns = new Map(
   readFileSync(join(SIDE_DIR, 'patterns.txt'), 'utf8').split(/\r?\n/).filter(Boolean)
@@ -61,7 +63,9 @@ for (const e of evidence) {
   if (!new RegExp(e.anchor?.replace(/~/g, '|') || patterns.get(e.term)!, 'i').test(e.quote)) fail(`${e.id} ${e.term}: quote does not contain it`)
   if (!data.items[e.id]?.sources.some((s: any) => s.url === e.source_url)) fail(`${e.id} ${e.term}: source not listed on the item`)
   let found = docs.get(e.id)
-  if (!found) docs.set(e.id, (found = [nhsDoc(e.id), fdaDoc(e.id, info[e.id].name, routes.get(e.id)), otherDoc(e.id, info[e.id].name), nhsPage(e.id, 'faq'), nhsPage(e.id, 'about')].filter(d => !!d)))
+  const key = splitKey(e.id)
+  const name = info[key.id].name
+  if (!found) docs.set(e.id, (found = [nhsDoc(e.id), fdaDoc(key.id, name, routes.get(e.id)?.[1], routes.get(e.id)?.[2], !!key.route), otherDoc(e.id, name), nhsPage(e.id, 'faq'), nhsPage(e.id, 'about')].filter(d => !!d)))
   const doc = found.find(d => d.url === e.source_url)
   if (!doc) uncached++
   else if (Object.values(doc.sections).some(text => squash(text).includes(e.quote))) verified++

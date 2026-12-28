@@ -39,6 +39,10 @@
   "en": "Breathing problems",
   "hi": "साँस लेने में दिक्कत"
  },
+ "cancer_risk": {
+  "en": "Rare skin cancer or lymph gland cancer reported",
+  "hi": "बहुत कम मामलों में त्वचा या लिम्फ़ ग्रंथि का कैंसर बताया गया है"
+ },
  "cold_hands_feet": {
   "en": "Cold hands or feet",
   "hi": "हाथ-पैर ठंडे पड़ना"
@@ -386,6 +390,10 @@
  "skin_irritation": {
   "en": "Irritation where applied",
   "hi": "लगाने की जगह पर जलन"
+ },
+ "skin_thinning": {
+  "en": "Thin or stretch-marked skin",
+  "hi": "त्वचा पतली होना या खिंचाव के निशान"
  },
  "sleep_problems": {
   "en": "Trouble sleeping",

@@ -119,3 +119,5 @@ lung_damage|Lung damage (cough, breathlessness)|फेफड़ों को न
 heart_inflammation|Inflammation of the heart|दिल में सूजन|myocarditis
 blocked_bowel|Blocked bowel (severe constipation)|आँत रुकना (तेज़ कब्ज़)|hypomotility|paralytic ileus|intestinal obstruction
 thyroid_problems|Thyroid problems|थायरॉइड की गड़बड़ी|thyroid abnormalit|hypothyroidism|hyperthyroidism
+skin_thinning|Thin or stretch-marked skin|त्वचा पतली होना या खिंचाव के निशान|thinning|atrophic|striae
+cancer_risk|Rare skin cancer or lymph gland cancer reported|बहुत कम मामलों में त्वचा या लिम्फ़ ग्रंथि का कैंसर बताया गया है|malignanc\w*|lymphoma

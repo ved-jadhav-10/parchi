@@ -10,18 +10,21 @@ const FORM_HINTS: Record<string, string> = {
   drop: 'drops', drops: 'drops', gtt: 'drops',
   inj: 'injection', injection: 'injection', amp: 'injection', vial: 'injection', iv: 'injection',
   oint: 'topical', ointment: 'topical', cream: 'topical', gel: 'topical', lotion: 'topical',
-  inh: 'inhaler', inhaler: 'inhaler', rotacap: 'inhaler', puff: 'inhaler', respules: 'respules',
+  inh: 'inhaler', inhaler: 'inhaler', rotacap: 'inhalation_capsule', rotacaps: 'inhalation_capsule', puff: 'inhaler', respules: 'respules',
 }
 /** Product forms that satisfy each typed hint. */
 export const HINT_FORMS: Record<string, Set<string>> = {
   tablet: new Set(['tablet']),
-  capsule: new Set(['capsule']),
+  // a dry powder capsule is still asked for as a capsule or with the inhaler it goes in
+  capsule: new Set(['capsule', 'inhalation_capsule']),
   liquid: new Set(['syrup', 'suspension', 'dry_syrup', 'oral_solution', 'oral_gel']),
   drops: new Set(['oral_drops', 'eye_drops', 'ear_drops', 'eye_ear_drops', 'nasal_drops']),
   injection: new Set(['injection']),
   topical: new Set(['cream', 'ointment', 'gel', 'lotion', 'spray', 'topical_solution', 'dusting_powder', 'oral_gel']),
   // an inhaler and the liquid for a nebuliser are used differently, so neither stands for the other
   inhaler: new Set(['inhaler']),
+  // many rotacaps are filed as inhalers in the brand data
+  inhalation_capsule: new Set(['inhalation_capsule', 'inhaler']),
   respules: new Set(['respules']),
 }
 

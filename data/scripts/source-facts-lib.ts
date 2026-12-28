@@ -12,7 +12,7 @@ export function sourceFacts(root: string) {
 
   const brands = data('brands')
   const compounds = data('compounds')
-  const sideEffects = Object.values<{ no_data?: boolean }>(data('side_effects').items)
+  const sideEffects = Object.entries<{ no_data?: boolean }>(data('side_effects').items)
   const ayurveda = data('ayurveda')
   const safety = data('herb_safety')
   const banned = data('banned_fdc')
@@ -26,7 +26,8 @@ export function sourceFacts(root: string) {
       checked: compounds.source.fetched_on as string,
     },
     sideEffects: {
-      ingredients: sideEffects.filter((i) => !i.no_data).length,
+      // an ingredient may have an entry for each route it has data for
+      ingredients: new Set(sideEffects.filter(([, i]) => !i.no_data).map(([key]) => key.split('@')[0])).size,
       checked: latest('data/curated/side-effects/evidence.csv'),
     },
     interactions: {

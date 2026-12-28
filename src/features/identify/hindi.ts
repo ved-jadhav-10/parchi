@@ -3,7 +3,7 @@
 import { distance } from 'fastest-levenshtein'
 import type { BrandIndex, Line, Variant } from './brand-index'
 import { foldSpelling, soundKey } from './devanagari'
-import { LIQUID_FORMS, SOLID_FORMS } from './forms'
+import { formRank } from './forms'
 import { HINT_FORMS, MODIFIERS, type ParsedName } from './parse'
 import { differentIngredients, strengthFit, type Scored } from './scoring'
 
@@ -38,7 +38,6 @@ export interface SoundMatcher {
 }
 
 const STRENGTH_RANK = { match: 0, none: 0, partial: 1, mismatch: 2 }
-const formRank = (f: string) => (SOLID_FORMS.has(f) ? 0 : LIQUID_FORMS.has(f) ? 1 : 2)
 
 /** Hand-checked, then popularity tier, on sale before discontinued. */
 const popularity = (v: Variant) => (v.rec.curated ? 0 : 1 + v.rec.tier) + (v.rec.discontinued ? 5 : 0)

@@ -34,7 +34,20 @@ const NHS: Record<string, string> = {
   fluticasone: 'fluticasone-nasal-spray-and-drops', beclometasone: 'beclometasone-inhaler', valproic_acid: 'sodium-valproate',
   clavulanic_acid: 'co-amoxiclav', hydroxyzine: 'hydroxyzine', progesterone: 'utrogestan', clotrimazole: 'clotrimazole',
 }
-export const nhsSlug = (id: string, name: string) => NHS[id] ?? name.toLowerCase().replace(/[^a-z0-9]+/g, '-')
+/**
+ * A key for one route has a page only when one is named here: the page found by the ingredient's name is
+ * about the usual form, and must not be read as being about this one.
+ */
+export const nhsSlug = (key: string, name: string): string | null =>
+  NHS[key] ?? (key.includes('@') ? null : name.toLowerCase().replace(/[^a-z0-9]+/g, '-'))
+
+export const ROUTES = ['oral', 'injection', 'topical', 'eye', 'ear', 'nasal', 'inhaled', 'vaginal']
+/** An entry is keyed "<ingredient>", or "<ingredient>@<route>" for the data about one route. */
+export function splitKey(key: string): { id: string; route?: string } {
+  const [id, route] = key.split('@')
+  if (route !== undefined && !ROUTES.includes(route)) throw new Error(`unknown route in ${key}`)
+  return { id, route }
+}
 
 export interface Doc {
   type: 'nhs' | 'openfda' | 'other'

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import brandsRaw from '../../../public/data/brands.json?raw'
-import type { BrandsJson } from '../../shared/data'
+import brandsRaw from '../../public/data/brands.json?raw'
+import type { BrandsJson } from './data'
 import { FORM_ROUTE, isSystemic } from './routes'
 
 describe('form routes', () => {

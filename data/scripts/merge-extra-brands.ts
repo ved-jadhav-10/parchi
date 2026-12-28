@@ -57,8 +57,10 @@ b.brands = kept
 b.curated = curated
 
 // Forms the source data does not have are appended, so that form indexes stay put.
-if (!b.forms.includes('oral_gel')) b.forms.push('oral_gel')
-b.form_route.oral_gel = 'oral'
+for (const [form, route] of [['oral_gel', 'oral'], ['inhalation_capsule', 'inhaled']]) {
+  if (!b.forms.includes(form)) b.forms.push(form)
+  b.form_route[form] = route
+}
 const formFixes = new Map(curatedCsv('form_fixed_brands.csv').map(r => [`${r.brand}|${r.old_form}`, r.new_form]))
 let refiled = 0
 for (const row of b.brands as any[][]) {

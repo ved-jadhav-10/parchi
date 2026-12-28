@@ -16,6 +16,7 @@ function Contents({ item, reference }: { item: IdentifiedItem; reference: Refere
     if (!view.rows.length) return <p>{t('noIngredients')}</p>
     return (
       <>
+        {view.unit === 'inhalation_capsule' && <p>{t('inhalerCapsuleUse')}</p>}
         <p>
           <Mixed text={view.rows.map((r) => `${r.name} ${strengthText(lang, r.strength)}`).join(' + ')} />
         </p>

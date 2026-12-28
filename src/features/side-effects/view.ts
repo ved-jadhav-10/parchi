@@ -1,4 +1,5 @@
-import type { AyurvedaData, SideEffectsData } from '../../shared/data'
+import type { AyurvedaData, SideEffectEntry, SideEffectsData } from '../../shared/data'
+import { routeOf } from '../../shared/routes'
 import type { IdentifiedItem, Lang, Localized, Source } from '../../shared/types'
 import type { Part, Preparation } from '../../shared/hazards'
 import { hazardsFor, type Hazard } from './hazards'
@@ -31,9 +32,25 @@ export interface Notice {
   sources: Source[]
 }
 
+/** The local form a medicine named without one is taken to be, as we have no data on it taken any other way. */
+type Assumed = 'assumed_topical' | 'assumed_eye' | 'assumed_nasal' | 'assumed_inhaled'
+
+/** Lists shown for a form they are not about, or that was not said: each is labelled with the form it is about. */
+export interface Borrowed {
+  from: 'systemic' | 'eye' | 'ear' | Assumed
+  names: string[]
+}
+
 export type SideEffectsView =
   /** lists merged over the ingredients of a medicine */
-  | (Lists & { kind: 'medicine'; noData: string[]; sources: Source[] })
+  | (Lists & {
+      kind: 'medicine'
+      noData: string[]
+      /** ingredients whose data is all about some other form, so none of it is shown */
+      otherForm: string[]
+      borrowed: Borrowed[]
+      sources: Source[]
+    })
   | { kind: 'herb'; hazards: Notice[]; herb: HerbGroup | null; noData: string[] }
   | {
       kind: 'mixture'
@@ -81,9 +98,62 @@ function merge(holders: Holder[], list: keyof Lists, total: number): Effect[] {
   return [...found.values()].map(({ from, ...e }) => (from.length < total ? { ...e, from } : e))
 }
 
+/** How a product is used, in the words that key side effect entries. */
+type Route = 'oral' | 'injection' | 'topical' | 'eye' | 'ear' | 'nasal' | 'inhaled' | 'vaginal'
+const ASSUMED: Partial<Record<string, Assumed>> = {
+  topical: 'assumed_topical', eye: 'assumed_eye', nasal: 'assumed_nasal', inhaled: 'assumed_inhaled',
+}
+const ROUTES: Route[] = ['oral', 'injection', 'topical', 'eye', 'ear', 'nasal', 'inhaled', 'vaginal']
+const GROUP: Record<string, Route> = {
+  parenteral: 'injection', topical: 'topical', ophthalmic: 'eye', otic: 'ear', nasal: 'nasal', inhaled: 'inhaled', vaginal: 'vaginal',
+}
+/** A form not named or not known counts as taken by mouth. */
+export const routeGroup = (form: string | undefined): Route => GROUP[routeOf(form)] ?? 'oral'
+
+const hasTerms = (e: SideEffectEntry) => !e.no_data && [e.common, e.serious, e.careful].some((l) => l?.length)
+
+type Found = { entry: SideEffectEntry; borrowed?: Borrowed['from'] } | 'other_form' | 'none'
+
+/**
+ * The entry to show for one ingredient of a product in this form. Effects of a cream say nothing about a tablet, so
+ * data about another form is not shown. The other way round, effects of the medicine swallowed or injected are shown
+ * for a cream or drops when we have nothing closer, and labelled, which errs on the side of caution.
+ */
+export function entryFor(data: SideEffectsData, id: string, form: string | undefined): Found {
+  const usable = (key: string) => {
+    const entry = data.items[key]
+    return entry && hasTerms(entry) ? entry : undefined
+  }
+  const plain = usable(id)
+  /** the data for one route: its own entry, or the plain one when that says it is about this route */
+  const about = (route: Route) => usable(`${id}@${route}`) ?? (plain?.route === route ? plain : undefined)
+  const unrouted = plain && !plain.route ? plain : undefined
+  const group = routeGroup(form)
+
+  if (group === 'oral' || group === 'injection') {
+    const other = group === 'oral' ? 'injection' : 'oral'
+    const entry = about(group) ?? unrouted ?? usable(`${id}@${other}`)
+    if (entry) return { entry }
+    // an insulin typed by name, or in a kit, has no form to go by and is only ever injected
+    const formless = !form || form === 'kit' || form === 'other'
+    if (formless && plain?.route === 'injection') return { entry: plain }
+    const assumed = !form && plain?.route ? ASSUMED[plain.route] : undefined
+    if (plain && assumed) return { entry: plain, borrowed: assumed }
+  } else {
+    const own = about(group)
+    if (own) return { entry: own }
+    const near = group === 'eye' ? 'ear' : group === 'ear' ? 'eye' : null
+    const nearby = near && about(near)
+    if (nearby) return { entry: nearby, borrowed: near }
+    const systemic = unrouted ?? about('oral') ?? about('injection')
+    if (systemic) return { entry: systemic, borrowed: 'systemic' }
+  }
+  return plain || ROUTES.some((route) => usable(`${id}@${route}`)) ? 'other_form' : 'none'
+}
+
 export function medicineView(
   lang: Lang,
-  item: Pick<IdentifiedItem, 'ingredients'>,
+  item: Pick<IdentifiedItem, 'ingredients' | 'form'>,
   data: SideEffectsData,
   nameOf: (id: string) => string,
 ): SideEffectsView | null {
@@ -91,15 +161,19 @@ export function medicineView(
   if (!ids.length) return null
   const holders: Holder[] = []
   const noData: string[] = []
+  const otherForm: string[] = []
+  const borrowed = new Map<Borrowed['from'], string[]>()
   const sources: Source[] = []
   for (const id of ids) {
-    const entry = data.items[id]
+    const found = entryFor(data, id, item.form)
     const effects = (terms: string[] = []): Effect[] =>
       terms.map((term) => ({ term, text: data.terms[term]?.[lang] ?? readable(term), limited: false }))
-    if (!entry || entry.no_data || ![entry.common, entry.serious, entry.careful].some((l) => l?.length)) {
-      noData.push(nameOf(id))
+    if (typeof found === 'string') {
+      ;(found === 'none' ? noData : otherForm).push(nameOf(id))
       continue
     }
+    const { entry } = found
+    if (found.borrowed) borrowed.set(found.borrowed, [...(borrowed.get(found.borrowed) ?? []), nameOf(id)])
     holders.push({ name: nameOf(id), common: effects(entry.common), serious: effects(entry.serious), careful: effects(entry.careful) })
     sources.push(...entry.sources)
   }
@@ -109,6 +183,8 @@ export function medicineView(
     serious: merge(holders, 'serious', ids.length),
     careful: merge(holders, 'careful', ids.length),
     noData,
+    otherForm,
+    borrowed: [...borrowed].map(([from, names]) => ({ from, names })),
     sources: uniqueSources(sources),
   }
 }

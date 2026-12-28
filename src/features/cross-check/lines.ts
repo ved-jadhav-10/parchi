@@ -1,6 +1,6 @@
 // The confirmed items, prepared once for all the checks.
 import type { IdentifiedItem } from '../../shared/types'
-import { isSystemic } from './routes'
+import { isSystemic } from '../../shared/routes'
 
 export interface Line {
   index: number

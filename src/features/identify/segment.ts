@@ -12,7 +12,7 @@ const SIG_WORDS = new Set([
   'khane', 'khana', 'khali', 'roz', 'din', 'baar', 'times',
 ])
 const SIG_TOKEN = /^(?:x\d+(?:d|days?|w|wks?|weeks?)?|\d+(?:d|days?|w|wks?)|q\d+h|\d+x)$/ // x5d, 5d, q8h, 3x
-const DOSE_UNIT = /^(?:tabs?|tablets?|caps?|capsules?|tsp|tbsp|ml|puffs?|drops?|sachets?|गोली|गोलियां|गोलियाँ|कैप्सूल|चम्मच|बूंद|बूंदें|बूँद|बूँदें|बार|एमएल)$/
+const DOSE_UNIT = /^(?:tabs?|tablets?|caps?|capsules?|rotacaps?|tsp|tbsp|ml|puffs?|drops?|sachets?|गोली|गोलियां|गोलियाँ|कैप्सूल|चम्मच|बूंद|बूंदें|बूँद|बूँदें|बार|एमएल)$/
 const SMALL_COUNT = /^(?:[1-4१-४]|½|¼|¾|1\/2|1\.5|0\.5|एक|दो|तीन|चार|आधा|आधी)$/
 // A liquid dose written as "5ml" or "5 ml" is dosing; larger numbers ("Syrup 100ml") are pack sizes and stay in the brand.
 // with its misreadings: "5m]", "5mi", "s5ml"

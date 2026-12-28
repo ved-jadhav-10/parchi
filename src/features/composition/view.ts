@@ -20,7 +20,7 @@ export interface Row {
 export interface CompositionView {
   rows: Row[]
   /** what one strength refers to, when it is a countable unit */
-  unit: 'tablet' | 'capsule' | null
+  unit: 'tablet' | 'capsule' | 'inhalation_capsule' | null
   mayBeMore: boolean
   volumeAssumed: boolean
 }
@@ -87,7 +87,7 @@ export function compositionView(
   }))
   return {
     rows,
-    unit: item.form === 'tablet' || item.form === 'capsule' ? item.form : null,
+    unit: item.form === 'tablet' || item.form === 'capsule' || item.form === 'inhalation_capsule' ? item.form : null,
     mayBeMore: rows.length > 0 && !item.composition_complete,
     volumeAssumed: rows.some((r) => r.strength.kind === 'amount' && r.strength.assumed),
   }
