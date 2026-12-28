@@ -1,0 +1,27 @@
+{
+  "name": "parchi-film",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "capture": "node scripts/capture.mjs",
+    "stills": "node scripts/stills.mjs",
+    "render": "node scripts/render.mjs",
+    "sheet": "node scripts/sheet.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.484",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.484"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "4.0.484",
+    "@remotion/renderer": "4.0.484",
+    "@types/react": "19.2.17",
+    "playwright-core": "1.64.1",
+    "typescript": "6.0.3"
+  }
+}
