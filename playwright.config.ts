@@ -8,6 +8,8 @@ export default defineConfig({
   fullyParallel: true,
   workers: 4,
   timeout: 30_000,
+  // the first lookups are slow while a dozen browsers start at once
+  expect: { timeout: 15_000 },
   reporter: 'list',
   // Uses the browser already installed on the machine; PW_CHANNEL=chrome to switch.
   use: { baseURL: `http://localhost:${port}`, channel: process.env.PW_CHANNEL ?? 'msedge', locale: 'en-IN', trace: 'retain-on-failure',
