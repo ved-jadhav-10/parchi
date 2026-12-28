@@ -9,7 +9,7 @@ async function type(page: Page, text: string) {
 }
 
 test.beforeEach(async ({ page }) => {
-  await page.goto('/')
+  await page.goto('/#list')
 })
 
 test('adds a known brand by autocomplete with the keyboard', async ({ page }) => {

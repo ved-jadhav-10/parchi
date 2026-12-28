@@ -25,6 +25,12 @@
   /* Surfaces: flat page ground, white cards, one tone step for the workspace panel */
   --color-panel: #f3f4fd;
 
+  /* Home page only */
+  --color-lilac: #e4e6f8;
+  --color-slip: #fbf9f3;
+  --color-accent-soft: #8d95f0;
+  --color-on-ink-muted: #cdd2ee;
+
   /* Shared shape and depth */
   --ring: 0 0 0 1px rgb(18 32 86 / 0.06);
   --radius-pill: 999px;

@@ -56,7 +56,7 @@ async function add(page: Page, text: string) {
 }
 async function installed(page: Page) {
   serving = releases.old
-  await page.goto(url)
+  await page.goto(`${url}#list`)
   await page.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 30_000 })
 }
 const lookForUpdate = (page: Page) => page.evaluate(async () => (await navigator.serviceWorker.getRegistration())!.update())
@@ -77,7 +77,7 @@ test('an open page keeps its own data, says a new version is ready, and reloads 
 
   // another tab, opened before the reload, is the new version at once
   const second = await context.newPage()
-  await second.goto(url)
+  await second.goto(`${url}#list`)
   await add(second, 'Dolo 650')
   await expect(items(second)).toContainText('Paracetamol (new release) 650 mg')
   await expect(second.getByText('A new version is ready.')).toHaveCount(0)
@@ -98,7 +98,7 @@ test('the next visit uses the new version, and then works without a connection',
 
   serving = releases.new
   const next = await context.newPage()
-  await next.goto(url)
+  await next.goto(`${url}#list`)
   await add(next, 'Dolo 650')
   await expect(items(next)).toContainText('Paracetamol (new release) 650 mg')
   await expect(next.getByText('A new version is ready.')).toHaveCount(0)
@@ -121,7 +121,7 @@ test('the next visit uses the new version, and then works without a connection',
   await next.close()
   const offline = await context.newPage()
   await context.setOffline(true)
-  await offline.goto(url)
+  await offline.goto(`${url}#list`)
   await add(offline, 'Dolo 650')
   await expect(items(offline)).toContainText('Paracetamol (new release) 650 mg')
 })
@@ -134,7 +134,7 @@ test('data from another release is refused, never shown', async ({ browser }) =>
     await route.fulfill({ response, body: `${await response.text()} ` })
   })
   const page = await context.newPage()
-  await page.goto(url)
+  await page.goto(`${url}#list`)
   await add(page, 'Dolo 650')
   await expect(items(page)).toContainText('Side effect information could not be loaded.')
   await expect(page.getByText('A new version is ready.')).toBeVisible()

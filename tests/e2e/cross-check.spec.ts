@@ -16,7 +16,7 @@ async function add(page: Page, ...names: string[]) {
 }
 
 test.beforeEach(async ({ page }) => {
-  await page.goto('/')
+  await page.goto('/#list')
 })
 
 test('shows major findings open, above the cards, with moderate ones collapsed', async ({ page }) => {
@@ -116,7 +116,7 @@ test('has tap targets of 44 px and nothing sticking out at 320', async ({ page }
 })
 
 test('says so when one medicine alone matches a banned combination', async ({ page }) => {
-  await page.goto('/')
+  await page.goto('/#list')
   const box = page.getByRole('combobox')
   await box.fill('Sinarest LP New')
   await box.press('Enter')

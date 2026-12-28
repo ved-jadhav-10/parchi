@@ -15,7 +15,7 @@ async function add(page: Page, text: string) {
 
 /** The first visit, up to the worker having everything and looking after the page. */
 async function installed(page: Page) {
-  await page.goto('/')
+  await page.goto('/#list')
   await page.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 30_000 })
 }
 
@@ -102,4 +102,19 @@ test('with data saver on, keeps only what the visit used', async ({ page, contex
   const kept = await keptUrls(page)
   expect(kept.some((u) => u.includes('brands.json'))).toBe(true)
   expect(kept.filter((u) => /ddi\.json|devanagari|SourcesPage/.test(u))).toEqual([])
+})
+
+test('the home page works with no connection after one visit', async ({ page, context }) => {
+  test.setTimeout(90_000)
+  await page.goto('/')
+  // the worker is started once the list has been got ready behind the page
+  await page.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 30_000 })
+  await context.setOffline(true)
+  await page.reload()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Know what is in the medicines you take.')
+  await page.getByRole('link', { name: 'Check what you take' }).first().click()
+  await add(page, 'Dolo 650')
+  await expect(items(page)).toContainText('Paracetamol 650 mg')
+  await page.getByRole('link', { name: 'Where this information comes from' }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Where this information comes from')
 })

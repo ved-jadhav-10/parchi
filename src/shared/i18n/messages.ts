@@ -3,6 +3,7 @@ import type { Localized } from '../types'
 /** All interface text. `satisfies` makes a missing language a compile error; `MessageKey` catches missing keys. */
 export const messages = {
   languageLabel: { en: 'Language', hi: 'भाषा' },
+  brandHome: { en: 'Parchi home', hi: 'Parchi का होम पेज' },
   heading: { en: 'What do you take?', hi: 'आप कौन सी दवा लेते हैं?' },
   intro: {
     en: 'Type the name on your strip or bottle. We show what is in it.',

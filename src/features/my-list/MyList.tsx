@@ -103,7 +103,7 @@ export function MyList({ active }: { active: boolean }) {
   return (
     <div className="my-list">
       <div className="ask-column">
-        <h1>{t('heading')}</h1>
+        <h1 tabIndex={-1}>{t('heading')}</h1>
         <p className="intro">{t('intro')}</p>
         <Combobox reference={reference} onSubmit={submit} onPick={pick} />
         <ScanButton identify={identify} describe={describeScanned} onAdd={addScanned} />

@@ -65,7 +65,7 @@ export function SourcesPage() {
   return (
     <article className="src">
       <p>
-        <a className="src-back" href="#">
+        <a className="src-back" href="#list">
           {t('sourcesBack')}
         </a>
       </p>

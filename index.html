@@ -7,8 +7,15 @@
     <link rel="icon" type="image/svg+xml" href="/icon.svg" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <!-- the largest file the search needs; asked for before the scripts have run -->
-    <link rel="preload" href="/data/brands.json" as="fetch" crossorigin="anonymous" />
+    <!-- the largest file the search needs; on the list it is asked for before the scripts have run -->
+    <script>
+      if (location.hash === '#list') {
+        document.head.appendChild(Object.assign(document.createElement('link'), { rel: 'preload', href: '/data/brands.json', as: 'fetch', crossOrigin: 'anonymous' }))
+      }
+    </script>
+    <meta name="description" content="See what is in your medicines and Ayurvedic products, and what to ask your doctor about when you take them together." />
+    <meta property="og:title" content="Parchi: know what is in the medicines you take" />
+    <meta property="og:description" content="See what is in your medicines and Ayurvedic products, and what to ask your doctor about when you take them together." />
     <title>Parchi</title>
   </head>
   <body>

@@ -15,7 +15,7 @@ const pick = (page: Page, file: Parameters<ReturnType<Page['getByTestId']>['setI
 const results = (page: Page) => expect(dialog(page).getByRole('heading', { name: 'Tick what you take' })).toBeVisible({ timeout: 25_000 })
 
 test.beforeEach(async ({ page }) => {
-  await page.goto('/')
+  await page.goto('/#list')
 })
 
 test('asks nothing of any other site, for a PDF, a scanned PDF or a photo', async ({ page, context, baseURL }) => {

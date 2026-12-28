@@ -15,7 +15,7 @@ async function add(page: Page, ...names: string[]) {
 }
 
 test.beforeEach(async ({ page }) => {
-  await page.goto('/')
+  await page.goto('/#list')
 })
 
 test('saves only when asked, brings the list back, and deletes it at once', async ({ page }) => {
@@ -108,7 +108,7 @@ test('two tabs do not write over each other', async ({ page, context }) => {
   await keep(page).check()
   await expect.poll(() => stored(page)).toContain('"contents"')
   const other = await context.newPage()
-  await other.goto('/')
+  await other.goto('/#list')
   await expect(items(other)).toHaveCount(1)
   await add(other, 'Combiflam')
   await expect(page.getByText('changed in another tab')).toBeVisible()

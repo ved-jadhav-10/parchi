@@ -26,7 +26,7 @@ async function add(page: Page, text: string) {
 for (const [language, button] of [['en', 'English'], ['hi', 'हिन्दी']]) {
   test(`every screen passes axe in ${language}`, async ({ page }) => {
     test.setTimeout(90_000)
-    await page.goto('/')
+    await page.goto('/#list')
     await page.getByRole('button', { name: button }).click()
     await check(page, 'empty')
 
@@ -68,7 +68,7 @@ for (const [language, button] of [['en', 'English'], ['hi', 'हिन्दी'
 
 test('a long "Taken together" part offers a way to the list', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 640 })
-  await page.goto('/')
+  await page.goto('/#list')
   await add(page, 'Ecosprin 75')
   await add(page, 'Combiflam')
   await add(page, 'Warf 5')
@@ -82,7 +82,7 @@ test('a long "Taken together" part offers a way to the list', async ({ page }) =
 })
 
 test('each side effects part is named after its medicine', async ({ page }) => {
-  await page.goto('/')
+  await page.goto('/#list')
   await add(page, 'Ecosprin 75')
   await add(page, 'Warf 5')
   await expect(page.getByRole('region', { name: 'Side effects: Ecosprin 75' })).toBeVisible()
@@ -90,7 +90,7 @@ test('each side effects part is named after its medicine', async ({ page }) => {
 })
 
 test('a pasted list is announced once', async ({ page }) => {
-  await page.goto('/')
+  await page.goto('/#list')
   await input(page).evaluate((el) => {
     const data = new DataTransfer()
     data.setData('text', 'Dolo 650\nCombiflam\nTriphala')

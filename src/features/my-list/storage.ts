@@ -132,3 +132,6 @@ export function dropCarried(): void {
     // nothing was kept, then
   }
 }
+
+/** Whether there is a list to come back to: one saved on this device, or one carried over a reload for a new version. */
+export const hasKeptList = (): boolean => !!readStored() || readCarried() !== null

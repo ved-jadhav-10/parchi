@@ -33,7 +33,7 @@ async function standIn(page: Page, json: unknown) {
 }
 
 test.beforeEach(async ({ page }) => {
-  await page.goto('/')
+  await page.goto('/#list')
 })
 
 test('merges the side effects of a medicine with two ingredients', async ({ page }) => {

@@ -61,7 +61,7 @@ const SAMPLES: Doc[] = process.env.SCAN_SET === 'heldout' ? HELD_OUT : DOCS
 
 for (const kind of KINDS) {
   test(`measure ${kind}`, async ({ page, browser }) => {
-    await page.goto('/')
+    await page.goto('/#list')
     const total = { lines: 0, found: 0, foundSure: 0, missed: 0, wrong: 0, wrongStrength: 0, ticked: 0, tickedWrong: 0 }
     const notes: string[] = []
     for (const d of SAMPLES) {
