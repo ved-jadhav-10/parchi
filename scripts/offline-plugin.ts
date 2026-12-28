@@ -9,7 +9,7 @@ const hash = (content: Buffer | string) => createHash('sha256').update(content).
 
 /** Needed on a first visit, so all but free to keep; with data saver on, nothing more is fetched. */
 const CORE_DATA = ['brands.json', 'ayurveda.json', 'ingredients.json', 'compounds.json']
-const CORE_ASSET = /^assets\/(index-|identify\.worker-|plus-jakarta-sans-latin-wght)/
+const CORE_ASSET = /^assets\/(index-|identify\.worker-|noto-sans-latin-wght)/
 /** Fetched when a scan is first made; see sw.js. */
 const SCAN_ASSET = /^assets\/pdf[.-]/
 /** Font files no supported browser or character here asks for. */

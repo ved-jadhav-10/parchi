@@ -1,6 +1,6 @@
 import { useI18n } from '../../shared/i18n'
 import { Mark } from '../../shared/ui/Mark'
-import { SHARED_INGREDIENT, THREE } from './sample'
+import { SHARED_INGREDIENT } from './sample'
 import { SlipCompare } from './SlipCompare'
 import { T, useHomeText } from './text'
 
@@ -25,35 +25,19 @@ export function HowItWorks() {
           <T k="howLead" />
         </p>
       </div>
-      <ol className="home-how__grid">
+      <ol className="home-how__steps">
         {STEPS.map(([title, text], i) => (
           <li key={title}>
-            <span className="home-how__tile" aria-hidden="true">
-              {i + 1}
-            </span>
-            <div>
-              <h3>
-                <T k={title} />
-              </h3>
-              <p>
-                <T k={text} />
-              </p>
-            </div>
+            <h3>
+              <span aria-hidden="true">{i + 1}. </span>
+              <T k={title} />
+            </h3>
+            <p>
+              <T k={text} />
+            </p>
           </li>
         ))}
       </ol>
-      <div className="home-how__foot">
-        <p>
-          <T k="howSample" />
-        </p>
-        <ul className="home-chips">
-          {THREE.map((line) => (
-            <li key={line.name} lang="en">
-              {line.name}
-            </li>
-          ))}
-        </ul>
-      </div>
     </section>
   )
 }
@@ -118,7 +102,7 @@ export function ShowsAndLimits() {
               </span>
             </li>
           </ul>
-          <ul className="home-pills" aria-label={h('navShows')}>
+          <ul className="home-shows" aria-label={h('navShows')}>
             {SHOWS.map((key) => (
               <li key={key}>
                 <T k={key} />
@@ -167,8 +151,6 @@ export function Closing() {
       <svg className="home-cta__art" viewBox="0 0 700 420" preserveAspectRatio="xMaxYMid slice" fill="none" stroke="currentColor" strokeLinecap="round" aria-hidden="true">
         <path strokeWidth="2" d="M60 30C260 60 460 110 700 190C520 220 340 180 220 230C130 268 160 330 320 346C470 360 600 372 700 396" />
         <path strokeWidth="1.5" strokeOpacity=".5" d="M120 380C220 330 360 340 500 382" />
-        <circle cx="560" cy="90" r="9" fill="currentColor" stroke="none" />
-        <circle cx="640" cy="330" r="6" fill="currentColor" stroke="none" />
       </svg>
       <h2 id="cta-title">
         <T k="ctaTitle" />

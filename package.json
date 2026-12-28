@@ -26,7 +26,7 @@
     "data:licences": "node --experimental-strip-types data/scripts/build-licences.ts"
   },
   "dependencies": {
-    "@fontsource-variable/plus-jakarta-sans": "^5.3.0",
+    "@fontsource-variable/noto-sans": "^6.0.1",
     "@fontsource/noto-sans-devanagari": "^5.3.2",
     "@tesseract.js-data/eng": "1.0.0",
     "double-metaphone": "^2.0.1",

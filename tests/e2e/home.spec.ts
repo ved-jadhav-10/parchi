@@ -12,6 +12,14 @@ async function add(page: Page, text: string) {
   await page.getByRole('combobox').fill(text)
   await page.getByRole('combobox').press('Enter')
 }
+/** Text under 16px, apart from what is raised or lowered in a formula. */
+const smallText = (page: Page, within: string) =>
+  page.locator(within).evaluate((root) =>
+    [...root.querySelectorAll('*')]
+      .filter((el) => !el.closest('.visually-hidden, sub, sup') && [...el.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim()))
+      .filter((el) => parseFloat(getComputedStyle(el).fontSize) < 16)
+      .map((el) => el.textContent),
+  )
 const sideways = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
 const check = (page: Page) => page.getByRole('link', { name: 'Check what you take' }).first()
 
@@ -142,7 +150,7 @@ test('the comparison moves with the keyboard, and stacks on a phone', async ({ p
   await expect(page.locator('.home-compare__panel--after')).toHaveCSS('clip-path', 'none')
 })
 
-test('figures show their final numbers when less motion is asked for', async ({ page }) => {
+test('the figures are printed as they are, and cards do not stack with less motion', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/')
   await page.locator('.home-figures').scrollIntoViewIfNeeded()
@@ -180,16 +188,10 @@ test('nothing runs off the side', async ({ page }) => {
   }
 })
 
-test('on a phone, no text is under 14px, and links and buttons are big enough to tap', async ({ page }) => {
+test('on a phone, no text is under 16px, and links and buttons are big enough to tap', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/')
-  const small = await page.locator('.home-page').evaluate((root) =>
-    [...root.querySelectorAll('*')]
-      .filter((el) => !el.closest('.visually-hidden') && [...el.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim()))
-      .filter((el) => parseFloat(getComputedStyle(el).fontSize) < 14)
-      .map((el) => el.textContent),
-  )
-  expect(small).toEqual([])
+  expect(await smallText(page, '.home-page')).toEqual([])
   const tiny = await page.locator('.home-page').evaluate((root) =>
     [...root.querySelectorAll('a, button')]
       .map((el) => ({ text: el.textContent || el.getAttribute('aria-label'), box: el.getBoundingClientRect() }))
@@ -197,6 +199,13 @@ test('on a phone, no text is under 14px, and links and buttons are big enough to
       .map(({ text }) => text),
   )
   expect(tiny).toEqual([])
+  await page.goto('/#list')
+  await add(page, 'Dolo 650')
+  await expect(items(page)).toContainText('Paracetamol 650 mg')
+  expect(await smallText(page, '.page')).toEqual([])
+  await page.goto('/#sources')
+  await expect(h1(page)).toHaveText('Where this information comes from')
+  expect(await smallText(page, '.page')).toEqual([])
 })
 
 test('text at twice the size still fits the width', async ({ page }) => {

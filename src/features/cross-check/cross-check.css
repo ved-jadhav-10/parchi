@@ -4,8 +4,8 @@
 .xc p { margin: var(--space-2) 0 0; }
 .xc-list { list-style: none; margin: 0; padding: 0; }
 .xc-finding { margin-top: var(--space-3); padding: var(--space-3); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-sm); }
-.xc-finding.is-important { border-left: 5px solid var(--tier-interrupt); }
-.xc-finding.is-note { border-left: 3px solid var(--tier-inform); }
+.xc-finding.is-important { background: var(--tier-interrupt-bg); }
+.xc-finding.is-note { background: var(--tier-inform-bg); }
 .xc-finding h4 { display: flex; align-items: flex-start; gap: var(--space-2); margin: 0; font-size: 1.0625rem; }
 .is-important h4 { color: var(--tier-interrupt); }
 .is-note h4 { color: var(--tier-inform); }
@@ -15,7 +15,7 @@
 .xc p.xc-parts { margin-top: 0; color: var(--color-ink-muted); }
 .xc p.xc-advice { margin-top: var(--space-3); font-weight: 700; }
 .xc p.xc-quiet, .xc p.xc-credit { color: var(--color-ink-muted); }
-.xc p.xc-unchecked { margin-top: var(--space-3); padding-left: var(--space-3); border-left: 3px solid var(--tier-inform); font-weight: 600; }
+.xc p.xc-unchecked { margin-top: var(--space-3); padding: var(--space-3); background: var(--tier-inform-bg); border-radius: var(--radius-sm); font-weight: 600; }
 .xc-problem { margin-top: var(--space-3); padding: var(--space-3); background: var(--color-surface); border: 1.5px dashed var(--tier-inform); border-radius: var(--radius-sm); }
 .xc .xc-problem p:first-child { margin: 0; font-weight: 700; }
 .xc-problem ul { margin: var(--space-2) 0; padding-left: 1.25rem; }

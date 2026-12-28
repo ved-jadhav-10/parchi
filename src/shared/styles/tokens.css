@@ -2,7 +2,7 @@
 :root {
   /* Brand */
   --color-ink: #122056;
-  --color-ink-muted: #5c6488;
+  --color-ink-muted: #3f4770;
   --color-accent: #5b65dc;
   --color-accent-strong: #4a53c7;
   --color-tint: #eeeffd;
@@ -17,7 +17,7 @@
   --tier-interrupt-bg: #fef0ee;
   --tier-inform: #9a4a00;
   --tier-inform-bg: #fff4e5;
-  --tier-silent: #5c6488;
+  --tier-silent: #3f4770;
   --tier-silent-bg: #f1f2f8;
   --status-ok: #1e7a46;
   --status-ok-bg: #eaf6ef;
@@ -26,25 +26,17 @@
   --color-panel: #f3f4fd;
 
   /* Home page only */
-  --color-lilac: #e4e6f8;
+  --color-lilac: #e8eaf2;
   --color-slip: #fbf9f3;
-  --color-accent-soft: #8d95f0;
-  --color-on-ink-muted: #cdd2ee;
+  --color-on-ink-muted: #e3e6f7;
 
   /* Shared shape and depth */
   --ring: 0 0 0 1px rgb(18 32 86 / 0.06);
-  --radius-pill: 999px;
 
   /* Type */
-  --font-sans: 'Plus Jakarta Sans Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --text-xs: 0.75rem;
-  --text-sm: 0.875rem;
-  --text-md: 1rem;
+  --font-sans: 'Noto Sans Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --text-lg: 1.25rem;
   --text-xl: 1.75rem;
-  --leading-xs: 1rem;
-  --leading-sm: 1.25rem;
-  --leading-md: 1.5rem;
   --leading-lg: 1.75rem;
   --leading-xl: 2.25rem;
 
@@ -60,7 +52,6 @@
   /* Shape */
   --radius-sm: 6px;
   --radius-md: 12px;
-  --radius-lg: 20px;
   --shadow-card: 0 1px 2px rgb(18 32 86 / 0.06), 0 4px 12px rgb(18 32 86 / 0.06);
 
   /* Layout */

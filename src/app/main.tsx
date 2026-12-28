@@ -1,6 +1,6 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import '@fontsource-variable/plus-jakarta-sans'
+import '../shared/styles/fonts.css'
 import '../shared/styles/tokens.css'
 import '../shared/styles/base.css'
 import { hasKeptList } from '../features/my-list'

@@ -20,7 +20,7 @@ Not in v1: accounts, dose limits, handwriting, AI services, QR and barcodes, que
 
 ## Stack
 
-React, TypeScript (strict), Vite, plain CSS with design tokens, Vitest, Playwright, Vercel (static). Data scripts are TypeScript run by Node 22 (`node --experimental-strip-types`). No Python. Ask before adding a dependency that is not listed here: `fastest-levenshtein`, `double-metaphone`, `pdfjs-dist`, `tesseract.js`, `vite-plugin-pwa`, `@fontsource-variable/plus-jakarta-sans`, a Devanagari font from `@fontsource`.
+React, TypeScript (strict), Vite, plain CSS with design tokens, Vitest, Playwright, Vercel (static). Data scripts are TypeScript run by Node 22 (`node --experimental-strip-types`). No Python. Ask before adding a dependency that is not listed here: `fastest-levenshtein`, `double-metaphone`, `pdfjs-dist`, `tesseract.js`, `vite-plugin-pwa`, `@fontsource-variable/noto-sans`, a Devanagari font from `@fontsource`.
 
 ## Structure
 

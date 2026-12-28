@@ -1,7 +1,7 @@
 import { useI18n } from '../../shared/i18n'
 import { Mark } from '../../shared/ui/Mark'
 import { useFilm } from './Film'
-import { ArrowIcon, LeafIcon, PillIcon } from './icons'
+import { ArrowIcon } from './icons'
 import { SHARED_INGREDIENT, SLIP, SLIP_PAIR, type SampleRow } from './sample'
 import { T, useHomeText } from './text'
 
@@ -28,9 +28,6 @@ const Scribble = () => (
     <path className="home-draw home-draw--2" pathLength="1" strokeWidth="1.6" strokeOpacity=".6" d="M262 540C330 494 424 496 522 528C620 558 702 592 760 612" />
     <path className="home-draw home-draw--3" pathLength="1" strokeWidth="2.2" d="M270 640C262 572 320 526 408 538C524 554 642 600 760 640" />
     <path className="home-draw home-draw--2" pathLength="1" strokeWidth="1.4" strokeOpacity=".45" d="M300 150C400 140 500 160 580 196" />
-    <circle cx="620" cy="150" r="11" fill="currentColor" stroke="none" />
-    <circle cx="694" cy="476" r="8" fill="currentColor" stroke="none" />
-    <circle cx="318" cy="596" r="5" fill="currentColor" stroke="none" />
   </svg>
 )
 
@@ -44,28 +41,15 @@ export function Hero() {
         <div className="home-hero">
           <Scribble />
           <div className="home-hero__copy">
-            <p className="home-badge">
-              <span className="home-badge__icon">
-                <PillIcon size={16} />
-              </span>
-              <T k="badge" />
-            </p>
             <h1 id="home-title" tabIndex={-1}>
               <T k="title" />
             </h1>
-            <div className="home-hero__rule" aria-hidden="true" />
             <p className="home-hero__text">
               <T k="heroText" />
             </p>
           </div>
 
           <div className="home-hero__visual">
-            <span className="home-float home-float--a" aria-hidden="true">
-              <PillIcon size={28} />
-            </span>
-            <span className="home-float home-float--b" aria-hidden="true">
-              <LeafIcon size={24} />
-            </span>
             <div className="home-slip" style={{ clipPath: TORN }}>
               <p className="home-slip__head" id="home-slip-title">
                 <T k="sampleList" />

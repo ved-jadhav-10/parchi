@@ -3,7 +3,6 @@ import type { Localized } from '../types'
 
 export const homeMessages = {
   navLabel: { en: 'Main', hi: 'मुख्य' },
-  navHome: { en: 'Home', hi: 'होम' },
   navHow: { en: 'How it works', hi: 'कैसे काम करता है' },
   navShows: { en: 'What it shows', hi: 'क्या दिखाता है' },
   navSources: { en: 'Sources', hi: 'स्रोत' },
@@ -11,7 +10,6 @@ export const homeMessages = {
   menuOpen: { en: 'Open menu', hi: 'मेन्यू खोलें' },
   menuClose: { en: 'Close menu', hi: 'मेन्यू बंद करें' },
 
-  badge: { en: 'For anyone who takes medicines', hi: 'दवा लेने वाले हर व्यक्ति के लिए' },
   title: { en: 'Know what is in the medicines you take.', hi: 'जानें कि आपकी दवाओं में क्या है।' },
   heroText: {
     en: 'Type, paste or scan the names. Parchi shows what each medicine or Ayurvedic product contains, its side effects, and what to ask your doctor about when you take them together.',
@@ -68,7 +66,6 @@ export const homeMessages = {
     en: 'The same ingredient twice, known interactions, and medicine with Ayurveda.',
     hi: 'एक ही घटक दो बार, पहले से पता आपसी असर, और दवा के साथ आयुर्वेद।',
   },
-  howSample: { en: 'Paracetamol, in three names (sample)', hi: 'Paracetamol, तीन नामों में (नमूना)' },
 
   compareTitle: { en: 'Three names. One ingredient.', hi: 'तीन नाम। एक घटक।' },
   compareLead: {

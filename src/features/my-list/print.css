@@ -17,7 +17,7 @@
   .print-blanks span::after { content: ''; flex: 1; border-bottom: 0.75pt solid #000; }
   .print-items { margin: 2mm 0 0; padding-left: 6mm; }
   .print-items li { padding: 1mm 0; border-bottom: 0.5pt solid #000; break-inside: avoid; }
-  .print-items h2 > span:not([lang]) { font-weight: 400; }
+  .print-items h2 > span:not([lang]) { font-weight: 450; }
   .print-sheet .print-flag { font-weight: 700; }
   .print-together { margin-top: 3mm; }
   .print-together .xc-list { margin: 0; padding: 0; list-style: none; }
@@ -26,7 +26,7 @@
   .print-together .xc-finding h4 { margin: 0; }
   /* who and what on one line */
   .print-together .xc-items, .print-together .xc-parts { display: inline; font-weight: 700; }
-  .print-together .xc-parts { font-weight: 400; }
+  .print-together .xc-parts { font-weight: 450; }
   .print-together .xc-parts::before { content: ' ('; }
   .print-together .xc-parts::after { content: ')'; }
   .print-together .xc-advice, .print-together .xc-unchecked { margin-top: 2mm; padding: 0; border: 0; font-weight: 700; }

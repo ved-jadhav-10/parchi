@@ -104,7 +104,7 @@ export const sourcesMessages = {
   bannedGaps: { en: 'Only these two lists are checked. Earlier and later bans are not here.', hi: 'सिर्फ़ ये दो सूचियाँ जाँची जाती हैं। इनसे पहले या बाद के प्रतिबंध यहाँ नहीं हैं।' },
 
   software: { en: 'Fonts and software', hi: 'फ़ॉन्ट और सॉफ़्टवेयर' },
-  softwareFonts: { en: 'Fonts: Plus Jakarta Sans and Noto Sans Devanagari, SIL Open Font License 1.1.', hi: 'फ़ॉन्ट: Plus Jakarta Sans और Noto Sans Devanagari, SIL Open Font License 1.1.' },
+  softwareFonts: { en: 'Fonts: Noto Sans and Noto Sans Devanagari, SIL Open Font License 1.1.', hi: 'फ़ॉन्ट: Noto Sans और Noto Sans Devanagari, SIL Open Font License 1.1.' },
   softwareCode: {
     en: 'Software: React, fastest-levenshtein and double-metaphone (MIT).',
     hi: 'सॉफ़्टवेयर: React, fastest-levenshtein और double-metaphone (MIT).',

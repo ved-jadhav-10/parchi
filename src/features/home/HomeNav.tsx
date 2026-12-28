@@ -22,14 +22,10 @@ export function HomeNav() {
       }}
     >
       <a className="home-logo" href="#home" aria-label={t('brandHome')} onClick={close}>
-        <LogoMark size={34} accent="var(--color-accent-soft)" />
+        <LogoMark size={34} />
+        <span lang="en">Parchi</span>
       </a>
-      <LangSwitch />
       <nav className="home-navbar" id="home-navbar" data-open={open} aria-label={h('navLabel')} onClick={close}>
-        <a href="#home" aria-current="page">
-          <T k="navHome" />
-        </a>
-        <span className="home-navbar__line" aria-hidden="true" />
         <a href="#how">
           <T k="navHow" />
         </a>
@@ -43,6 +39,7 @@ export function HomeNav() {
           <T k="open" />
         </a>
       </nav>
+      <LangSwitch />
       <a id="home-nav-open" className="home-btn home-btn--accent home-nav__cta" href="#list">
         <T k="open" />
       </a>
