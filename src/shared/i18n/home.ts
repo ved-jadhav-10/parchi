@@ -18,6 +18,12 @@ export const homeMessages = {
     hi: 'नाम टाइप करें, पेस्ट करें या स्कैन करें। Parchi बताता है कि हर दवा या आयुर्वेदिक उत्पाद में क्या है, उसके साइड इफ़ेक्ट क्या हैं, और उन्हें साथ लेने पर डॉक्टर से क्या पूछना है।',
   },
   check: { en: 'Check what you take', hi: 'अपनी दवाएँ जाँचें' },
+  filmPlay: { en: 'Play the film', hi: 'फ़िल्म चलाएँ' },
+  filmPause: { en: 'Pause', hi: 'रोकें' },
+  filmAbout: {
+    en: 'A short film of Parchi, with no sound. Names of medicines are typed, and their contents and side effects are shown, with two findings about taking things together and an Ayurvedic herb. A sample bill is scanned and each name on it is confirmed. It ends on the name Parchi, with a reminder that this is not medical advice.',
+    hi: 'Parchi की एक छोटी फ़िल्म, बिना आवाज़ की। दवाओं के नाम टाइप किए जाते हैं, उनके घटक और साइड इफ़ेक्ट दिखते हैं, साथ लेने के बारे में दो बातें और एक आयुर्वेदिक जड़ी-बूटी भी। एक नमूना बिल स्कैन होता है और उसका हर नाम पक्का किया जाता है। आख़िर में Parchi का नाम आता है, और यह याद दिलाया जाता है कि यह डॉक्टरी सलाह नहीं है।',
+  },
   sampleList: { en: 'Sample list', hi: 'नमूना सूची' },
   andMore: { en: '{ingredient} + {count} more', hi: '{ingredient} + {count} और' },
   herb: { en: 'Herb', hi: 'जड़ी-बूटी' },

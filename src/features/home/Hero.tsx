@@ -1,5 +1,6 @@
 import { useI18n } from '../../shared/i18n'
 import { Mark } from '../../shared/ui/Mark'
+import { useFilm } from './Film'
 import { ArrowIcon, LeafIcon, PillIcon } from './icons'
 import { SHARED_INGREDIENT, SLIP, SLIP_PAIR, type SampleRow } from './sample'
 import { T, useHomeText } from './text'
@@ -36,6 +37,7 @@ const Scribble = () => (
 export function Hero() {
   const { t } = useI18n()
   const h = useHomeText()
+  const film = useFilm()
   return (
     <section className="home-opening" aria-labelledby="home-title">
       <div className="home-stage">
@@ -93,13 +95,16 @@ export function Hero() {
         </div>
       </div>
       <div className="home-hero__bar">
+        {!film.stacked && film.control}
         <a id="home-hero-check" className="home-btn home-btn--ink" href="#list">
           {h('check')} <ArrowIcon />
         </a>
         <a className="home-btn home-btn--tint" href="#how">
           {h('navHow')}
         </a>
+        {film.stacked && film.control}
       </div>
+      {film.screen}
     </section>
   )
 }

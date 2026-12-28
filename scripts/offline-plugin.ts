@@ -21,22 +21,30 @@ type Entry = [url: string, sha: string | null]
 
 export function offline(): Plugin {
   let hashes: Record<string, string> = {}
+  let films: Record<string, string> = {}
   let outDir = 'dist'
   let building = false
   return {
     name: 'offline',
     config(user, { command }) {
       if (command !== 'build') return
-      const data = join(user.publicDir || 'public', 'data')
-      hashes = Object.fromEntries(readdirSync(data).map((f) => [f, hash(readFileSync(join(data, f)))]))
-      return { define: { __DATA_HASHES__: JSON.stringify(hashes) } }
+      const named = (folder: string) => {
+        const path = join(user.publicDir || 'public', folder)
+        return Object.fromEntries(readdirSync(path).map((f) => [f, hash(readFileSync(join(path, f)))]))
+      }
+      hashes = named('data')
+      films = named('film')
+      return { define: { __DATA_HASHES__: JSON.stringify(hashes), __FILM_HASHES__: JSON.stringify(films) } }
     },
     configResolved(config) {
       outDir = resolve(config.root, config.build.outDir)
       building = config.command === 'build'
     },
-    // the preload has to ask for the same address as the loader does
-    transformIndexHtml: (html) => (building ? html.replace('/data/brands.json', `/data/brands.json?v=${hashes['brands.json']}`) : html),
+    // the preload has to ask for the same address as the loader does, and the shared picture is cached for good
+    transformIndexHtml: (html) =>
+      building
+        ? html.replace('/data/brands.json', `/data/brands.json?v=${hashes['brands.json']}`).replace('/film/poster-en.jpg', `/film/poster-en.jpg?v=${films['poster-en.jpg']}`)
+        : html,
     closeBundle() {
       if (!building) return
       if (process.env.PARCHI_SW === 'off') return writeFileSync(join(outDir, 'sw.js'), readFileSync('src/sw/off.js'))

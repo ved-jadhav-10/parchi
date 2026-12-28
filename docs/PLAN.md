@@ -102,6 +102,7 @@ interface IdentifiedItem {
 | 4 | Check together | live |
 | 5 | Scan a PDF or photo | live |
 | 6 | Save, print, mobile, accessibility, offline, Sources page | live |
+| 7 | Home page in the look of the first Parchi, with a silent film made from the app, in both languages | live |
 
 A slice is done when its tests, the typecheck and the build pass and it has been looked at in a browser in both languages.
 

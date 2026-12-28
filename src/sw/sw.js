@@ -154,6 +154,8 @@ self.addEventListener('fetch', (event) => {
   const { request } = event
   const url = new URL(request.url)
   if (request.method !== 'GET' || url.origin !== self.location.origin || request.headers.has('range')) return
+  // the film is only for when there is a connection, and is never kept
+  if (request.url.startsWith(address('film/'))) return
   if (request.mode === 'navigate') {
     if ([address(''), address('index.html')].includes(url.origin + url.pathname)) event.respondWith(page(request))
   } else if (request.url.startsWith(vendorRoot)) event.respondWith(reader(event))
