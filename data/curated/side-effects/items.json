@@ -71,11 +71,25 @@
  },
  "acetylcysteine": {
   "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "serious": [
+   "severe_allergy",
+   "severe_skin_reaction",
+   "breathing_problems",
+   "bleeding"
+  ],
+  "careful": [
+   "for_children",
+   "for_drug_allergy",
+   "for_stomach_ulcer",
+   "for_asthma"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): acetylcysteine",
+    "url": "https://www.medicines.org.uk/emc/product/8576/smpc"
+   }
+  ],
+  "reviewed": false
  },
  "aciclovir": {
   "common": [
@@ -189,10 +203,18 @@
  "aluminium_hydroxide": {
   "common": [],
   "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_kidney"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): aluminium hydroxide",
+    "url": "https://www.medicines.org.uk/emc/product/13356/smpc"
+   }
+  ],
+  "reviewed": false
  },
  "ambroxol": {
   "common": [],
@@ -248,6 +270,42 @@
    {
     "label": "US drug label: amiodarone hydrochloride",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=352ed423-fc16-47bb-8e25-98e1c20f9991"
+   }
+  ],
+  "reviewed": false
+ },
+ "amisulpride": {
+  "common": [
+   "sleepiness",
+   "sleep_problems",
+   "nervousness",
+   "weight_gain",
+   "constipation"
+  ],
+  "serious": [
+   "neuroleptic_syndrome",
+   "irregular_heartbeat",
+   "low_blood_counts",
+   "blood_clot",
+   "seizures",
+   "severe_allergy",
+   "movement_problems"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_children",
+   "for_drug_allergy",
+   "for_cancer",
+   "for_heart",
+   "for_kidney",
+   "for_epilepsy",
+   "for_diabetes",
+   "for_older"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): amisulpride",
+    "url": "https://www.medicines.org.uk/emc/product/591/smpc"
    }
   ],
   "reviewed": false
@@ -378,10 +436,17 @@
  "ascorbic_acid": {
   "common": [],
   "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): ascorbic acid",
+    "url": "https://www.medicines.org.uk/emc/product/102186/smpc"
+   }
+  ],
+  "reviewed": false
  },
  "aspirin": {
   "common": [
@@ -781,10 +846,35 @@
  "caffeine": {
   "common": [],
   "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "careful": [
+   "for_pregnancy",
+   "for_children",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: caffeine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00cc94fa-23b7-4148-87a3-669111267522"
+   }
+  ],
+  "reviewed": false
+ },
+ "calcium": {
+  "common": [],
+  "serious": [
+   "high_calcium"
+  ],
+  "careful": [
+   "for_drug_allergy",
+   "for_kidney"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): calcium",
+    "url": "https://www.medicines.org.uk/emc/product/12846/smpc"
+   }
+  ],
+  "reviewed": false
  },
  "camylofin": {
   "common": [],
@@ -881,19 +971,54 @@
  },
  "cefadroxil": {
   "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "serious": [
+   "severe_allergy",
+   "severe_skin_reaction",
+   "bowel_infection",
+   "liver_injury",
+   "low_blood_counts"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_kidney",
+   "for_stomach_ulcer",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: cefadroxil",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02566385-46f3-255a-e063-6294a90a1d1c"
+   }
+  ],
+  "reviewed": false
  },
  "cefalexin": {
-  "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "common": [
+   "nausea",
+   "vomiting",
+   "diarrhoea",
+   "stomach_pain",
+   "indigestion",
+   "thrush"
+  ],
+  "serious": [
+   "severe_allergy",
+   "severe_skin_reaction",
+   "bowel_infection",
+   "low_blood_counts"
+  ],
+  "careful": [
+   "for_drug_allergy",
+   "for_kidney"
+  ],
+  "sources": [
+   {
+    "label": "NHS: cefalexin",
+    "url": "https://www.nhs.uk/medicines/cefalexin/"
+   }
+  ],
+  "reviewed": false
  },
  "cefdinir": {
   "common": [],
@@ -929,11 +1054,26 @@
  },
  "cefoperazone": {
   "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "serious": [
+   "severe_allergy",
+   "severe_skin_reaction",
+   "bleeding",
+   "bowel_infection"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_liver",
+   "for_breastfeeding"
+  ],
+  "route": "injection",
+  "sources": [
+   {
+    "label": "Ethiopian Food and Drug Authority, product summary: cefoperazone",
+    "url": "https://www.efda.gov.et/wp-content/uploads/2023/10/Cefoperazone-Sulbactam-Injection-500-500_CERAZONE-PLUS-500_Sance-Laboratories-Private-Limited.pdf"
+   }
+  ],
+  "reviewed": false
  },
  "cefpodoxime": {
   "common": [
@@ -1076,12 +1216,18 @@
    "severe_allergy",
    "low_blood_counts"
   ],
-  "careful": [],
+  "careful": [
+   "for_drug_allergy"
+  ],
   "route": "eye",
   "sources": [
    {
     "label": "NHS: side effects of chloramphenicol",
     "url": "https://www.nhs.uk/medicines/chloramphenicol/side-effects-of-chloramphenicol/"
+   },
+   {
+    "label": "UK product information (eMC): chloramphenicol",
+    "url": "https://www.medicines.org.uk/emc/product/5195/smpc"
    }
   ],
   "reviewed": false
@@ -1111,11 +1257,28 @@
  },
  "chlordiazepoxide": {
   "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "serious": [
+   "dependence",
+   "low_blood_counts",
+   "liver_injury"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_kidney",
+   "for_liver",
+   "for_mental_health",
+   "for_older",
+   "for_alcohol",
+   "for_driving"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: chlordiazepoxide hydrochloride",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1eb5eb7a-8c5f-43a3-9b9f-6321cdb6f6c7"
+   }
+  ],
+  "reviewed": false
  },
  "chloroquine": {
   "common": [],
@@ -1139,6 +1302,7 @@
    "low_blood_counts"
   ],
   "careful": [
+   "for_drug_allergy",
    "for_epilepsy",
    "for_glaucoma",
    "for_prostate",
@@ -1176,11 +1340,23 @@
  },
  "chlorzoxazone": {
   "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "serious": [
+   "liver_injury",
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_liver",
+   "for_alcohol"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: chlorzoxazone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f222059-1ece-44f3-ae7f-d277e5bcaba4"
+   }
+  ],
+  "reviewed": false
  },
  "chondroitin_sulfate": {
   "common": [],
@@ -1191,12 +1367,35 @@
   "no_data": true
  },
  "chorionic_gonadotrophin": {
-  "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "common": [
+   "headache",
+   "stomach_pain",
+   "nausea",
+   "vomiting",
+   "diarrhoea",
+   "mood_changes"
+  ],
+  "serious": [
+   "ovary_overstimulation",
+   "blood_clot",
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_blood_clot",
+   "for_cancer",
+   "for_thyroid",
+   "for_breastfeeding"
+  ],
+  "route": "injection",
+  "sources": [
+   {
+    "label": "UK product information (eMC): human chorionic gonadotropin",
+    "url": "https://www.medicines.org.uk/emc/product/102736/smpc"
+   }
+  ],
+  "reviewed": false
  },
  "ciclosporin": {
   "common": [],
@@ -1213,6 +1412,38 @@
   "sources": [],
   "reviewed": false,
   "no_data": true
+ },
+ "cinnarizine": {
+  "common": [
+   "sleepiness",
+   "indigestion",
+   "wind_bloating",
+   "nausea",
+   "weight_gain"
+  ],
+  "serious": [
+   "severe_allergy",
+   "liver_injury",
+   "movement_problems"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_kidney",
+   "for_liver",
+   "for_epilepsy",
+   "for_glaucoma",
+   "for_prostate",
+   "for_breastfeeding",
+   "for_alcohol"
+  ],
+  "sources": [
+   {
+    "label": "NHS: cinnarizine",
+    "url": "https://www.nhs.uk/medicines/cinnarizine/"
+   }
+  ],
+  "reviewed": false
  },
  "ciprofloxacin": {
   "common": [
@@ -1326,12 +1557,32 @@
   "reviewed": false
  },
  "clidinium": {
-  "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "common": [
+   "constipation"
+  ],
+  "serious": [
+   "dependence",
+   "low_blood_counts",
+   "liver_injury"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_kidney",
+   "for_liver",
+   "for_mental_health",
+   "for_glaucoma",
+   "for_prostate",
+   "for_older",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: chlordiazepoxide hydrochloride and clidinium bromide",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01d1e922-f3a8-4af3-99ec-94b927187373"
+   }
+  ],
+  "reviewed": false
  },
  "clindamycin": {
   "common": [
@@ -1369,6 +1620,35 @@
    {
     "label": "US drug label: clindamycin phosphate",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e6f96d0-d928-4775-a7db-3e998fce675b"
+   }
+  ],
+  "reviewed": false
+ },
+ "clobazam": {
+  "common": [
+   "constipation",
+   "sleepiness",
+   "fever",
+   "tiredness"
+  ],
+  "serious": [
+   "dependence",
+   "severe_skin_reaction",
+   "severe_allergy",
+   "suicidal_thoughts"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_liver",
+   "for_breastfeeding",
+   "for_alcohol",
+   "for_driving"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: clobazam",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e3d8fcb-aa7d-4822-88fc-4f06264c3242"
    }
   ],
   "reviewed": false
@@ -1471,12 +1751,18 @@
   "serious": [
    "severe_allergy"
   ],
-  "careful": [],
+  "careful": [
+   "for_drug_allergy"
+  ],
   "route": "topical",
   "sources": [
    {
     "label": "NHS: clotrimazole",
     "url": "https://www.nhs.uk/medicines/clotrimazole/"
+   },
+   {
+    "label": "UK product information (eMC): clotrimazole",
+    "url": "https://www.medicines.org.uk/emc/product/5105/smpc"
    }
   ],
   "reviewed": false
@@ -1505,11 +1791,21 @@
  },
  "cloxacillin": {
   "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "serious": [
+   "severe_allergy",
+   "severe_skin_reaction"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy"
+  ],
+  "sources": [
+   {
+    "label": "Health Canada product monograph: cloxacillin",
+    "url": "https://pdf.hres.ca/dpd_pm/00055444.PDF"
+   }
+  ],
+  "reviewed": false
  },
  "clozapine": {
   "common": [
@@ -1685,6 +1981,38 @@
   ],
   "reviewed": false
  },
+ "dapoxetine": {
+  "common": [
+   "nausea",
+   "dizziness",
+   "headache",
+   "diarrhoea",
+   "sleep_problems",
+   "tiredness"
+  ],
+  "serious": [
+   "fainting",
+   "low_blood_pressure_effect"
+  ],
+  "careful": [
+   "for_children",
+   "for_drug_allergy",
+   "for_heart",
+   "for_kidney",
+   "for_liver",
+   "for_mental_health",
+   "for_epilepsy",
+   "for_alcohol",
+   "for_driving"
+  ],
+  "sources": [
+   {
+    "label": "Irish product information (HPRA): dapoxetine",
+    "url": "https://assets.hpra.ie/products/Human/29542/Licence_PA1113-033-001_08072026135224.pdf"
+   }
+  ],
+  "reviewed": false
+ },
  "deflazacort": {
   "common": [
    "weight_gain",
@@ -1716,12 +2044,30 @@
   "reviewed": false
  },
  "desloratadine": {
-  "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "common": [
+   "sore_throat",
+   "dry_mouth",
+   "muscle_pain",
+   "tiredness",
+   "sleepiness"
+  ],
+  "serious": [
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_kidney",
+   "for_liver",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: desloratadine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21174c0f-9204-4c75-b6e6-2f9ada5b535d"
+   }
+  ],
+  "reviewed": false
  },
  "dexamethasone": {
   "common": [
@@ -1835,19 +2181,53 @@
  },
  "dextromethorphan": {
   "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "serious": [
+   "severe_allergy",
+   "serotonin_syndrome",
+   "dependence"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_children",
+   "for_drug_allergy",
+   "for_kidney",
+   "for_asthma",
+   "for_mental_health",
+   "for_breastfeeding",
+   "for_alcohol",
+   "for_driving"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): dextromethorphan",
+    "url": "https://www.medicines.org.uk/emc/product/11927/smpc"
+   }
+  ],
+  "reviewed": false
  },
  "diacerein": {
-  "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "common": [
+   "diarrhoea",
+   "stomach_pain",
+   "wind_bloating",
+   "itching",
+   "rash"
+  ],
+  "serious": [
+   "liver_injury"
+  ],
+  "careful": [
+   "for_liver",
+   "for_older",
+   "for_alcohol"
+  ],
+  "sources": [
+   {
+    "label": "European Medicines Agency: diacerein",
+    "url": "https://www.ema.europa.eu/en/documents/referral/diacerein-article-31-referral-annex-iii_en.pdf"
+   }
+  ],
+  "reviewed": false
  },
  "diazepam": {
   "common": [
@@ -2098,10 +2478,47 @@
  "doxylamine": {
   "common": [],
   "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "careful": [
+   "for_children",
+   "for_asthma",
+   "for_glaucoma",
+   "for_prostate",
+   "for_breastfeeding",
+   "for_alcohol",
+   "for_driving"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: doxylamine succinate",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=005b5ad8-d762-46b5-a7a5-e0ff11ba936a"
+   }
+  ],
+  "reviewed": false
+ },
+ "drospirenone": {
+  "common": [],
+  "serious": [
+   "blood_clot",
+   "heart_attack_stroke"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_blood_clot",
+   "for_cancer",
+   "for_smoking",
+   "for_heart",
+   "for_liver",
+   "for_blood_pressure",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): drospirenone",
+    "url": "https://www.medicines.org.uk/emc/product/1607/smpc"
+   }
+  ],
+  "reviewed": false
  },
  "drotaverine": {
   "common": [],
@@ -2129,6 +2546,7 @@
   ],
   "careful": [
    "for_pregnancy",
+   "for_drug_allergy",
    "for_heart",
    "for_mental_health",
    "for_epilepsy",
@@ -2138,6 +2556,10 @@
    {
     "label": "NHS: side effects of duloxetine",
     "url": "https://www.nhs.uk/medicines/duloxetine/side-effects-of-duloxetine/"
+   },
+   {
+    "label": "UK product information (eMC): duloxetine",
+    "url": "https://www.medicines.org.uk/emc/product/15006/smpc"
    }
   ],
   "reviewed": false
@@ -2156,6 +2578,35 @@
    {
     "label": "US drug label: dutasteride",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ee1eef5-8ec7-46c1-b4fa-13184915448f"
+   }
+  ],
+  "reviewed": false
+ },
+ "dydrogesterone": {
+  "common": [
+   "headache",
+   "nausea",
+   "period_changes",
+   "breast_tenderness"
+  ],
+  "serious": [
+   "liver_injury",
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_blood_clot",
+   "for_cancer",
+   "for_liver",
+   "for_mental_health",
+   "for_breastfeeding",
+   "for_driving"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): dydrogesterone",
+    "url": "https://www.medicines.org.uk/emc/product/101122/smpc"
    }
   ],
   "reviewed": false
@@ -2226,6 +2677,35 @@
    {
     "label": "US drug label: enalapril maleate",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b3dbe11-ff75-cb98-e063-6294a90ad2e9"
+   }
+  ],
+  "reviewed": false
+ },
+ "enoxaparin": {
+  "common": [
+   "diarrhoea",
+   "nausea",
+   "fever",
+   "swelling"
+  ],
+  "serious": [
+   "bleeding",
+   "low_blood_counts",
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_kidney",
+   "for_bleeding",
+   "for_older",
+   "for_breastfeeding"
+  ],
+  "route": "injection",
+  "sources": [
+   {
+    "label": "US drug label: enoxaparin sodium",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32f8d292-0dda-4931-81ea-ba47e23edf61"
    }
   ],
   "reviewed": false
@@ -2333,12 +2813,31 @@
   "reviewed": false
  },
  "etamsylate": {
-  "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "common": [
+   "nausea",
+   "diarrhoea",
+   "rash",
+   "tiredness",
+   "headache",
+   "stomach_pain"
+  ],
+  "serious": [
+   "blood_clot",
+   "low_blood_counts",
+   "low_blood_pressure_effect"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "Irish product information (HPRA): ethamsylate",
+    "url": "https://assets.hpra.ie/products/Human/24890/LicenseSPC_PA1108-001-001_17072014154114.pdf"
+   }
+  ],
+  "reviewed": false
  },
  "ethambutol": {
   "common": [],
@@ -2358,28 +2857,89 @@
   "reviewed": false
  },
  "ethinylestradiol": {
-  "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "common": [
+   "nausea",
+   "stomach_pain",
+   "weight_gain",
+   "headache",
+   "low_mood",
+   "breast_tenderness"
+  ],
+  "serious": [
+   "blood_clot",
+   "heart_attack_stroke"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_blood_clot",
+   "for_cancer",
+   "for_smoking",
+   "for_heart",
+   "for_liver",
+   "for_blood_pressure",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): ethinyl estradiol",
+    "url": "https://www.medicines.org.uk/emc/product/1131/smpc"
+   }
+  ],
+  "reviewed": false
  },
  "etizolam": {
   "common": [],
-  "serious": [],
+  "serious": [
+   "dependence",
+   "seizures"
+  ],
   "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "sources": [
+   {
+    "label": "Japanese drug safety information (PMDA): etizolam",
+    "url": "https://www.pmda.go.jp/files/000217228.pdf"
+   }
+  ],
+  "reviewed": false
  },
  "etodolac": {
-  "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "common": [
+   "indigestion",
+   "stomach_pain",
+   "constipation",
+   "diarrhoea",
+   "wind_bloating",
+   "nausea"
+  ],
+  "serious": [
+   "heart_attack_stroke",
+   "stomach_bleeding",
+   "severe_allergy",
+   "severe_skin_reaction",
+   "liver_injury",
+   "kidney_injury",
+   "heart_failure",
+   "high_blood_pressure_effect"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_heart",
+   "for_kidney",
+   "for_liver",
+   "for_stomach_ulcer",
+   "for_asthma",
+   "for_blood_pressure",
+   "for_older"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: etodolac",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=18215cb7-c833-4a98-a61d-4bedf518a380"
+   }
+  ],
+  "reviewed": false
  },
  "etoricoxib": {
   "common": [
@@ -2539,6 +3099,25 @@
   ],
   "reviewed": false
  },
+ "flavoxate": {
+  "common": [],
+  "serious": [],
+  "careful": [
+   "for_pregnancy",
+   "for_stomach_ulcer",
+   "for_glaucoma",
+   "for_prostate",
+   "for_breastfeeding",
+   "for_driving"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: flavoxate hydrochloride",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b4260d7e-2ab3-49f6-aa57-bae19a23d82a"
+   }
+  ],
+  "reviewed": false
+ },
  "fluconazole": {
   "common": [
    "stomach_pain",
@@ -2570,12 +3149,32 @@
   "reviewed": false
  },
  "flunarizine": {
-  "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "common": [
+   "weight_gain",
+   "sleepiness",
+   "increased_appetite",
+   "blocked_nose"
+  ],
+  "serious": [
+   "low_mood",
+   "movement_problems",
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_mental_health",
+   "for_older",
+   "for_breastfeeding",
+   "for_driving"
+  ],
+  "sources": [
+   {
+    "label": "Irish product information (HPRA): flunarizine",
+    "url": "https://assets.hpra.ie/products/Human/20804/Licence_PA22612-011-001_17082020174859.pdf"
+   }
+  ],
+  "reviewed": false
  },
  "fluoxetine": {
   "common": [
@@ -2705,6 +3304,7 @@
    "low_potassium"
   ],
   "careful": [
+   "for_drug_allergy",
    "for_heart",
    "for_asthma",
    "for_diabetes"
@@ -2714,6 +3314,10 @@
    {
     "label": "US drug label: formoterol fumarate",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=419bc85d-8e24-478b-921e-babfb73e79f3"
+   },
+   {
+    "label": "UK product information (eMC): formoterol",
+    "url": "https://www.medicines.org.uk/emc/product/877/smpc"
    }
   ],
   "reviewed": false
@@ -2752,12 +3356,18 @@
   "serious": [
    "severe_allergy"
   ],
-  "careful": [],
+  "careful": [
+   "for_drug_allergy"
+  ],
   "route": "topical",
   "sources": [
    {
     "label": "NHS: side effects of fusidic acid",
     "url": "https://www.nhs.uk/medicines/fusidic-acid/side-effects-of-fusidic-acid/"
+   },
+   {
+    "label": "UK product information (eMC): fusidic acid",
+    "url": "https://www.medicines.org.uk/emc/product/5510/smpc"
    }
   ],
   "reviewed": false
@@ -2915,12 +3525,31 @@
   "reviewed": false
  },
  "glucosamine": {
-  "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "common": [
+   "nausea",
+   "stomach_pain",
+   "indigestion",
+   "constipation",
+   "diarrhoea",
+   "headache"
+  ],
+  "serious": [
+   "liver_injury"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_asthma",
+   "for_diabetes",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "Irish product information (HPRA): glucosamine",
+    "url": "https://assets.hpra.ie/products/Human/28533/Licence_PA1521-003-003_02022021174659.pdf"
+   }
+  ],
+  "reviewed": false
  },
  "glycopyrronium": {
   "common": [],
@@ -2932,11 +3561,23 @@
  },
  "guaifenesin": {
   "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "serious": [
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_children",
+   "for_drug_allergy",
+   "for_asthma",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): guaifenesin",
+    "url": "https://www.medicines.org.uk/emc/product/11926/smpc"
+   }
+  ],
+  "reviewed": false
  },
  "halobetasol": {
   "common": [],
@@ -3380,6 +4021,30 @@
   "reviewed": false,
   "no_data": true
  },
+ "iron": {
+  "common": [
+   "constipation",
+   "diarrhoea",
+   "stomach_pain",
+   "nausea"
+  ],
+  "serious": [
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_stomach_ulcer",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "NHS: ferrous sulfate",
+    "url": "https://www.nhs.uk/medicines/ferrous-sulfate/"
+   }
+  ],
+  "reviewed": false
+ },
  "isoniazid": {
   "common": [],
   "serious": [
@@ -3481,11 +4146,26 @@
  },
  "itopride": {
   "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "serious": [
+   "severe_allergy",
+   "liver_injury"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_children",
+   "for_drug_allergy",
+   "for_stomach_ulcer",
+   "for_older",
+   "for_breastfeeding",
+   "for_driving"
+  ],
+  "sources": [
+   {
+    "label": "Irish product information (HPRA): itopride",
+    "url": "https://assets.hpra.ie/products/Human/36924/0cc35e0f-e2c0-4e9d-b8bd-b17808801cc5.pdf"
+   }
+  ],
+  "reviewed": false
  },
  "itraconazole": {
   "common": [
@@ -3515,6 +4195,30 @@
   ],
   "reviewed": false
  },
+ "ivabradine": {
+  "common": [
+   "high_blood_pressure_effect",
+   "light_flashes"
+  ],
+  "serious": [
+   "irregular_heartbeat",
+   "slow_heartbeat"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_heart",
+   "for_liver",
+   "for_blood_pressure",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: ivabradine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=92018a65-38f6-45f7-91d4-a34921b81d0d"
+   }
+  ],
+  "reviewed": false
+ },
  "ivermectin": {
   "common": [
    "dizziness",
@@ -3525,6 +4229,7 @@
   "serious": [],
   "careful": [
    "for_pregnancy",
+   "for_drug_allergy",
    "for_breastfeeding"
   ],
   "sources": [
@@ -3750,11 +4455,18 @@
  },
  "levocarnitine": {
   "common": [],
-  "serious": [],
+  "serious": [
+   "seizures",
+   "severe_allergy"
+  ],
   "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "sources": [
+   {
+    "label": "US drug label: levocarnitine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ada35959-e317-4161-ae79-3475096c679f"
+   }
+  ],
+  "reviewed": false
  },
  "levocetirizine": {
   "common": [
@@ -3807,6 +4519,30 @@
    {
     "label": "US drug label: levofloxacin",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=362fb864-3afb-4841-a7c4-b64b1346aba0"
+   }
+  ],
+  "reviewed": false
+ },
+ "levonorgestrel": {
+  "common": [
+   "nausea",
+   "headache",
+   "stomach_pain",
+   "period_changes",
+   "tiredness",
+   "dizziness"
+  ],
+  "serious": [],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_liver",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): levonorgestrel",
+    "url": "https://www.medicines.org.uk/emc/product/133/smpc"
    }
   ],
   "reviewed": false
@@ -3993,6 +4729,7 @@
    "severe_allergy"
   ],
   "careful": [
+   "for_drug_allergy",
    "for_liver",
    "for_epilepsy"
   ],
@@ -4097,6 +4834,22 @@
   "sources": [],
   "reviewed": false,
   "no_data": true
+ },
+ "magnesium": {
+  "common": [],
+  "serious": [],
+  "careful": [
+   "for_drug_allergy",
+   "for_heart",
+   "for_kidney"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): magnesium",
+    "url": "https://www.medicines.org.uk/emc/product/1889/smpc"
+   }
+  ],
+  "reviewed": false
  },
  "magnesium_hydroxide": {
   "common": [],
@@ -4394,12 +5147,18 @@
    "severe_allergy",
    "adrenal_suppression"
   ],
-  "careful": [],
+  "careful": [
+   "for_drug_allergy"
+  ],
   "route": "topical",
   "sources": [
    {
     "label": "NHS: side effects of mometasone for skin",
     "url": "https://www.nhs.uk/medicines/mometasone-for-skin/side-effects-of-mometasone-for-skin/"
+   },
+   {
+    "label": "UK product information (eMC): mometasone",
+    "url": "https://www.medicines.org.uk/emc/product/9996/smpc"
    }
   ],
   "reviewed": false
@@ -4421,7 +5180,9 @@
    "bleeding",
    "mood_changes"
   ],
-  "careful": [],
+  "careful": [
+   "for_drug_allergy"
+  ],
   "sources": [
    {
     "label": "NHS: side effects of montelukast",
@@ -4522,6 +5283,7 @@
    "heart_failure"
   ],
   "careful": [
+   "for_drug_allergy",
    "for_heart",
    "for_kidney",
    "for_liver",
@@ -4544,6 +5306,39 @@
   "sources": [],
   "reviewed": false,
   "no_data": true
+ },
+ "nicorandil": {
+  "common": [
+   "headache",
+   "nausea",
+   "vomiting",
+   "flushing",
+   "dizziness",
+   "tiredness"
+  ],
+  "serious": [
+   "severe_allergy",
+   "eye_problems",
+   "stomach_bleeding",
+   "body_ulcers"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_heart",
+   "for_kidney",
+   "for_stomach_ulcer",
+   "for_blood_pressure",
+   "for_breastfeeding",
+   "for_alcohol"
+  ],
+  "sources": [
+   {
+    "label": "NHS: nicorandil",
+    "url": "https://www.nhs.uk/medicines/nicorandil/"
+   }
+  ],
+  "reviewed": false
  },
  "nicotinamide": {
   "common": [],
@@ -4623,21 +5418,81 @@
   ],
   "reviewed": false
  },
+ "nitroglycerin": {
+  "common": [
+   "headache"
+  ],
+  "serious": [
+   "low_blood_pressure_effect",
+   "fainting",
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_drug_allergy",
+   "for_heart",
+   "for_blood_pressure"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: nitroglycerin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c11c1c2-8e62-4f63-8293-2f8b8d845f7e"
+   }
+  ],
+  "reviewed": false
+ },
  "norethisterone": {
   "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "serious": [
+   "blood_clot",
+   "heart_attack_stroke",
+   "liver_injury",
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_blood_clot",
+   "for_heart",
+   "for_kidney",
+   "for_liver",
+   "for_asthma",
+   "for_epilepsy"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): norethisterone",
+    "url": "https://www.medicines.org.uk/emc/product/1494/smpc"
+   }
+  ],
+  "reviewed": false
  },
  "norfloxacin": {
   "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "serious": [
+   "tendon_damage",
+   "nerve_damage",
+   "severe_allergy",
+   "suicidal_thoughts",
+   "seizures",
+   "bowel_infection",
+   "hallucinations"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_children",
+   "for_drug_allergy",
+   "for_kidney",
+   "for_mental_health",
+   "for_epilepsy",
+   "for_older"
+  ],
+  "sources": [
+   {
+    "label": "New Zealand data sheet (Medsafe): norfloxacin",
+    "url": "https://www.medsafe.govt.nz/profs/datasheet/a/ArrowNorfloxacintab.pdf"
+   }
+  ],
+  "reviewed": false
  },
  "nortriptyline": {
   "common": [
@@ -4682,7 +5537,8 @@
    "for_pregnancy",
    "for_children",
    "for_drug_allergy",
-   "for_epilepsy"
+   "for_epilepsy",
+   "for_myasthenia"
   ],
   "sources": [
    {
@@ -4827,19 +5683,84 @@
  },
  "ornidazole": {
   "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "serious": [
+   "seizures",
+   "severe_allergy",
+   "liver_injury",
+   "nerve_damage",
+   "movement_problems",
+   "low_blood_counts"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_liver",
+   "for_epilepsy",
+   "for_breastfeeding",
+   "for_driving"
+  ],
+  "sources": [
+   {
+    "label": "New Zealand data sheet (Medsafe): ornidazole",
+    "url": "https://www.medsafe.govt.nz/profs/datasheet/a/arrowornidazoletab.pdf"
+   }
+  ],
+  "reviewed": false
  },
  "oxcarbazepine": {
-  "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "common": [
+   "dizziness",
+   "sleepiness",
+   "tiredness",
+   "nausea",
+   "vomiting",
+   "movement_problems"
+  ],
+  "serious": [
+   "severe_skin_reaction",
+   "severe_allergy",
+   "low_potassium",
+   "suicidal_thoughts",
+   "low_blood_counts"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_kidney",
+   "for_breastfeeding",
+   "for_driving"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: oxcarbazepine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1176d5f5-3447-4925-aed8-1a1cb4b5989d"
+   }
+  ],
+  "reviewed": false
+ },
+ "pancreatin": {
+  "common": [
+   "stomach_pain",
+   "nausea",
+   "vomiting",
+   "constipation",
+   "wind_bloating",
+   "diarrhoea"
+  ],
+  "serious": [
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): pancreatin",
+    "url": "https://www.medicines.org.uk/emc/product/1167/smpc"
+   }
+  ],
+  "reviewed": false
  },
  "pantoprazole": {
   "common": [],
@@ -4969,10 +5890,22 @@
  "phenylephrine": {
   "common": [],
   "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "careful": [
+   "for_pregnancy",
+   "for_heart",
+   "for_prostate",
+   "for_blood_pressure",
+   "for_diabetes",
+   "for_thyroid",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: phenylephrine hydrochloride",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16fddca9-a66b-41e6-9423-eaf091d3971e"
+   }
+  ],
+  "reviewed": false
  },
  "phenylpropanolamine": {
   "common": [],
@@ -5371,10 +6304,17 @@
  "pyridoxine": {
   "common": [],
   "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): pyridoxine",
+    "url": "https://www.medicines.org.uk/emc/product/100831/smpc"
+   }
+  ],
+  "reviewed": false
  },
  "quetiapine": {
   "common": [
@@ -5528,12 +6468,35 @@
   "reviewed": false
  },
  "recombinant_human_erythropoietin_alfa": {
-  "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "common": [
+   "joint_pain",
+   "fever",
+   "dizziness",
+   "respiratory_infection"
+  ],
+  "serious": [
+   "heart_attack_stroke",
+   "blood_clot",
+   "high_blood_pressure_effect",
+   "seizures",
+   "severe_allergy",
+   "severe_skin_reaction"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_cancer",
+   "for_blood_pressure",
+   "for_breastfeeding"
+  ],
+  "route": "injection",
+  "sources": [
+   {
+    "label": "US drug label: epoetin alfa-epbx",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3af26b0d-8ad0-44e1-a538-8bdb5ab39374"
+   }
+  ],
+  "reviewed": false
  },
  "repaglinide": {
   "common": [
@@ -5561,10 +6524,16 @@
  "retinol": {
   "common": [],
   "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "careful": [
+   "for_pregnancy"
+  ],
+  "sources": [
+   {
+    "label": "NHS: vitamin a",
+    "url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
+   }
+  ],
+  "reviewed": false
  },
  "riboflavin": {
   "common": [],
@@ -5733,6 +6702,32 @@
   "reviewed": false,
   "no_data": true
  },
+ "sacubitril": {
+  "common": [
+   "cough",
+   "dizziness"
+  ],
+  "serious": [
+   "severe_allergy",
+   "low_blood_pressure_effect",
+   "kidney_injury",
+   "high_potassium"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_kidney",
+   "for_liver",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: sacubitril and valsartan",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3173e592-6f28-4864-9bf0-0ef0452da3de"
+   }
+  ],
+  "reviewed": false
+ },
  "salbutamol": {
   "common": [
    "shaking",
@@ -5825,6 +6820,7 @@
   ],
   "careful": [
    "for_pregnancy",
+   "for_drug_allergy",
    "for_heart",
    "for_bleeding",
    "for_epilepsy",
@@ -5834,6 +6830,10 @@
    {
     "label": "NHS: side effects of sertraline",
     "url": "https://www.nhs.uk/medicines/sertraline/side-effects-of-sertraline/"
+   },
+   {
+    "label": "UK product information (eMC): sertraline",
+    "url": "https://www.medicines.org.uk/emc/product/102813/smpc"
    }
   ],
   "reviewed": false
@@ -5896,11 +6896,19 @@
  },
  "simeticone": {
   "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "serious": [
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_drug_allergy"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): simethicone",
+    "url": "https://www.medicines.org.uk/emc/product/4929/smpc"
+   }
+  ],
+  "reviewed": false
  },
  "simvastatin": {
   "common": [
@@ -6009,12 +7017,30 @@
   "reviewed": false
  },
  "sulbactam": {
-  "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "common": [
+   "diarrhoea",
+   "rash"
+  ],
+  "serious": [
+   "severe_allergy",
+   "severe_skin_reaction",
+   "liver_injury",
+   "bowel_infection"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_liver",
+   "for_breastfeeding"
+  ],
+  "route": "injection",
+  "sources": [
+   {
+    "label": "US drug label: ampicillin sodium and sulbactam sodium",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=006f9a3f-b4e3-4aa5-ac65-6cc3d3e2582d"
+   }
+  ],
+  "reviewed": false
  },
  "sulfamethoxazole": {
   "common": [],
@@ -6058,7 +7084,7 @@
    "headache"
   ],
   "serious": [
-   "cancer_risk"
+   "cancer_reported"
   ],
   "careful": [
    "for_pregnancy",
@@ -6141,12 +7167,36 @@
   "no_data": true
  },
  "tazobactam": {
-  "common": [],
-  "serious": [],
-  "careful": [],
-  "sources": [],
-  "reviewed": false,
-  "no_data": true
+  "common": [
+   "diarrhoea",
+   "constipation",
+   "nausea",
+   "headache",
+   "sleep_problems"
+  ],
+  "serious": [
+   "severe_allergy",
+   "severe_skin_reaction",
+   "muscle_damage",
+   "low_blood_counts",
+   "kidney_injury",
+   "seizures",
+   "bowel_infection"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_kidney",
+   "for_breastfeeding"
+  ],
+  "route": "injection",
+  "sources": [
+   {
+    "label": "US drug label: piperacillin sodium and tazobactam sodium",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68d5384d-1691-4afc-8a1a-488f8e2ef2c5"
+   }
+  ],
+  "reviewed": false
  },
  "telmisartan": {
   "common": [
@@ -6160,6 +7210,7 @@
   ],
   "careful": [
    "for_pregnancy",
+   "for_drug_allergy",
    "for_kidney",
    "for_liver"
   ],
@@ -6394,6 +7445,40 @@
   "reviewed": false,
   "no_data": true
  },
+ "tofacitinib": {
+  "common": [
+   "respiratory_infection",
+   "sore_throat",
+   "diarrhoea",
+   "headache",
+   "rash"
+  ],
+  "serious": [
+   "serious_infection",
+   "heart_attack_stroke",
+   "blood_clot",
+   "cancer_risk",
+   "severe_allergy"
+  ],
+  "careful": [
+   "for_pregnancy",
+   "for_blood_clot",
+   "for_cancer",
+   "for_heart",
+   "for_kidney",
+   "for_liver",
+   "for_stomach_ulcer",
+   "for_infection",
+   "for_older"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: tofacitinib",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fd4f3cc-409a-4609-affc-29947714461e"
+   }
+  ],
+  "reviewed": false
+ },
  "torasemide": {
   "common": [
    "frequent_urination"
@@ -6477,6 +7562,37 @@
    {
     "label": "NHS: side effects of tranexamic acid",
     "url": "https://www.nhs.uk/medicines/tranexamic-acid/side-effects-of-tranexamic-acid/"
+   }
+  ],
+  "reviewed": false
+ },
+ "trihexyphenidyl": {
+  "common": [
+   "dry_mouth",
+   "blurred_vision",
+   "dizziness",
+   "nausea",
+   "nervousness"
+  ],
+  "serious": [
+   "hallucinations",
+   "blocked_bowel",
+   "eye_problems"
+  ],
+  "careful": [
+   "for_heart",
+   "for_kidney",
+   "for_liver",
+   "for_stomach_ulcer",
+   "for_glaucoma",
+   "for_prostate",
+   "for_blood_pressure",
+   "for_older"
+  ],
+  "sources": [
+   {
+    "label": "US drug label: trihexyphenidyl hydrochloride",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e71b957-9495-4583-8f00-99eac715ff85"
    }
   ],
   "reviewed": false
@@ -6671,6 +7787,7 @@
   ],
   "careful": [
    "for_pregnancy",
+   "for_drug_allergy",
    "for_kidney",
    "for_liver",
    "for_bleeding",
@@ -6681,6 +7798,23 @@
    {
     "label": "NHS: warfarin",
     "url": "https://www.nhs.uk/medicines/warfarin/"
+   }
+  ],
+  "reviewed": false
+ },
+ "zinc": {
+  "common": [],
+  "serious": [],
+  "careful": [
+   "for_pregnancy",
+   "for_drug_allergy",
+   "for_kidney",
+   "for_breastfeeding"
+  ],
+  "sources": [
+   {
+    "label": "UK product information (eMC): zinc",
+    "url": "https://www.medicines.org.uk/emc/product/4930/smpc"
    }
   ],
   "reviewed": false

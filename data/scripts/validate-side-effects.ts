@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { ROOT, readCsv, readJson } from './compounds-lib.ts'
 import { FIELDS, SIDE_DIR, splitKey, squash, type Doc } from './side-effects-lib.ts'
-import { fdaDoc, nhsDoc, nhsPage, otherDoc } from './label-text.ts'
+import { fdaDoc, nhsDoc, nhsPage, otherDoc, pvpiDoc } from './label-text.ts'
 
 const data = readJson(join(ROOT, 'public', 'data', 'side_effects.json'))
 const info = readJson(join(ROOT, 'public', 'data', 'ingredients.json')).ingredients
@@ -65,7 +65,7 @@ for (const e of evidence) {
   let found = docs.get(e.id)
   const key = splitKey(e.id)
   const name = info[key.id].name
-  if (!found) docs.set(e.id, (found = [nhsDoc(e.id), fdaDoc(key.id, name, routes.get(e.id)?.[1], routes.get(e.id)?.[2], !!key.route), otherDoc(e.id, name), nhsPage(e.id, 'faq'), nhsPage(e.id, 'about')].filter(d => !!d)))
+  if (!found) docs.set(e.id, (found = [nhsDoc(e.id), fdaDoc(key.id, name, routes.get(e.id)?.[1], routes.get(e.id)?.[2], !!key.route), otherDoc(e.id, name), nhsPage(e.id, 'faq'), nhsPage(e.id, 'about'), pvpiDoc(e.id, name)].filter(d => !!d)))
   const doc = found.find(d => d.url === e.source_url)
   if (!doc) uncached++
   else if (Object.values(doc.sections).some(text => squash(text).includes(e.quote))) verified++

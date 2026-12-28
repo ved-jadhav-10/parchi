@@ -49,12 +49,12 @@ export const sourcesMessages = {
 
   effects: { en: 'Side effects of medicines', hi: 'दवाओं के साइड इफ़ेक्ट' },
   effectsFrom: {
-    en: 'UK public sector health information, US drug labels (read through openFDA, linked on DailyMed), UK product information (eMC) and the European Medicines Agency. Parchi makes its own short lists from them and translates them into Hindi. These organisations did not write or check what Parchi shows.',
-    hi: 'ब्रिटेन के सार्वजनिक क्षेत्र की स्वास्थ्य जानकारी, अमेरिका के दवा लेबल (openFDA से पढ़े गए, लिंक DailyMed पर), ब्रिटेन की उत्पाद जानकारी (eMC) और European Medicines Agency. Parchi इनसे अपनी छोटी सूचियाँ बनाता है और उनका हिंदी अनुवाद करता है। Parchi जो दिखाता है वह इन संस्थाओं ने न लिखा है, न जाँचा है।',
+    en: 'UK public sector health information, US drug labels (read through openFDA, linked on DailyMed), UK product information (eMC), the European Medicines Agency, and a few pages from the medicine regulators of Ireland (HPRA), New Zealand (Medsafe), Japan (PMDA), Canada and Ethiopia. Parchi makes its own short lists from them and translates them into Hindi. These organisations did not write or check what Parchi shows.',
+    hi: 'ब्रिटेन के सार्वजनिक क्षेत्र की स्वास्थ्य जानकारी, अमेरिका के दवा लेबल (openFDA से पढ़े गए, लिंक DailyMed पर), ब्रिटेन की उत्पाद जानकारी (eMC), European Medicines Agency, और आयरलैंड (HPRA), न्यूज़ीलैंड (Medsafe), जापान (PMDA), कनाडा और इथियोपिया की दवा नियामक संस्थाओं के कुछ पन्ने। Parchi इनसे अपनी छोटी सूचियाँ बनाता है और उनका हिंदी अनुवाद करता है। Parchi जो दिखाता है वह इन संस्थाओं ने न लिखा है, न जाँचा है।',
   },
   effectsLicence: {
-    en: 'Licence: openFDA is public domain. We have not recorded a licence for the eMC or European Medicines Agency pages.',
-    hi: 'लाइसेंस: openFDA पब्लिक डोमेन है। eMC और European Medicines Agency के पन्नों का कोई लाइसेंस हमने दर्ज नहीं किया है।',
+    en: 'Licence: openFDA is public domain. We have not recorded a licence for the eMC pages or those of the other regulators.',
+    hi: 'लाइसेंस: openFDA पब्लिक डोमेन है। eMC और दूसरी नियामक संस्थाओं के पन्नों का कोई लाइसेंस हमने दर्ज नहीं किया है।',
   },
   effectsGaps: {
     en: 'There is data for {count} of {total} medicine ingredients. The lists are short and do not hold every side effect.',

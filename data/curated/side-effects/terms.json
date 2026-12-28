@@ -27,6 +27,10 @@
   "en": "Blurred vision",
   "hi": "धुंधला दिखना"
  },
+ "body_ulcers": {
+  "en": "Painful sores on the skin, mouth, bottom or genitals",
+  "hi": "त्वचा, मुँह, गुदा या गुप्तांग पर दर्द वाले घाव"
+ },
  "bowel_infection": {
   "en": "Severe diarrhoea from a bowel infection",
   "hi": "आँत के संक्रमण से तेज़ दस्त"
@@ -39,9 +43,13 @@
   "en": "Breathing problems",
   "hi": "साँस लेने में दिक्कत"
  },
- "cancer_risk": {
+ "cancer_reported": {
   "en": "Rare skin cancer or lymph gland cancer reported",
   "hi": "बहुत कम मामलों में त्वचा या लिम्फ़ ग्रंथि का कैंसर बताया गया है"
+ },
+ "cancer_risk": {
+  "en": "Higher risk of some cancers",
+  "hi": "कुछ तरह के कैंसर का खतरा बढ़ना"
  },
  "cold_hands_feet": {
   "en": "Cold hands or feet",
@@ -99,6 +107,10 @@
   "en": "Bleeding problems",
   "hi": "खून बहने की बीमारी"
  },
+ "for_blood_clot": {
+  "en": "Blood clot now or in the past",
+  "hi": "अभी या पहले कभी खून का थक्का बना हो"
+ },
  "for_blood_pressure": {
   "en": "Blood pressure problems",
   "hi": "ब्लड प्रेशर की समस्या"
@@ -106,6 +118,10 @@
  "for_breastfeeding": {
   "en": "Breastfeeding",
   "hi": "स्तनपान कराने वाली महिलाएँ"
+ },
+ "for_cancer": {
+  "en": "Cancer or tumour, now or in the past",
+  "hi": "अभी या पहले कभी कैंसर या गाँठ"
  },
  "for_children": {
   "en": "Children",
@@ -166,6 +182,10 @@
  "for_prostate": {
   "en": "Prostate or urine problems",
   "hi": "प्रोस्टेट या पेशाब की दिक्कत"
+ },
+ "for_smoking": {
+  "en": "People who smoke",
+  "hi": "धूम्रपान करने वाले लोग"
  },
  "for_stomach_ulcer": {
   "en": "Stomach ulcer or bowel disease",
@@ -259,6 +279,10 @@
   "en": "Acid build-up in blood (lactic acidosis)",
   "hi": "खून में एसिड बढ़ना (लैक्टिक एसिडोसिस)"
  },
+ "light_flashes": {
+  "en": "Seeing brief bright patches or halos",
+  "hi": "थोड़ी देर के लिए तेज़ रोशनी या घेरे दिखना"
+ },
  "liver_injury": {
   "en": "Liver damage (yellow eyes or skin)",
   "hi": "लिवर को नुकसान (आँखें या त्वचा पीली)"
@@ -327,6 +351,10 @@
   "en": "Feeling nervous or restless",
   "hi": "घबराहट या बेचैनी"
  },
+ "neuroleptic_syndrome": {
+  "en": "High fever with stiff muscles and confusion (a rare reaction to some mind medicines)",
+  "hi": "तेज़ बुखार के साथ मांसपेशियों में अकड़न और उलझन (मन की कुछ दवाओं का दुर्लभ रिएक्शन)"
+ },
  "nosebleed": {
   "en": "Nosebleed",
   "hi": "नाक से खून"
@@ -334,6 +362,10 @@
  "oral_thrush": {
   "en": "Fungal infection in the mouth",
   "hi": "मुँह में फफूंद का संक्रमण"
+ },
+ "ovary_overstimulation": {
+  "en": "Swollen, painful ovaries after fertility treatment (stomach pain, bloating, breathlessness)",
+  "hi": "फर्टिलिटी इलाज के बाद अंडाशय में सूजन (पेट दर्द, पेट फूलना, साँस फूलना)"
  },
  "painful_erection": {
   "en": "Erection lasting too long",

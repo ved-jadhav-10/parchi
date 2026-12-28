@@ -48,7 +48,7 @@ trouble_urinating|Trouble passing urine|पेशाब करने में �
 sexual_problems|Sexual problems|यौन समस्याएँ|sexual problems|impotence|libido|ejaculat\w*|erectile
 period_changes|Changes in periods|माहवारी में बदलाव|periods|menstrual
 breast_tenderness|Breast pain or swelling|स्तन में दर्द या सूजन|breast (pain|tenderness|disorders|enlargement|swelling)|gynaecomastia|gynecomastia
-movement_problems|Unusual body movements|शरीर में बेकाबू हरकतें|movements? you cannot control|extrapyramidal|controlling body movements|muscle stiffness|abnormal co-?ordination|ataxia|tardive
+movement_problems|Unusual body movements|शरीर में बेकाबू हरकतें|movements? you cannot control|extrapyramidal|controlling body movements|muscle stiffness|abnormal co-?ordination|ataxia|tardive|restless legs
 memory_problems|Memory or confusion problems|याददाश्त की दिक्कत या उलझन|memory|confus\w*
 low_mood|Low mood|मन उदास रहना|depress\w*|low mood
 suicidal_thoughts|Thoughts of self-harm|खुद को नुकसान पहुँचाने के विचार|suicid\w*|harming yourself|harming or killing
@@ -110,7 +110,7 @@ for_glaucoma|Glaucoma|काला मोतिया (ग्लूकोमा)
 for_prostate|Prostate or urine problems|प्रोस्टेट या पेशाब की दिक्कत|prostat\w*|urinary retention|peeing|obstructive uropathy
 for_thyroid|Thyroid disease|थायरॉइड की बीमारी|thyroid
 for_myasthenia|Myasthenia gravis (muscle weakness illness)|मायस्थीनिया ग्रेविस (मांसपेशी कमज़ोरी की बीमारी)|myasthenia
-for_drug_allergy|Allergy to this or a similar medicine|इस या मिलती-जुलती दवा से एलर्जी|allergic reaction|hypersensitivity|known allergy
+for_drug_allergy|Allergy to this or a similar medicine|इस या मिलती-जुलती दवा से एलर्जी|allergic reaction|hypersensitivity|known allergy|allergic to|allergy to|hypersensitive to
 for_alcohol|People who drink alcohol|शराब पीने वाले|alcohol
 for_driving|Driving or using machines|गाड़ी या मशीन चलाने वाले|driv(e|ing)|machine\w*
 for_infection|Current infection|अभी कोई संक्रमण हो|infections?|tuberculosis|\bTB\b
@@ -120,4 +120,14 @@ heart_inflammation|Inflammation of the heart|दिल में सूजन|my
 blocked_bowel|Blocked bowel (severe constipation)|आँत रुकना (तेज़ कब्ज़)|hypomotility|paralytic ileus|intestinal obstruction
 thyroid_problems|Thyroid problems|थायरॉइड की गड़बड़ी|thyroid abnormalit|hypothyroidism|hyperthyroidism
 skin_thinning|Thin or stretch-marked skin|त्वचा पतली होना या खिंचाव के निशान|thinning|atrophic|striae
-cancer_risk|Rare skin cancer or lymph gland cancer reported|बहुत कम मामलों में त्वचा या लिम्फ़ ग्रंथि का कैंसर बताया गया है|malignanc\w*|lymphoma
+cancer_reported|Rare skin cancer or lymph gland cancer reported|बहुत कम मामलों में त्वचा या लिम्फ़ ग्रंथि का कैंसर बताया गया है|malignanc\w*|lymphoma
+neuroleptic_syndrome|High fever with stiff muscles and confusion (a rare reaction to some mind medicines)|तेज़ बुखार के साथ मांसपेशियों में अकड़न और उलझन (मन की कुछ दवाओं का दुर्लभ रिएक्शन)|neuroleptic malignant syndrome
+for_blood_clot|Blood clot now or in the past|अभी या पहले कभी खून का थक्का बना हो|thrombo\w*|blood clots?|embolism
+for_cancer|Cancer or tumour, now or in the past|अभी या पहले कभी कैंसर या गाँठ|breast cancer|tumou?rs?|malignan\w*|cancer
+light_flashes|Seeing brief bright patches or halos|थोड़ी देर के लिए तेज़ रोशनी या घेरे दिखना|phosphenes|luminous phenomena
+body_ulcers|Painful sores on the skin, mouth, bottom or genitals|त्वचा, मुँह, गुदा या गुप्तांग पर दर्द वाले घाव|painful ulcers
+cancer_risk|Higher risk of some cancers|कुछ तरह के कैंसर का खतरा बढ़ना|malignan\w*|lymphoma
+for_smoking|People who smoke|धूम्रपान करने वाले लोग|\bsmok
+ovary_overstimulation|Swollen, painful ovaries after fertility treatment (stomach pain, bloating, breathlessness)|फर्टिलिटी इलाज के बाद अंडाशय में सूजन (पेट दर्द, पेट फूलना, साँस फूलना)|[Oo]varian [Hh]yperstimulation
+chest_pain|Chest pain (angina)|सीने में दर्द (एंजाइना)|angina|chest pain
+extra_hair_growth|Extra hair growing on the face and body|चेहरे और शरीर पर ज़्यादा बाल उगना|[Hh]ypertrichosis|(excess|abnormal) hair growth

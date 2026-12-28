@@ -67,6 +67,13 @@ describe('side effects by form, on the built data', () => {
     expect(terms(undefined, 'ketoconazole')).toContain('liver_injury')
   })
 
+  it('says there is no side effect list where only who should be careful is known', () => {
+    const v = view('tablet', 'zinc')
+    expect(v.careful.length).toBeGreaterThan(0)
+    expect(v.noData).toEqual(['zinc'])
+    expect(view('tablet', 'cefalexin').noData).toEqual([])
+  })
+
   it('labels what it borrows from the medicine swallowed or injected', () => {
     const v = view('cream', 'itraconazole')
     expect(v.borrowed).toEqual([{ from: 'systemic', names: ['itraconazole'] }])

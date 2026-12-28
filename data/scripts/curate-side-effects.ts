@@ -8,7 +8,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { ROOT, readCsv, readJson } from './compounds-lib.ts'
 import { FIELDS, SIDE_DIR, rankIngredients, splitKey, squash, type Doc, type Field } from './side-effects-lib.ts'
-import { fdaDoc, nhsDoc, nhsPage, otherDoc } from './label-text.ts'
+import { fdaDoc, nhsDoc, nhsPage, otherDoc, pvpiDoc } from './label-text.ts'
 
 const info = readJson(join(ROOT, 'public', 'data', 'ingredients.json')).ingredients
 const lines = (name: string) => readFileSync(join(SIDE_DIR, name), 'utf8').split(/\r?\n/).filter(l => l && !l.startsWith('#'))
@@ -22,7 +22,7 @@ for (const line of lines('patterns.txt')) {
 
 const SECTIONS: Record<Doc['type'], Record<Field, string[]>> = {
   nhs: { common: ['common'], serious: ['serious', 'careful', 'common'], careful: ['careful'] },
-  openfda: { common: ['adverse'], serious: ['boxed', 'warnings', 'contraindications', 'adverse', 'careful'], careful: ['contraindications', 'boxed', 'warnings', 'careful'] },
+  openfda: { common: ['adverse'], serious: ['boxed', 'warnings', 'contraindications', 'adverse', 'careful'], careful: ['contraindications', 'boxed', 'warnings', 'careful', 'populations'] },
   other: { common: ['adverse'], serious: ['warnings', 'contraindications', 'adverse'], careful: ['contraindications', 'warnings', 'careful'] },
 }
 const NEGATED = /no (cases|evidence|clinically|significant|difference)|not (been )?(observed|associated|reported)|(similar|comparable) (to|with|frequency)[^.]*placebo|overdos/i
@@ -37,8 +37,10 @@ function window(text: string, re: RegExp): string {
   return words.slice(start, start + 24).join(' ')
 }
 
-function quote(doc: Doc, field: Field, re: RegExp): string | null {
+function quote(doc: Doc, field: Field, re: RegExp, anchored: boolean): string | null {
   for (const name of SECTIONS[doc.type][field]) {
+    // a section about animals and breast milk too: read only where the pick says which words to look for
+    if (name === 'populations' && !anchored) continue
     const text = doc.sections[name] ?? ''
     let parts = doc.type === 'nhs' ? text.split('\n') : text.split(/(?<=[.;•·▪])\s+/)
     // in a label, start where it says which effects are common
@@ -52,7 +54,7 @@ function quote(doc: Doc, field: Field, re: RegExp): string | null {
   return null
 }
 
-const WEIGHT = ['pregnancy', 'children', 'drug_allergy', 'heart', 'kidney', 'liver', 'bleeding', 'stomach_ulcer', 'asthma', 'mental_health',
+const WEIGHT = ['pregnancy', 'children', 'drug_allergy', 'blood_clot', 'cancer', 'smoking', 'heart', 'kidney', 'liver', 'bleeding', 'stomach_ulcer', 'asthma', 'mental_health',
   'epilepsy', 'myasthenia', 'glaucoma', 'prostate', 'blood_pressure', 'diabetes', 'thyroid', 'infection', 'older', 'breastfeeding', 'alcohol', 'driving'].map(t => `for_${t}`)
 const today = new Date().toISOString().slice(0, 10)
 const checked = new Map(readCsv(join(SIDE_DIR, 'evidence.csv')).map(e => [`${e.id}|${e.field}|${e.term}|${e.quote}`, e.checked_on]))
@@ -69,19 +71,19 @@ for (const line of lines('picks.txt')) {
   const name = info[key.id].name
   const docs: Record<string, Doc | null> = {}
   const doc = (kind: string) =>
-    (kind in docs ? docs[kind] : (docs[kind] = kind === 'n' ? nhsDoc(id) : kind === 'f' ? fdaDoc(key.id, name, fdaRoute, setId, !!key.route) : kind === 'q' ? nhsPage(id, 'faq') : kind === 'a' ? nhsPage(id, 'about') : otherDoc(id, name)))
+    (kind in docs ? docs[kind] : (docs[kind] = kind === 'n' ? nhsDoc(id) : kind === 'f' ? fdaDoc(key.id, name, fdaRoute, setId, !!key.route) : kind === 'q' ? nhsPage(id, 'faq') : kind === 'a' ? nhsPage(id, 'about') : kind === 'p' ? pvpiDoc(id, name) : otherDoc(id, name)))
   const item: any = { common: [], serious: [], careful: [] }
   if (route) item.route = route
   const used = new Map<string, string>()
   FIELDS.forEach((field, i) => {
     // term, optionally "!x" for another source and "@regex" for the words to look for
-    for (const [, name, other, anchor] of (lists[i] ?? '').matchAll(/(\w+)(?:!([nfoqa]))?(?:@(?:"([^"]*)"))?/g)) {
+    for (const [, name, other, anchor] of (lists[i] ?? '').matchAll(/(\w+)(?:!([nfoqap]))?(?:@(?:"([^"]*)"))?/g)) {
       const term = field === 'careful' ? `for_${name}` : name
       const id2 = patterns.has(term) ? term : name
       if (!patterns.has(id2)) { problems.push(`${id}: unknown term ${term}`); continue }
       if (item[field].includes(id2)) continue
       const d = doc(other ?? src)
-      const found = d && quote(d, field, new RegExp(anchor?.replace(/~/g, '|') ?? patterns.get(id2)!, 'i'))
+      const found = d && quote(d, field, new RegExp(anchor?.replace(/~/g, '|') ?? patterns.get(id2)!, 'i'), !!anchor)
       if (!found) { problems.push(`${id} ${field} ${id2}: ${d ? 'no quote' : 'no document'}`); continue }
       if (field !== 'careful' && item[field].length === (field === 'serious' ? 8 : 6)) { problems.push(`${id} ${field}: too many`); continue }
       item[field].push(id2)

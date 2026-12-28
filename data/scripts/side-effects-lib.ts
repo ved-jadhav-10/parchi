@@ -18,7 +18,12 @@ const US: Record<string, string> = {
   levosalbutamol: 'levalbuterol', chlorphenamine: 'chlorpheniramine', mecobalamin: 'methylcobalamin',
   ursodeoxycholic_acid: 'ursodiol', beclometasone: 'beclomethasone', chlortalidone: 'chlorthalidone',
   valproic_acid: 'valproic acid', ciclosporin: 'cyclosporine', dicycloverine: 'dicyclomine', torasemide: 'torsemide',
-  colecalciferol: 'cholecalciferol', glibenclamide: 'glyburide', rifaximin: 'rifaximin', fusidic_acid: 'fusidic acid',
+  colecalciferol: 'cholecalciferol', norethisterone: 'norethindrone', cefalexin: 'cephalexin', etamsylate: 'ethamsylate', simeticone: 'simethicone',
+  thioctic_acid: 'alpha lipoic acid', chorionic_gonadotrophin: 'chorionic gonadotropin', recombinant_human_erythropoietin_alfa: 'epoetin alfa', retinol: 'vitamin a', tocopherol: 'vitamin e',
+  // sold only in combination: the combination's label, as for clavulanic_acid
+  sulbactam: 'ampicillin and sulbactam', tazobactam: 'piperacillin and tazobactam', clidinium: 'chlordiazepoxide hydrochloride and clidinium bromide',
+  sacubitril: 'sacubitril and valsartan', drospirenone: 'drospirenone and ethinyl estradiol', ethinylestradiol: 'levonorgestrel and ethinyl estradiol',
+  glibenclamide: 'glyburide', rifaximin: 'rifaximin', fusidic_acid: 'fusidic acid',
 }
 export const usName = (id: string, name: string) => US[id] ?? name.toLowerCase()
 

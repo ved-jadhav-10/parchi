@@ -55,12 +55,25 @@ export function nhsDoc(id: string): Doc | null {
     const at = all.search(/(these )?common side effects[^\n]*(include|happen)/i)
     if (at >= 0) sections.common = all.slice(at).split(/\n(?=[^\n]*(?:Non-urgent|Serious side effects|Uncommon))/)[0]
   }
+  // a few pages say only "Side effects of X include:" above their list
+  if (!sections.common) {
+    const at = all.search(/^side effects of [^\n]* include:/im)
+    if (at >= 0) sections.common = all.slice(at).split(/\n(?=[^\n]*(?:You can try|Non-urgent|Serious side effects))/)[0]
+  }
   if (!sections.serious) {
     const at = all.search(/serious bleeding can include/i)
     if (at >= 0) sections.serious = all.slice(at)
   }
   if (!sections.common && !sections.serious) return null
   return { type: 'nhs', url, label: `NHS: ${url.split('/').filter(Boolean).at(-1)!.replace(/-/g, ' ')}`, sections }
+}
+
+export function pvpiDoc(id: string, name: string): Doc | null {
+  const path = cache('web', `${id}.pvpi.json`)
+  if (!existsSync(path)) return null
+  const record = readJson(path)
+  const text = record.body.replace(/\s+/g, ' ')
+  return { type: 'other', url: record.url, label: `India PvPI drug safety alert: ${name.toLowerCase()}`, sections: { warnings: text } }
 }
 
 /** The NHS common-questions and about pages, where dependence and driving are often explained. */
@@ -113,6 +126,8 @@ export function fdaDoc(id: string, name: string, route?: string, setId?: string,
     warnings: `${flat(best.warnings_and_cautions)} ${flat(best.warnings)}`.trim(),
     adverse: flat(best.adverse_reactions),
     careful: [best.pregnancy, best.nursing_mothers, best.do_not_use, best.ask_doctor, best.when_using, best.stop_use, best.pregnancy_or_breast_feeding, best.precautions, best.drug_interactions].map(flat).join(' ').trim(),
+    // newer labels put the kidneys, older people and breastfeeding here
+    populations: flat(best.use_in_specific_populations),
   }
   return {
     type: 'openfda',
@@ -122,17 +137,23 @@ export function fdaDoc(id: string, name: string, route?: string, setId?: string,
   }
 }
 
-const NAMES: Record<string, string> = { 'medicines.org.uk': 'UK product information (eMC)', 'ema.europa.eu': 'European Medicines Agency' }
+const NAMES: Record<string, string> = {
+  'medicines.org.uk': 'UK product information (eMC)', 'ema.europa.eu': 'European Medicines Agency',
+  'hpra.ie': 'Irish product information (HPRA)', 'medsafe.govt.nz': 'New Zealand data sheet (Medsafe)', 'nhs.uk': 'NHS', 'pmda.go.jp': 'Japanese drug safety information (PMDA)', 'efda.gov.et': 'Ethiopian Food and Drug Authority, product summary',
+  'verification.fda.gov.ph': 'Philippine FDA, package insert', 'tmda.go.tz': 'Tanzania Medicines and Medical Devices Authority, product summary', 'ipc.gov.in': 'India PvPI drug safety alert',
+  'hres.ca': 'Health Canada product monograph',
+}
 
-/** Other regulators' pages: UK SmPCs are split by section number, other pages are one block. */
+/** Other regulators' pages: documents numbered like UK SmPCs are split by section number, other pages are one block. */
 export function otherDoc(id: string, name: string): Doc | null {
   const path = cache('web', `${id}.other.json`)
   if (!existsSync(path)) return null
   const record = readJson(path)
-  const text = htmlText(record.body.match(/<main[\s\S]*<\/main>/)?.[0] ?? record.body).replace(/\n#+ /g, '\n').replace(/\s+/g, ' ')
+  // text already taken out of a PDF is not read as HTML, so that "<1/10" survives
+  const text = (record.pdf ? record.body.replace(/\u2019/g, "'") : htmlText(record.body.match(/<main[\s\S]*<\/main>/)?.[0] ?? record.body).replace(/\n#+ /g, '\n')).replace(/\s+/g, ' ')
   const host = Object.keys(NAMES).find(h => record.url.includes(h))!
   let sections: Record<string, string>
-  if (host === 'medicines.org.uk') {
+  if (/4\.3\.? ?Contraindications/i.test(text) && /4\.8\.? ?(Undesirable|Adverse)/i.test(text)) {
     const between = (from: RegExp, to: RegExp) => {
       const start = text.search(from)
       if (start < 0) return ''
@@ -141,11 +162,18 @@ export function otherDoc(id: string, name: string): Doc | null {
       return end < 0 ? rest : rest.slice(0, end + 20)
     }
     sections = {
-      contraindications: between(/4\.3\.? Contraindications/i, /4\.4\.? Special warnings/i),
-      warnings: between(/4\.4\.? Special warnings/i, /4\.5\.? Interaction/i),
-      careful: between(/4\.6\.? (Fertility|Pregnancy)/i, /4\.8\.? Undesirable/i),
-      adverse: between(/4\.8\.? Undesirable/i, /4\.9\.? Overdose/i),
+      contraindications: between(/(?<!sections? )4\.3\.? Contraindications/i, /(?<!sections? )4\.4\.? Special warnings/i),
+      warnings: between(/(?<!sections? )4\.4\.? Special warnings/i, /(?<!sections? )4\.5\.? Interaction/i),
+      // an amendment sheet may have no 4.6: the whole of it is then about taking care
+      careful: between(/(?<!sections? )4\.6\.? (Fertility|Pregnancy)/i, /(?<!sections? )4\.8\.? (Undesirable|Adverse)/i) || text,
+      adverse: between(/(?<!sections? )4\.8\.? (Undesirable|Adverse)/i, /(?<!sections? )4\.9\.? Overdose|B\. Package Leaflet/i),
     }
+  } else if (/4\. Possible side effects/i.test(text)) {
+    // a patient leaflet: each heading is named first in its contents list, so the last naming is the section itself
+    const from = (re: RegExp) => [...text.matchAll(re)].at(-1)?.index ?? text.length
+    const know = from(/2\. What you need to know before/gi), how = from(/3\. How to (take|use)/gi)
+    const side = from(/4\. Possible side effects/gi), store = from(/5\. How to store/gi)
+    sections = { warnings: text.slice(know, how), careful: text.slice(know, side), adverse: text.slice(side, store) }
   } else sections = { warnings: text, careful: text }
   return { type: 'other', url: record.url, label: `${NAMES[host]}: ${name.toLowerCase()}`, sections }
 }

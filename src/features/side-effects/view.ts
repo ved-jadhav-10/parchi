@@ -173,6 +173,8 @@ export function medicineView(
       continue
     }
     const { entry } = found
+    // knowing only who should be careful must not read as having no side effects
+    if (!entry.common?.length && !entry.serious?.length) noData.push(nameOf(id))
     if (found.borrowed) borrowed.set(found.borrowed, [...(borrowed.get(found.borrowed) ?? []), nameOf(id)])
     holders.push({ name: nameOf(id), common: effects(entry.common), serious: effects(entry.serious), careful: effects(entry.careful) })
     sources.push(...entry.sources)
