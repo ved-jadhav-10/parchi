@@ -2029,8 +2029,8 @@
       },
       "evidence": "established",
       "notice": {
-        "en": "This fermented liquid contains alcohol made during fermentation. The amount differs between products, so check the label.",
-        "hi": "इस ख़मीर वाले तरल में ख़मीर उठने से बनी शराब (अल्कोहल) होती है। अलग-अलग उत्पादों में इसकी मात्रा अलग होती है, इसलिए लेबल देखें।"
+        "en": "This liquid contains alcohol. In asavas and arishtas it is made during fermentation. The amount differs between products, so check the label.",
+        "hi": "इस तरल में शराब (अल्कोहल) होती है। आसव और अरिष्ट में यह ख़मीर उठने से बनती है। अलग-अलग उत्पादों में इसकी मात्रा अलग होती है, इसलिए लेबल देखें।"
       },
       "sources": [
         {

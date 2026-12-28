@@ -42,6 +42,7 @@ export const formNames = {
   caplet: l('caplet', 'कैपलेट'),
   'soft gelatin capsule': l('soft gelatin capsule', 'सॉफ्ट जेलेटिन कैप्सूल'),
   liquid: l('liquid', 'तरल दवा'),
+  balm: l('balm', 'बाम'),
   drops: l('drops', 'बूँदें'),
   topical: l('skin medicine', 'त्वचा पर लगाने की दवा'),
   inhaled: l('inhaled medicine', 'साँस से लेने की दवा'),

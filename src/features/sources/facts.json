@@ -1,13 +1,13 @@
 {
   "brands": {
-    "entries": 32018,
-    "byHand": 85,
-    "ingredients": 1288,
-    "checkedByHand": "2026-12-27"
+    "entries": 32126,
+    "byHand": 212,
+    "ingredients": 1311,
+    "checkedByHand": "2026-12-28"
   },
   "formulas": {
-    "count": 1059,
-    "checked": "2026-12-27"
+    "count": 1074,
+    "checked": "2026-12-28"
   },
   "sideEffects": {
     "ingredients": 204,
@@ -22,8 +22,8 @@
   "ayurveda": {
     "herbs": 42,
     "recipes": 20,
-    "products": 21,
-    "checked": "2026-12-27"
+    "products": 29,
+    "checked": "2026-12-28"
   },
   "herbSafety": {
     "rules": 18,

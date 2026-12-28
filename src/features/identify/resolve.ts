@@ -25,6 +25,9 @@ const NEEDS_A_WORD = new Set([...LIQUID_FORMS, 'injection', 'inhaler', 'respules
 /** Insulins and GLP-1 medicines are what people inject themselves, so naming one says it is an injection. */
 const SELF_INJECTED = /insulin|human_premix|glutide|exenatide|lixisenatide|tirzepatide/
 
+/** Names asked about when typed alone, see askWhichOne. */
+const SEVERAL_FORMS = new Set(['zincovit', 'dexorange', 'obeda', 'methycobal', 'nurokindplus'])
+
 const formGroup = (form: string) => (SOLID_FORMS.has(form) ? 'solid' : LIQUID_FORMS.has(form) ? 'liquid' : form)
 
 /** Most common first: hand-checked, then popularity tier, on sale before discontinued, then source order. */
@@ -336,6 +339,26 @@ export function createMedicineMatcher(brands: BrandRecord[], ingredients: Ingred
     }
   }
 
+  /**
+   * These names are sold as more than a tablet or capsule, with different contents or in another form. With no form
+   * or strength typed, the one shown is only the likeliest, so the others are offered.
+   */
+  function askWhichOne(raw: string, item: IdentifiedItem): IdentifiedItem {
+    if (item.kind !== 'brand' || item.status !== 'sure') return item
+    const q = parseName(raw)
+    if (!SEVERAL_FORMS.has(q.compact) || q.formHint || q.numbers.length) return item
+    const offered = (index.byCompact.get(q.compact) ?? [])
+      .flatMap((line) => line.variants)
+      .filter((v) => formGroup(v.rec.form) !== formGroup(item.form!))
+      .map((v): Scored => ({ v, name: 0.9, score: 0.9, strength: 'none' }))
+    return {
+      ...item,
+      status: 'confirm',
+      notes: [note('form_assumed', { name: item.name!, matched_form: item.form! }), ...item.notes],
+      candidates: [...candidatesOf(offered, 3), ...item.candidates].slice(0, 5),
+    }
+  }
+
   /** The script cannot tell some products apart and the nukta is often left out, so Hindi input is always checked. */
   function identify(input: string): IdentifiedItem {
     const raw = input.trim()
@@ -348,7 +371,7 @@ export function createMedicineMatcher(brands: BrandRecord[], ingredients: Ingred
     const either = eitherReading(raw)
     if (either) return either
     const found = familyFirst(raw, match(raw))
-    const item = askForm(raw, found)
+    const item = askWhichOne(raw, askForm(raw, found))
     if (found.status !== 'sure' || !DEVANAGARI.test(raw)) return item
     const readAs = item.notes.some((n) => n.code === 'read_as') ? [] : [note('read_as', { raw, name: item.name! })]
     return { ...item, status: 'confirm', notes: [...readAs, ...item.notes] }

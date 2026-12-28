@@ -4,7 +4,7 @@
   "name": "PubChem",
   "url": "https://pubchem.ncbi.nlm.nih.gov/",
   "licence": "Public domain",
-  "fetched_on": "2026-12-27"
+  "fetched_on": "2026-12-28"
  },
  "compounds": {
   "abacavir": {
@@ -605,6 +605,10 @@
    "kind": "biologic",
    "reason": "Live microorganism or bacterial preparation"
   },
+  "bacillus_subtilis": {
+   "kind": "biologic",
+   "reason": "Live bacteria or spores; not a chemical compound"
+  },
   "bacitracin": {
    "kind": "mixture",
    "reason": "Antibiotic made of several related compounds"
@@ -851,6 +855,12 @@
    "cid": 7628,
    "formula": "BH3O3",
    "weight": 61.84,
+   "kind": "compound"
+  },
+  "boron": {
+   "cid": 5462311,
+   "formula": "B",
+   "weight": 10.81,
    "kind": "compound"
   },
   "bortezomib": {
@@ -1409,6 +1419,12 @@
    "kind": "mixture",
    "reason": "Polymer or polysaccharide with no single formula"
   },
+  "choline": {
+   "cid": 305,
+   "formula": "C5H14NO+",
+   "weight": 104.17,
+   "kind": "compound"
+  },
   "choline_fenofibrate": {
    "cid": 11350701,
    "formula": "C22H28ClNO5",
@@ -1650,6 +1666,10 @@
   "coal_tar": {
    "kind": "mixture",
    "reason": "Mixture of substances"
+  },
+  "cod_liver_oil": {
+   "kind": "mixture",
+   "reason": "Fish oil with many constituents"
   },
   "codeine": {
    "cid": 5284371,
@@ -2339,10 +2359,34 @@
    "kind": "mixture",
    "reason": "Mixture of substances"
   },
+  "elemental_iodine": {
+   "cid": 807,
+   "formula": "I2",
+   "weight": 253.8089,
+   "kind": "compound"
+  },
   "elemental_iron": {
    "cid": 23925,
    "formula": "Fe",
    "weight": 55.84,
+   "kind": "compound"
+  },
+  "elemental_phosphorus": {
+   "cid": 5462309,
+   "formula": "P",
+   "weight": 30.973762,
+   "kind": "compound"
+  },
+  "elemental_potassium": {
+   "cid": 5462222,
+   "formula": "K",
+   "weight": 39.0983,
+   "kind": "compound"
+  },
+  "elemental_sodium": {
+   "cid": 5360545,
+   "formula": "Na",
+   "weight": 22.9897693,
    "kind": "compound"
   },
   "eltrombopag": {
@@ -2454,6 +2498,12 @@
   "equine_rabies_immunoglobulin": {
    "kind": "biologic",
    "reason": "Immunoglobulin or antiserum (protein mixture)"
+  },
+  "ergocalciferol": {
+   "cid": 5280793,
+   "formula": "C28H44O",
+   "weight": 396.6,
+   "kind": "compound"
   },
   "ergotamine": {
    "cid": 8223,
@@ -2691,6 +2741,10 @@
    "kind": "mixture",
    "reason": "Polymer or polysaccharide with no single formula"
   },
+  "ferric_ammonium_citrate": {
+   "kind": "mixture",
+   "reason": "Complex iron salt with no single formula"
+  },
   "ferric_carboxymaltose": {
    "kind": "mixture",
    "reason": "Complex or preparation with variable composition"
@@ -2717,6 +2771,12 @@
    "cid": 3348,
    "formula": "C32H39NO4",
    "weight": 501.7,
+   "kind": "compound"
+  },
+  "fexuprazan": {
+   "cid": 122662112,
+   "formula": "C19H17F3N2O3S",
+   "weight": 410.4,
    "kind": "compound"
   },
   "filgrastim": {
@@ -2746,6 +2806,10 @@
    "formula": "C24H25NO4",
    "weight": 391.5,
    "kind": "compound"
+  },
+  "flaxseed_oil": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
   },
   "flecainide": {
    "cid": 3356,
@@ -3007,6 +3071,10 @@
    "kind": "mixture",
    "reason": "Plant extract or plant-derived product with many constituents"
   },
+  "ginseng_extract": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
+  },
   "glibenclamide": {
    "cid": 3488,
    "formula": "C23H28ClN3O5S",
@@ -3041,6 +3109,12 @@
    "cid": 439213,
    "formula": "C6H13NO5",
    "weight": 179.17,
+   "kind": "compound"
+  },
+  "glutamic_acid": {
+   "cid": 33032,
+   "formula": "C5H9NO4",
+   "weight": 147.13,
    "kind": "compound"
   },
   "glutathione": {
@@ -3088,6 +3162,10 @@
    "formula": "C18H24N4O",
    "weight": 312.4,
    "kind": "compound"
+  },
+  "grape_seed_extract": {
+   "kind": "mixture",
+   "reason": "Plant extract or plant-derived product with many constituents"
   },
   "griseofulvin": {
    "cid": 441140,
@@ -3661,6 +3739,12 @@
    "weight": 459.5,
    "kind": "compound"
   },
+  "l_methylfolate": {
+   "cid": 135398561,
+   "formula": "C20H25N7O6",
+   "weight": 459.5,
+   "kind": "compound"
+  },
   "l_ornithine_l_aspartate": {
    "cid": 10220941,
    "formula": "C9H19N3O6",
@@ -3706,6 +3790,10 @@
   "lactobacillus_salivarius": {
    "kind": "biologic",
    "reason": "Live microorganism or bacterial preparation"
+  },
+  "lactoferrin": {
+   "kind": "biologic",
+   "reason": "Protein or glycoprotein drug"
   },
   "lactulose": {
    "cid": 11333,
@@ -4457,6 +4545,12 @@
    "cid": 4236,
    "formula": "C15H15NO2S",
    "weight": 273.4,
+   "kind": "compound"
+  },
+  "molybdenum": {
+   "cid": 23932,
+   "formula": "Mo",
+   "weight": 95.95,
    "kind": "compound"
   },
   "mometasone": {
@@ -6147,6 +6241,10 @@
    "weight": 119.977,
    "kind": "compound"
   },
+  "sodium_alginate": {
+   "kind": "mixture",
+   "reason": "Polymer or polysaccharide with no single formula"
+  },
   "sodium_aminosalicylate": {
    "cid": 16211148,
    "formula": "C7H10NNaO5",
@@ -6338,6 +6436,12 @@
   "sucroferric_oxyhydroxide": {
    "kind": "mixture",
    "reason": "Complex or preparation with variable composition"
+  },
+  "sucrose": {
+   "cid": 5988,
+   "formula": "C12H22O11",
+   "weight": 342.3,
+   "kind": "compound"
   },
   "sulbactam": {
    "cid": 130313,
@@ -6665,6 +6769,12 @@
    "weight": 440.6,
    "kind": "compound"
   },
+  "tirzepatide": {
+   "cid": 166567236,
+   "formula": "C225H348N48O68",
+   "weight": 4813,
+   "kind": "compound"
+  },
   "tizanidine": {
    "cid": 5487,
    "formula": "C9H8ClN5S",
@@ -6919,6 +7029,12 @@
    "kind": "mixture",
    "reason": "Plant extract or plant-derived product with many constituents"
   },
+  "tyrosine": {
+   "cid": 6057,
+   "formula": "C9H11NO3",
+   "weight": 181.19,
+   "kind": "compound"
+  },
   "udenafil": {
    "cid": 135413547,
    "formula": "C25H36N6O4S",
@@ -7115,6 +7231,12 @@
    "cid": 444020,
    "formula": "C10H21NO7",
    "weight": 267.28,
+   "kind": "compound"
+  },
+  "vonoprazan": {
+   "cid": 15981397,
+   "formula": "C17H16FN3O2S",
+   "weight": 345.4,
    "kind": "compound"
   },
   "voriconazole": {

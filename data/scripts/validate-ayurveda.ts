@@ -127,8 +127,12 @@ for (const [table, entries] of Object.entries(tables)) {
   }
 }
 
+// Two forms of one product may share a name: the app then asks which is meant.
+const sameProduct = (set: Set<string>) =>
+  [...set].every((w) => w.startsWith('products.dabur_pudin_hara_'))
+
 for (const [alias, set] of owners) {
-  if (set.size > 1 && !set.has('ambiguous')) errors.push(`alias "${alias}" points at ${[...set].join(', ')}`)
+  if (set.size > 1 && !set.has('ambiguous') && !sameProduct(set)) errors.push(`alias "${alias}" points at ${[...set].join(', ')}`)
 }
 for (const [word, spellings] of Object.entries(formWords)) {
   if (!spellings.some((s) => /\p{Script=Devanagari}/u.test(s))) errors.push(`form_words.${word}: no Devanagari spelling`)

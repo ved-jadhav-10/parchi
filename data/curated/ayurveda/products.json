@@ -1926,7 +1926,10 @@
     "aliases": [
       "pudin hara pearls",
       "pudinhara pearls",
-      "pudin hara capsule"
+      "pudin hara capsule",
+      "pudin hara",
+      "pudinhara",
+      "पुदीन हरा"
     ],
     "form": "soft gelatin capsule",
     "amount_basis": {
@@ -3055,5 +3058,558 @@
       "en": "The listing says it contains alcohol made during fermentation, not more than 11% by volume.",
       "hi": "लिस्टिंग के अनुसार इसमें ख़मीर उठने से बनी अल्कोहल होती है, आयतन के हिसाब से 11% से ज़्यादा नहीं।"
     }
+  },
+  "lupin_softovac": {
+    "name": "Softovac Powder",
+    "maker": "Lupin",
+    "aliases": [
+      "softovac",
+      "softovac powder",
+      "softovac churna",
+      "सॉफ्टोवैक"
+    ],
+    "form": "powder",
+    "amount_basis": null,
+    "ingredients": [
+      {
+        "herb": "isabgol",
+        "name": {
+          "en": "Isabgol husk",
+          "hi": "ईसबगोल की भूसी"
+        },
+        "latin": "Plantago ovata",
+        "amount": "2.00 g"
+      },
+      {
+        "herb": "senna",
+        "name": {
+          "en": "Senna leaf (Sonamukhi)",
+          "hi": "सनाय (सोनामुखी) की पत्ती"
+        },
+        "latin": "Cassia angustifolia",
+        "amount": "0.75 g"
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki fruit (Harad)",
+          "hi": "हरड़ का फल"
+        },
+        "latin": "Terminalia chebula",
+        "amount": "0.50 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Amaltas fruit pulp",
+          "hi": "अमलतास का गूदा"
+        },
+        "latin": "Cassia fistula",
+        "amount": "0.50 g"
+      },
+      {
+        "herb": "liquorice",
+        "name": {
+          "en": "Liquorice root (Mulethi)",
+          "hi": "मुलेठी की जड़"
+        },
+        "latin": "Glycyrrhiza glabra",
+        "amount": "0.25 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Rose petals (Gulab)",
+          "hi": "गुलाब की पंखुड़ी"
+        },
+        "latin": "Rosa centifolia",
+        "amount": "0.25 g"
+      },
+      {
+        "herb": "fennel",
+        "name": {
+          "en": "Fennel fruit (Saunf)",
+          "hi": "सौंफ"
+        },
+        "latin": "Foeniculum vulgare",
+        "amount": "0.25 g"
+      },
+      {
+        "herb": "fennel",
+        "name": {
+          "en": "Fennel oil",
+          "hi": "सौंफ का तेल"
+        },
+        "latin": "Foeniculum vulgare",
+        "amount": "0.05 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sugar",
+          "hi": "चीनी"
+        }
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-28",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Softovac Powder",
+        "url": "https://www.1mg.com/otc/softovac-bowel-regulator-for-effective-relief-from-constipation-otc158465"
+      }
+    ]
+  },
+  "moov_ointment": {
+    "name": "Moov Pain Relief Ointment",
+    "maker": "Reckitt",
+    "aliases": [
+      "moov",
+      "moov ointment",
+      "moov cream",
+      "moov pain relief",
+      "मूव"
+    ],
+    "form": "ointment",
+    "amount_basis": {
+      "en": "weight in weight (% w/w)",
+      "hi": "वज़न के हिसाब से (% w/w)"
+    },
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Wintergreen oil (Gandhapura)",
+          "hi": "विंटरग्रीन (गंधपूरा) का तेल"
+        },
+        "latin": "Gaultheria fragrantissima",
+        "amount": "15%"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Eucalyptus oil (Nilgiri)",
+          "hi": "नीलगिरी का तेल"
+        },
+        "latin": "Eucalyptus globulus",
+        "amount": "2%"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Turpentine oil (Tarpin)",
+          "hi": "तारपीन का तेल"
+        },
+        "latin": "Pinus roxburghii",
+        "amount": "3%"
+      },
+      {
+        "herb": "spearmint",
+        "name": {
+          "en": "Mint extract (Pudina satva)",
+          "hi": "पुदीना सत्व"
+        },
+        "latin": "Mentha viridis",
+        "amount": "5%"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-28",
+    "note": {
+      "en": "Moov also sells gels and sprays with different contents, some with diclofenac. Check your pack.",
+      "hi": "मूव के कुछ जेल और स्प्रे में अलग सामग्री होती है, कुछ में डाइक्लोफेनाक भी। अपना पैक देख लें।"
+    },
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Moov Pain Relief Ointment",
+        "url": "https://www.1mg.com/otc/moov-pain-relief-specialist-ointment-otc1009388"
+      }
+    ]
+  },
+  "iodex_balm": {
+    "name": "Iodex Balm",
+    "maker": "Iodex",
+    "aliases": [
+      "iodex",
+      "iodex balm",
+      "आयोडेक्स"
+    ],
+    "form": "balm",
+    "amount_basis": {
+      "en": "weight in weight (%)",
+      "hi": "वज़न के हिसाब से (%)"
+    },
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Wintergreen oil (Gandhapura)",
+          "hi": "विंटरग्रीन (गंधपूरा) का तेल"
+        },
+        "latin": "Gaultheria",
+        "amount": "20%"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Eucalyptus leaf extract (Nilgiri)",
+          "hi": "नीलगिरी के पत्ते का अर्क"
+        },
+        "latin": "Eucalyptus",
+        "amount": "4%"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Turpentine oil (Tarpin)",
+          "hi": "तारपीन का तेल"
+        },
+        "latin": "Pinus roxburghii",
+        "amount": "4%"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Mint crystals (Pudina satva)",
+          "hi": "पुदीना सत्व"
+        },
+        "latin": "Mentha arvensis",
+        "amount": "3%"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Clove oil (Lavang)",
+          "hi": "लौंग का तेल"
+        },
+        "latin": "Syzygium aromaticum",
+        "amount": "0.10%"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Chlorophyll (colour)",
+          "hi": "क्लोरोफिल (रंग)"
+        },
+        "latin": "Spinacia oleracea"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "note": {
+      "en": "Iodex Ultra Gel is a different product that contains diclofenac. Check your pack.",
+      "hi": "आयोडेक्स अल्ट्रा जेल अलग उत्पाद है और उसमें डाइक्लोफेनाक है। अपना पैक देख लें।"
+    },
+    "checked_on": "2026-12-28",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Iodex Balm",
+        "url": "https://www.1mg.com/otc/iodex-balm-for-pain-relief-from-headaches-sprains-neck-shoulder-joints-back-muscular-pain-otc370706"
+      }
+    ]
+  },
+  "dabur_pudin_hara_liquid": {
+    "name": "Dabur Pudin Hara Active Liquid",
+    "maker": "Dabur",
+    "aliases": [
+      "pudin hara",
+      "pudinhara",
+      "pudin hara liquid",
+      "pudin hara active",
+      "पुदीन हरा"
+    ],
+    "form": "liquid",
+    "amount_basis": {
+      "en": "per 1 ml (about 20 drops)",
+      "hi": "हर 1 ml (लगभग 20 बूंद) में"
+    },
+    "ingredients": [
+      {
+        "herb": "peppermint",
+        "name": {
+          "en": "Peppermint extract (Pudina satva)",
+          "hi": "पुदीना सत्व"
+        },
+        "latin": "Mentha piperita",
+        "amount": "0.0337 ml"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Alcohol (10% v/v)",
+          "hi": "अल्कोहल (10% v/v)"
+        }
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-28",
+    "contains_alcohol": true,
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Dabur Pudin Hara Active Liquid",
+        "url": "https://www.1mg.com/otc/dabur-pudin-hara-active-liquid-effective-cooling-relief-from-gas-indigestion-stomach-ache-otc500825"
+      }
+    ]
+  },
+  "vicks_vaporub": {
+    "name": "Vicks VapoRub",
+    "maker": "Vicks",
+    "aliases": [
+      "vicks vaporub",
+      "vaporub",
+      "vicks balm",
+      "विक्स वेपोरब"
+    ],
+    "form": "balm",
+    "amount_basis": {
+      "en": "weight in weight (% w/w)",
+      "hi": "वज़न के हिसाब से (% w/w)"
+    },
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Mint (Pudinah)",
+          "hi": "पुदीना"
+        },
+        "latin": "Mentha arvensis",
+        "amount": "2.82%"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Camphor (Karpoor)",
+          "hi": "कपूर"
+        },
+        "amount": "5.25%"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Eucalyptus oil (Nilgiri)",
+          "hi": "नीलगिरी का तेल"
+        },
+        "latin": "Eucalyptus globulus",
+        "amount": "1.35%"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Fragrances (pine, thymol, nutmeg oil)",
+          "hi": "खुशबू (पाइन, थाइमोल, जायफल का तेल)"
+        }
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-28",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Vicks VapoRub",
+        "url": "https://www.1mg.com/otc/vicks-vaporub-balm-with-menthol-camphor-eucalyptus-oil-relieves-6-symptoms-of-cough-cold-goodness-of-ayurveda-otc124401"
+      }
+    ]
+  },
+  "zandu_balm": {
+    "name": "Zandu Balm",
+    "maker": "Zandu",
+    "aliases": [
+      "zandu balm",
+      "झंडू बाम"
+    ],
+    "form": "balm",
+    "amount_basis": null,
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Mint",
+          "hi": "पुदीना"
+        },
+        "latin": "Mentha"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Wintergreen",
+          "hi": "विंटरग्रीन"
+        },
+        "latin": "Gaultheria"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Eucalyptus",
+          "hi": "नीलगिरी"
+        },
+        "latin": "Eucalyptus"
+      },
+      {
+        "herb": "ajwain",
+        "name": {
+          "en": "Ajwain",
+          "hi": "अजवायन"
+        },
+        "latin": "Trachyspermum ammi"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-28",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Zandu Balm",
+        "url": "https://www.1mg.com/otc/zandu-balm-effective-relief-from-cold-headache-body-ache-otc324474"
+      }
+    ]
+  },
+  "kayam_churna": {
+    "name": "Kayam Churna",
+    "maker": "Sheth Brothers",
+    "aliases": [
+      "kayam churna",
+      "kayam",
+      "kayam powder",
+      "कायम चूर्ण"
+    ],
+    "form": "powder",
+    "amount_basis": {
+      "en": "share of the powder (%)",
+      "hi": "चूर्ण में हिस्सा (%)"
+    },
+    "ingredients": [
+      {
+        "herb": "senna",
+        "name": {
+          "en": "Senna leaf",
+          "hi": "सनाय की पत्ती"
+        },
+        "latin": "Cassia angustifolia",
+        "amount": "50%"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Black salt",
+          "hi": "काला नमक"
+        },
+        "amount": "18%"
+      },
+      {
+        "herb": "ajwain",
+        "name": {
+          "en": "Ajwain",
+          "hi": "अजवायन"
+        },
+        "latin": "Trachyspermum ammi",
+        "amount": "11.5%"
+      },
+      {
+        "herb": "haritaki",
+        "name": {
+          "en": "Haritaki (Himej)",
+          "hi": "हरड़ (हिमेज)"
+        },
+        "latin": "Terminalia chebula",
+        "amount": "8%"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Purified svarjikshara (an alkali salt)",
+          "hi": "शुद्ध सज्जीखार"
+        },
+        "amount": "5%"
+      },
+      {
+        "herb": "liquorice",
+        "name": {
+          "en": "Liquorice (Yashtimadhu)",
+          "hi": "मुलेठी"
+        },
+        "latin": "Glycyrrhiza glabra",
+        "amount": "4.5%"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Nisoth",
+          "hi": "निशोथ"
+        },
+        "latin": "Operculina turpethum",
+        "amount": "3%"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-28",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Kayam Churna",
+        "url": "https://www.1mg.com/otc/kayam-churna-eases-constipation-headache-hyperacidity-otc327756"
+      }
+    ]
+  },
+  "woodwards_gripe_water": {
+    "name": "Woodward's Gripe Water",
+    "maker": "Woodward's",
+    "aliases": [
+      "woodward's gripe water",
+      "woodwards gripe water",
+      "woodward gripe water",
+      "वुडवर्ड्स ग्राइप वॉटर"
+    ],
+    "form": "liquid",
+    "amount_basis": {
+      "en": "per 5 ml (1 teaspoon)",
+      "hi": "हर 5 ml (1 चम्मच) में"
+    },
+    "ingredients": [
+      {
+        "herb": null,
+        "name": {
+          "en": "Sarjikakshara (an alkali salt)",
+          "hi": "सर्जिका क्षार"
+        },
+        "amount": "0.05 g"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Dill seed oil",
+          "hi": "सोआ के बीज का तेल"
+        },
+        "latin": "Anethum graveolens",
+        "amount": "0.005 ml"
+      },
+      {
+        "herb": null,
+        "name": {
+          "en": "Sugar",
+          "hi": "चीनी"
+        },
+        "amount": "1.10 g"
+      }
+    ],
+    "minerals": [],
+    "label_market": "IN",
+    "complete": true,
+    "checked_on": "2026-12-28",
+    "sources": [
+      {
+        "label": "Tata 1mg product listing: Woodward's Gripe Water",
+        "url": "https://www.1mg.com/otc/woodward-s-gripe-water-gentle-antacid-for-infants-otc144800"
+      }
+    ]
   }
 }
